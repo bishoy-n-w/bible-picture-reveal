@@ -105,9 +105,9 @@ describe('1. Multilingual i18n Engine Tests', () => {
 });
 
 describe('2. Bilingual PICS_DATA Integrity Tests', () => {
-  test('PICS_DATA contains exactly 20 biblical scenes with both Arabic and English text', () => {
+  test('PICS_DATA contains exactly 50 biblical scenes with both Arabic and English text', () => {
     assert.strictEqual(Array.isArray(window.PICS_DATA), true);
-    assert.strictEqual(window.PICS_DATA.length, 20);
+    assert.strictEqual(window.PICS_DATA.length, 50);
 
     window.PICS_DATA.forEach(item => {
       assert.ok(typeof item.id === 'number', `Item ${item.id} must have a numeric id`);
@@ -430,9 +430,9 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(gameJsContent.includes('scrollIntoView'), 'js/game.js must scroll revelation card into view on reveal');
   });
 
-  test('Application version is updated to v5.12.0', () => {
+  test('Application version is updated to v5.13.0', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.12.0');
+    assert.strictEqual(window.APP_VERSION, 'v5.13.0');
   });
 });
 
@@ -726,19 +726,19 @@ describe('13. Phase 3 E2E Simulation Suite: Complete Lifecycles & Boundary Stres
     return game;
   }
 
-  test('Continuous 25-round image pool exhaustion cycle replenishes transparently', () => {
+  test('Continuous 60-round image pool exhaustion cycle replenishes transparently', () => {
     const game = makeMockGameInstance();
     const sampledIds = [];
-    for (let round = 0; round < 25; round++) {
+    for (let round = 0; round < 60; round++) {
       const img = game.getNextImageFromPool();
       assert.ok(img, `Round ${round + 1} must return a valid image object`);
       assert.ok(typeof img.id === 'number');
       sampledIds.push(img.id);
     }
-    assert.strictEqual(sampledIds.length, 25);
-    // All 20 scenes must have appeared in the first 20 picks
-    const firstTwenty = new Set(sampledIds.slice(0, 20));
-    assert.strictEqual(firstTwenty.size, 20, 'All 20 scenes must be yielded before reshuffling');
+    assert.strictEqual(sampledIds.length, 60);
+    // All 50 scenes must have appeared in the first 50 picks
+    const firstFifty = new Set(sampledIds.slice(0, 50));
+    assert.strictEqual(firstFifty.size, 50, 'All 50 scenes must be yielded before reshuffling');
   });
 
   test('Continuous 150-question extraction across all levels replenishes transparently', () => {
@@ -979,5 +979,56 @@ describe('19. Question Header Difficulty Stars & Single-Row Layout Tests', () =>
     assert.ok(landscapeMatch !== -1, 'Must have landscape media query');
     const landscapeSub = css.substring(landscapeMatch);
     assert.ok(landscapeSub.includes('.altar-diff-stars'), 'Landscape section must size .altar-diff-stars');
+  });
+});
+
+describe('20. Extended 50-Scene Images Bank & Biblical Fidelity Tests', () => {
+  test('PICS_DATA contains all 30 newly curated scenes (IDs 21 to 50)', () => {
+    for (let id = 21; id <= 50; id++) {
+      const scene = window.PICS_DATA.find(s => s.id === id);
+      assert.ok(scene, `Scene ID ${id} must exist in PICS_DATA`);
+      assert.strictEqual(scene.image_url, `assets/img${id}.jpg`);
+      assert.ok(scene.correct_answer.ar && scene.correct_answer.ar.trim().length > 0);
+      assert.ok(scene.correct_answer.en && scene.correct_answer.en.trim().length > 0);
+      assert.ok(scene.reference.ar && scene.reference.ar.trim().length > 0);
+      assert.ok(scene.reference.en && scene.reference.en.trim().length > 0);
+      assert.ok(scene.verse_text.ar && scene.verse_text.ar.trim().length > 0);
+      assert.ok(scene.verse_text.en && scene.verse_text.en.trim().length > 0);
+      assert.ok(scene.prompt && scene.prompt.trim().length > 0, `Scene ${id} missing English prompt`);
+      assert.ok(scene.prompt_ar && scene.prompt_ar.trim().length > 0, `Scene ${id} missing Arabic prompt`);
+    }
+  });
+
+  test('pics.json matches exactly 50 scenes with PICS_DATA', () => {
+    const rawJson = JSON.parse(fs.readFileSync('pics.json', 'utf8'));
+    assert.strictEqual(rawJson.length, 50, 'pics.json must have 50 items');
+    rawJson.forEach(item => {
+      assert.ok(item.id >= 1 && item.id <= 50);
+      assert.ok(item.correct_answer && item.reference && item.verse_text);
+    });
+  });
+
+  test('Scene 23 focuses on the woman of Thebez holding the millstone', () => {
+    const s23 = window.PICS_DATA.find(s => s.id === 23);
+    assert.ok(s23.correct_answer.ar.includes('امرأة برج ثاباص'));
+    assert.ok(s23.prompt.includes('woman'));
+  });
+
+  test('Scene 25 focuses on sleeping King Saul with spear', () => {
+    const s25 = window.PICS_DATA.find(s => s.id === 25);
+    assert.ok(s25.correct_answer.ar.includes('شاول الملك النائم'));
+    assert.ok(!s25.prompt.toLowerCase().includes('david'), 'David must not be in the prompt');
+  });
+
+  test('Scene 38 focuses on the riderless royal mule without hanging man', () => {
+    const s38 = window.PICS_DATA.find(s => s.id === 38);
+    assert.ok(s38.correct_answer.ar.includes('البغل الملكي'));
+    assert.ok(s38.prompt.includes('royal mule') && s38.prompt.includes('empty'));
+  });
+
+  test('Scene 39 focuses on blind Tobit and the dog herald', () => {
+    const s39 = window.PICS_DATA.find(s => s.id === 39);
+    assert.ok(s39.correct_answer.ar.includes('الكلب يركض'));
+    assert.ok(s39.prompt.includes('dog'));
   });
 });

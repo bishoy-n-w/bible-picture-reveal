@@ -71,8 +71,8 @@ try {
   eval(fs.readFileSync(path.join(__dirname, '..', 'js', 'images-bank.js'), 'utf8'));
   eval(fs.readFileSync(path.join(__dirname, '..', 'js', 'questions-bank.js'), 'utf8'));
 
-  if (!Array.isArray(window.PICS_DATA) || window.PICS_DATA.length !== 20) {
-    console.error('  ✗ PICS_DATA must contain exactly 20 items');
+  if (!Array.isArray(window.PICS_DATA) || window.PICS_DATA.length !== 50) {
+    console.error(`  ✗ PICS_DATA must contain exactly 50 items (found ${window.PICS_DATA ? window.PICS_DATA.length : 0})`);
     hasError = true;
   } else {
     console.log(`  ✓ PICS_DATA verified (${window.PICS_DATA.length} scenes)`);

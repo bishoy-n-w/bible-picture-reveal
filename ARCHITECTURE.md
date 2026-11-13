@@ -1,6 +1,6 @@
 # 🏛️ System Architecture & Engineering Specifications
 ## أسرار ألواح الهيكل | مسابقة كشف الصورة الكتابية (Temple Codex Edition)
-**Version:** 5.12.0  
+**Version:** 5.13.0  
 **Classification:** Offline-First Zero-Dependency Web Application (Single-Page Architecture)
 
 ---
@@ -14,7 +14,7 @@ graph TD
     Client[Web Browser Client / Projector / TV] --> Index[index.html]
     Index --> CSS[css/style.css - Design System & 3D Basalt Engine]
     Index --> I18N[js/i18n.js - Extensible BiDi Engine]
-    Index --> DataPics[js/images-bank.js - 20 Biblical Scenes]
+    Index --> DataPics[js/images-bank.js - 50 Biblical Scenes]
     Index --> DataQ[js/questions-bank.js - 300 Servants Questions]
     Index --> Audio[js/audio.js - SoundEngine & Web Audio API]
     Index --> Attractor[js/attractor.js - Volumetric God Rays & Stardust]
@@ -86,11 +86,11 @@ stateDiagram-v2
 ## 4. Data Models & Schemas
 
 ### 4.1 Biblical Scene Specification (`PICS_DATA`)
-Each of the 20 biblical scenes in `js/images-bank.js` is structured with dual-language references and full scripture verses:
+Each of the 50 biblical scenes in `js/images-bank.js` is structured with dual-language references and full scripture verses:
 
 ```typescript
 interface BiblicalScene {
-  id: number;                          // 1 to 20
+  id: number;                          // 1 to 50
   image_url: string;                   // Relative path: 'assets/imgX.jpg'
   correct_answer: {
     ar: string;                        // Arabic scene title (e.g., 'موسى وعبور البحر الأحمر')
