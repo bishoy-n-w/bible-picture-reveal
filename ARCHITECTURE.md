@@ -1,6 +1,6 @@
 # 🏛️ System Architecture & Engineering Specifications
 ## أسرار ألواح الهيكل | مسابقة كشف الصورة الكتابية (Temple Codex Edition)
-**Version:** 5.13.0  
+**Version:** 5.14.0  
 **Classification:** Offline-First Zero-Dependency Web Application (Single-Page Architecture)
 
 ---
@@ -91,7 +91,7 @@ Each of the 50 biblical scenes in `js/images-bank.js` is structured with dual-la
 ```typescript
 interface BiblicalScene {
   id: number;                          // 1 to 50
-  image_url: string;                   // Relative path: 'assets/imgX.jpg'
+  image_url: string;                   // Relative path: 'assets/imgX.jpg', 'assets/imgX.gif', etc.
   correct_answer: {
     ar: string;                        // Arabic scene title (e.g., 'موسى وعبور البحر الأحمر')
     en: string;                        // English scene title (e.g., 'Moses Crossing the Red Sea')
@@ -138,7 +138,10 @@ interface ServantQuestion {
 
 ## 5. Concurrency, Timing & Security Hardening
 
-### 5.1 Image Loading Sequence Guard (`imageLoadSequence`)
+### 5.1 Multi-Format Image Resolution & Async Sequence Guard (`imageLoadSequence`)
+To support animated/static GIFs alongside JPG, PNG, and WebP, the engine prioritizes the declared `image_url` and falls back across formats before drawing the procedural canvas:
+`[Declared URL (e.g. .gif)] ➔ [Candidate Formats (.jpg, .png, .webp, .jpeg)] ➔ [Procedural Canvas Fallback]`
+
 To resolve race conditions when moderators rapidly switch scenes, every image request increments a sequence token:
 ```javascript
 const currentSequence = ++this.imageLoadSequence;

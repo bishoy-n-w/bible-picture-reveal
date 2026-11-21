@@ -430,9 +430,9 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(gameJsContent.includes('scrollIntoView'), 'js/game.js must scroll revelation card into view on reveal');
   });
 
-  test('Application version is updated to v5.13.0', () => {
+  test('Application version is updated to v5.14.0', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.13.0');
+    assert.strictEqual(window.APP_VERSION, 'v5.14.0');
   });
 });
 
@@ -987,7 +987,13 @@ describe('20. Extended 50-Scene Images Bank & Biblical Fidelity Tests', () => {
     for (let id = 21; id <= 50; id++) {
       const scene = window.PICS_DATA.find(s => s.id === id);
       assert.ok(scene, `Scene ID ${id} must exist in PICS_DATA`);
-      assert.strictEqual(scene.image_url, `assets/img${id}.jpg`);
+      assert.ok(
+        scene.image_url === `assets/img${id}.jpg` ||
+        scene.image_url === `assets/img${id}.gif` ||
+        scene.image_url === `assets/img${id}.png` ||
+        scene.image_url === `assets/img${id}.webp`,
+        `Scene ID ${id} image_url must point to a supported asset image format`
+      );
       assert.ok(scene.correct_answer.ar && scene.correct_answer.ar.trim().length > 0);
       assert.ok(scene.correct_answer.en && scene.correct_answer.en.trim().length > 0);
       assert.ok(scene.reference.ar && scene.reference.ar.trim().length > 0);
@@ -1030,5 +1036,25 @@ describe('20. Extended 50-Scene Images Bank & Biblical Fidelity Tests', () => {
     const s39 = window.PICS_DATA.find(s => s.id === 39);
     assert.ok(s39.correct_answer.ar.includes('الكلب يركض'));
     assert.ok(s39.prompt.includes('dog'));
+  });
+});
+
+describe('21. GIF & Multi-Format Image Resolution Tests', () => {
+  test('displayCurrentImage supports .gif in candidate extensions and prioritizes declared image_url', () => {
+    const gameJs = fs.readFileSync('js/game.js', 'utf8');
+    assert.ok(gameJs.includes("'.gif'"), 'js/game.js must include .gif in image loading candidate extensions');
+    assert.ok(gameJs.includes('urlsToTry = [originalUrl]'), 'js/game.js must prioritize declared originalUrl first');
+  });
+
+  test('PICS_DATA allows both JPG and GIF scenes seamlessly', () => {
+    const gifScene = window.PICS_DATA.find(s => s.id === 26);
+    assert.ok(gifScene, 'Scene 26 must exist in PICS_DATA');
+    assert.ok(gifScene.image_url.endsWith('.gif') || gifScene.image_url.endsWith('.jpg'), 'Scene 26 should be gif or jpg');
+  });
+
+  test('Image loader builds unique URL candidates fallback chain with GIF support', () => {
+    const gameJs = fs.readFileSync('js/game.js', 'utf8');
+    assert.ok(gameJs.includes('candidateExtensions'), 'Must compute candidate extensions');
+    assert.ok(gameJs.includes('urlsToTry.push(candidate)'), 'Must register unique candidate fallback paths');
   });
 });

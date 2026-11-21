@@ -437,7 +437,7 @@ window.PICS_DATA = [
   },
   {
     id: 26,
-    image_url: "assets/img26.jpg",
+    image_url: "assets/img26.gif",
     correct_answer: {
       ar: "بقرتان مرضعتان تجران العجلة وعجولهما محبوسة (عودة التابوت)",
       en: "Two milch cows bearing the cart with their calves shut up at home"

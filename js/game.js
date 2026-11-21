@@ -735,8 +735,6 @@ class PictureRevealGame {
     img.style.display = 'block';
     canvas.style.display = 'none';
 
-    const extensions = ['.jpg', '.png', '.webp', '.jpeg'];
-    let extIndex = 0;
     const originalUrl = this.currentImage.image_url;
 
     if (originalUrl.startsWith('blob:') || originalUrl.startsWith('data:')) {
@@ -753,12 +751,29 @@ class PictureRevealGame {
       return;
     }
 
-    const basePath = originalUrl.substring(0, originalUrl.lastIndexOf('.')) || `assets/img${this.currentImage.id}`;
+    const dotIndex = originalUrl.lastIndexOf('.');
+    const basePath = dotIndex !== -1 ? originalUrl.substring(0, dotIndex) : `assets/img${this.currentImage.id}`;
+    const origExt = dotIndex !== -1 ? originalUrl.substring(dotIndex).toLowerCase() : '.jpg';
 
+    // Candidate extensions including GIF, JPG, PNG, WEBP, JPEG
+    const standardExtensions = ['.gif', '.jpg', '.png', '.webp', '.jpeg'];
+    // Prioritize the original extension, then try other formats
+    const candidateExtensions = [origExt, ...standardExtensions.filter(ext => ext !== origExt)];
+
+    // Build unique list of candidate URLs to attempt
+    const urlsToTry = [originalUrl];
+    candidateExtensions.forEach(ext => {
+      const candidate = basePath + ext;
+      if (!urlsToTry.includes(candidate)) {
+        urlsToTry.push(candidate);
+      }
+    });
+
+    let urlIndex = 0;
     const tryNext = () => {
       if (currentSequence !== this.imageLoadSequence) return;
-      if (extIndex < extensions.length) {
-        const nextUrl = basePath + extensions[extIndex++];
+      if (urlIndex < urlsToTry.length) {
+        const nextUrl = urlsToTry[urlIndex++];
         img.src = nextUrl;
       } else {
         this.renderFallbackScene(this.currentImage);
