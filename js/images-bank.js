@@ -599,7 +599,7 @@ window.PICS_DATA = [
   },
   {
     id: 35,
-    image_url: "assets/img35.jpg",
+    image_url: "assets/img35.gif",
     correct_answer: {
       ar: "حفر القبر سراً في حديقة البيت ليلة عرس طوبيا وسارة (رعوئيل وغلمانه)",
       en: "Secretly digging a grave in the garden on the wedding night of Tobias and Sarah (Raguel and his servants)"
@@ -617,7 +617,7 @@ window.PICS_DATA = [
   },
   {
     id: 36,
-    image_url: "assets/img36.jpg",
+    image_url: "assets/img36.gif",
     correct_answer: {
       ar: "طرح فرع الشجرة في مياه مارة المرة (معجزة البرية)",
       en: "The desert tree branch cast into the bitter pool of Marah"
