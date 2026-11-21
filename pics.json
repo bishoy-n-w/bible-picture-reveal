@@ -253,11 +253,11 @@
   },
   {
     "id": 35,
-    "correct_answer": "وعاء المرارة والكبد الصغير على حجر الشاطئ (طوبيا والملاك)",
-    "reference": "طوبيا 6: 4-6",
-    "verse_text": "فَقَالَ لَهُ الْمَلاَكُ: «شُقَّ جَوْفَ الْحُوتِ، وَاحْتَفِظْ بِقَلْبِهِ وَكَبِدِهِ وَمَرَارَتِهِ، فَإِنَّهَا لَكَ عِلاَجٌ نَافِعٌ».",
-    "prompt": "Macro still-life on a dry river boulder: a small terracotta jar containing a glistening emerald-green fish gall sac and a cured liver wrapped in damp linen; resting next to a traveler's leather pouch, a walking staff, and sandals, rushing river water in soft focus background, quiet evening atmosphere --ar 16:9",
-    "prompt_ar": "لقطة طبيعة صامتة مقربة على صخرة نهرية جافة: جرة فخارية صغيرة تحوي كيس مرارة سمكة أخضر زمردي لامع وقطعة كبد ملفوفة في كتان رطب؛ بجوار جراب جلد لمسافر وعصا سفر وصندل، ومياه نهر جارية في خلفية ناعمة غير واضحة في المساء --ar 16:9"
+    "correct_answer": "حفر القبر سراً في حديقة البيت ليلة عرس طوبيا وسارة (رعوئيل وغلمانه)",
+    "reference": "طوبيا 8: 9-11",
+    "verse_text": "فَقَالَ رَعُوئِيلُ: «لَعَلَّهُ قَدْ أَصَابَهُ مَا أَصَابَ السَّبْعَةَ الرِّجَالَ الَّذِينَ دَخَلُوا عَلَيْهَا!». فَلَمَّا كَانَ نِصْفُ اللَّيْلِ، دَعَا غِلْمَانَهُ وَخَرَجُوا مَعَهُ لِيَحْفِرُوا قَبْرًا قَبْلَ أَنْ يَطْلُعَ الصَّبَاحُ لِئَلاَّ نَكُونَ عُرْضَةً لِلْعَارِ وَالْهُزْءِ.",
+    "prompt": "Dramatic nocturnal historical scene in an ancient walled courtyard garden at midnight: two rugged servants in simple linen tunics digging a fresh rectangular grave trench in the dark damp soil using crude iron spades and pickaxes; a mound of freshly excavated earth beside the pit illuminated by the warm, flickering amber flame of a single oil torch thrust into the ground; in the soft-focus shadows behind them stands an anxious elderly Hebrew patriarch in heavy draped robes watching in silent sorrow, cinematic low-angle lighting, atmospheric realism, 8k --ar 16:9",
+    "prompt_ar": "مشهد تاريخي ليلي درامي في حديقة فناء شرقية قديمة بسور حجري عند منتصف الليل: خادمان بثياب كتانية بسيطة يحفران قبراً مستطيلاً حديثاً في التربة الداكنة الرطبة بمجارف وفؤوس حديدية بدائية؛ كومة تراب محفورة بجانب الحفرة مضاءة بتوهج لهب كهرماني دافئ ومرتجف لشعلة زيتية واحدة مغروسة في الأرض؛ وفي الظلال الخافتة بالخلفية يقف شيخ عبراني وقور برداء ثقيل يراقب بحزن وصمت، إضاءة سينمائية منخفضة، واقعية تاريخية فائقة الدقة --ar 16:9"
   },
   {
     "id": 36,

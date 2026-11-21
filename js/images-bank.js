@@ -455,7 +455,7 @@ window.PICS_DATA = [
   },
   {
     id: 27,
-    image_url: "assets/img27.jpg",
+    image_url: "assets/img27.gif",
     correct_answer: {
       ar: "قرص التين المضغوط على دمل الملك حزقيا (علاج إشعياء)",
       en: "The lump of figs applied to King Hezekiah's inflamed boil"
@@ -468,12 +468,12 @@ window.PICS_DATA = [
       ar: "وَقَالَ إِشَعْيَاءُ: «خُذُوا قُرْصَ تِينٍ». فَأَخَذُوهُ وَوَضَعُوهُ عَلَى الدَّبْلِ فَبَرِئَ.",
       en: "Then Isaiah said, 'Take a lump of figs.' So they took and laid it on the boil, and he recovered."
     },
-    prompt: "Macro detailed shot of a poultice lump of dark compressed dried figs being gently pressed onto an inflamed boil on a royal patient's shoulder, clean linen bandage rolls waiting on a wooden table, in the background a sick pale Judean king lies on a luxurious couch, dramatic historical lighting --ar 16:9",
-    prompt_ar: "لقطة ماكرو مفصلة لضمادة من قرص تين مجفف داكن مضغوط يوضع بلطف فوق دمل ملتهب على كتف مريض ملكي، ولفائف شاش كتاني أبيض نظيف جاهزة على طاولة خشبية، وفي الخلفية ملك يهوذي شاحب الوجه يرقد على سرير فخم، إضاءة تاريخية درامية --ar 16:9"
+    prompt: "A cinematic, dramatic historical shot capturing the treatment of a sick Judean king (Hezekiah) lying on a luxurious couch in a dimly lit, ancient palace chamber. The king, pale and visibly weak with a dark beard, lies on his side, his royal robes partly pulled down to reveal his shoulder, which is afflicted with multiple swollen, inflamed boils. A servant in simple, rustic attire is carefully and gently pressing a dark, dense, compressed poultice of dried figs (lumpy and textured with seeds) onto one of the angry boils on the king's shoulder. In the foreground, a rough wooden table holds natural linen bandage rolls, frayed at the edges, alongside a small earthenware bowl with more fig paste and a wooden spatula. The background shows the ornate interior of a palace in Jerusalem—stone walls, decorative tapestries, pottery, and flickering oil lamps casting warm, dramatic shadows. Soft, natural daylight filters through a distant window, catching dust motes in the air. The composition focuses on the servant's hand administering the treatment to the suffering king, emphasizing the texture of the medicinal fig lump, the skin, and the opulent yet somber atmosphere of the royal sickroom. Shot with natural film grain, 16:9 aspect ratio.",
+    prompt_ar: "لقطة سينمائية وتاريخية درامية توثق علاج ملك يهوذا المريض (حزقيا) وهو مستلقٍ على أريكة فاخرة داخل حجرة قصر قديم خافتة الإضاءة. الملك، الذي يبدو شاحباً وواهناً بلحية داكنة، يستلقي على جنبه، مع إزاحة جزء من رداءه الملكي الفاخر لإظهار كتفه المصاب بدمامل (بثور) متعددة، ملتهبة ومنتفخة. يظهر خادم يرتدي ثياباً بسيطة وتقليدية وهو يضغط بعناية ولطف بضمادة (لبخة) داكنة، متكتلة ومكبوسة من التين المجفف (الظاهر بوضوح بأليافه وبذوره) على أحد هذه الدمامل الملتهبة على كتف الملك. في مقدمة الصورة، تظهر طاولة خشبية خشنة عليها لفائف من ضمادات الكتان الطبيعي (ذات الأطراف المنسلة)، وبجوارها وعاء فخاري صغير يحتوي على بقية معجون التين مع ملعقة خشبية. في الخلفية، تظهر تفاصيل داخلية مزخرفة لقصر في القدس—جدران حجرية، سجاد وبسط جدارية مزينة، أوانٍ فخارية، ومصابيح زيتية متوهجة تضفي ظلالاً دافئة ومؤثرة. يتسلل ضوء النهار الطبيعي الخافت من نافذة بعيدة، ليبرز ذرات الغبار المتطايرة في الهواء. التركيز البصري يقع على يد الخادم وهو يضع العلاج على الملك المتألم، مع إبراز تفاصيل لبخة التين الطبية، والبشرة، والأجواء الملكية الكئيبة والمهيبة في آن واحد. لقطة ذات مظهر سينمائي طبيعي (طبيعية وواقعية جداً)، بأبعاد 16:9."
   },
   {
     id: 28,
-    image_url: "assets/img28.jpg",
+    image_url: "assets/img28.gif",
     correct_answer: {
       ar: "حمولة بغلين من تراب إسرائيل (نعمان السرياني)",
       en: "Two mules' burden of earth taken by Naaman the Syrian"
@@ -491,7 +491,7 @@ window.PICS_DATA = [
   },
   {
     id: 29,
-    image_url: "assets/img29.jpg",
+    image_url: "assets/img29.gif",
     correct_answer: {
       ar: "قبضة الدقيق في قدر القثاء البري السام (أليشع النبي)",
       en: "Throwing a fistful of flour into the pot of poisonous wild gourds"
@@ -527,7 +527,7 @@ window.PICS_DATA = [
   },
   {
     id: 31,
-    image_url: "assets/img31.jpg",
+    image_url: "assets/img31.gif",
     correct_answer: {
       ar: "الختم والعصابة وعصا الرعي المتروكة رهينة (يهوذا وثامار)",
       en: "Judah's signet, cord, and staff left as a pledge on the roadside"
@@ -545,7 +545,7 @@ window.PICS_DATA = [
   },
   {
     id: 32,
-    image_url: "assets/img32.jpg",
+    image_url: "assets/img32.gif",
     correct_answer: {
       ar: "ستة أكيال شعير في رداء راعوث في البيدر (بوعز وراعوث)",
       en: "Six measures of barley poured into Ruth's mantle on the threshing floor"
@@ -563,7 +563,7 @@ window.PICS_DATA = [
   },
   {
     id: 33,
-    image_url: "assets/img33.jpg",
+    image_url: "assets/img33.gif",
     correct_answer: {
       ar: "صندوق التعويض الصغير مع فئران وبواسير الذهب (الفلسطينيون)",
       en: "The small coffer with the golden mice and tumors beside the wagon"
@@ -581,14 +581,14 @@ window.PICS_DATA = [
   },
   {
     id: 34,
-    image_url: "assets/img34.jpg",
+    image_url: "assets/img34.gif",
     correct_answer: {
       ar: "آثار الأقدام على الرماد المنخول في الهيكل (تتمة دانيال - بال والتنين)",
       en: "Secret bare footprints pressed into sifted white ash on the temple floor"
     },
     reference: {
-      ar: "تتمة دانيال 14: 14",
-      en: "Bel and the Dragon 1:14"
+      ar: "دانيال 14: 14",
+      en: "Daniel 14:14"
     },
     verse_text: {
       ar: "فَلَمَّا كَانَ الْغَدُ... نَظَرَ الْمَلِكُ إِلَى الأَرْضِ فَقَالَ: «أَرَى آثَارَ أَقْدَامِ رِجَالٍ وَنِسَاءٍ وَأَوْلاَدٍ!».",
@@ -601,19 +601,19 @@ window.PICS_DATA = [
     id: 35,
     image_url: "assets/img35.jpg",
     correct_answer: {
-      ar: "وعاء المرارة والكبد الصغير على حجر الشاطئ (طوبيا والملاك)",
-      en: "Small clay bowl with fish gall and liver on a river rock"
+      ar: "حفر القبر سراً في حديقة البيت ليلة عرس طوبيا وسارة (رعوئيل وغلمانه)",
+      en: "Secretly digging a grave in the garden on the wedding night of Tobias and Sarah (Raguel and his servants)"
     },
     reference: {
-      ar: "طوبيا 6: 4-6",
-      en: "Tobit 6:4-6"
+      ar: "طوبيا 8: 9-11",
+      en: "Tobit 8:9-11"
     },
     verse_text: {
-      ar: "فَقَالَ لَهُ الْمَلاَكُ: «شُقَّ جَوْفَ الْحُوتِ، وَاحْتَفِظْ بِقَلْبِهِ وَكَبِدِهِ وَمَرَارَتِهِ، فَإِنَّهَا لَكَ عِلاَجٌ نَافِعٌ».",
-      en: "Take out the entrails of this fish, and keep his heart, and his gall, and his liver for thee: for these are necessary for useful medicines."
+      ar: "فَقَالَ رَعُوئِيلُ: «لَعَلَّهُ قَدْ أَصَابَهُ مَا أَصَابَ السَّبْعَةَ الرِّجَالَ الَّذِينَ دَخَلُوا عَلَيْهَا!». فَلَمَّا كَانَ نِصْفُ اللَّيْلِ، دَعَا غِلْمَانَهُ وَخَرَجُوا مَعَهُ لِيَحْفِرُوا قَبْرًا قَبْلَ أَنْ يَطْلُعَ الصَّبَاحُ لِئَلاَّ نَكُونَ عُرْضَةً لِلْعَارِ وَالْهُزْءِ.",
+      en: "For Raguel said: 'Lest perhaps it might have happened to him as it did to the other seven men who went in to her.' And in the middle of the night, he called his servants, and they went out to dig a grave before morning dawned, lest we become a reproach."
     },
-    prompt: "Macro still-life on a dry river boulder: a small terracotta jar containing a glistening emerald-green fish gall sac and a cured liver wrapped in damp linen; resting next to a traveler's leather pouch, a walking staff, and sandals, rushing river water in soft focus background, quiet evening atmosphere --ar 16:9",
-    prompt_ar: "لقطة طبيعة صامتة مقربة على صخرة نهرية جافة: جرة فخارية صغيرة تحوي كيس مرارة سمكة أخضر زمردي لامع وقطعة كبد ملفوفة في كتان رطب؛ بجوار جراب جلد لمسافر وعصا سفر وصندل، ومياه نهر جارية في خلفية ناعمة غير واضحة في المساء --ar 16:9"
+    prompt: "Dramatic nocturnal historical scene in an ancient walled courtyard garden at midnight: two rugged servants in simple linen tunics digging a fresh rectangular grave trench in the dark damp soil using crude iron spades and pickaxes; a mound of freshly excavated earth beside the pit illuminated by the warm, flickering amber flame of a single oil torch thrust into the ground; in the soft-focus shadows behind them stands an anxious elderly Hebrew patriarch in heavy draped robes watching in silent sorrow, cinematic low-angle lighting, atmospheric realism, 8k --ar 16:9",
+    prompt_ar: "مشهد تاريخي ليلي درامي في حديقة فناء شرقية قديمة بسور حجري عند منتصف الليل: خادمان بثياب كتانية بسيطة يحفران قبراً مستطيلاً حديثاً في التربة الداكنة الرطبة بمجارف وفؤوس حديدية بدائية؛ كومة تراب محفورة بجانب الحفرة مضاءة بتوهج لهب كهرماني دافئ ومرتجف لشعلة زيتية واحدة مغروسة في الأرض؛ وفي الظلال الخافتة بالخلفية يقف شيخ عبراني وقور برداء ثقيل يراقب بحزن وصمت، إضاءة سينمائية منخفضة، واقعية تاريخية فائقة الدقة --ar 16:9"
   },
   {
     id: 36,

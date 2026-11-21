@@ -430,9 +430,9 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(gameJsContent.includes('scrollIntoView'), 'js/game.js must scroll revelation card into view on reveal');
   });
 
-  test('Application version is updated to v5.14.0', () => {
+  test('Application version is updated to v5.15.0', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.14.0');
+    assert.strictEqual(window.APP_VERSION, 'v5.15.0');
   });
 });
 
@@ -1024,6 +1024,14 @@ describe('20. Extended 50-Scene Images Bank & Biblical Fidelity Tests', () => {
     const s25 = window.PICS_DATA.find(s => s.id === 25);
     assert.ok(s25.correct_answer.ar.includes('شاول الملك النائم'));
     assert.ok(!s25.prompt.toLowerCase().includes('david'), 'David must not be in the prompt');
+  });
+
+  test('Scene 35 focuses on secretly digging the wedding-night grave in the garden', () => {
+    const s35 = window.PICS_DATA.find(s => s.id === 35);
+    assert.ok(s35.correct_answer.ar.includes('حفر القبر سراً'));
+    assert.ok(s35.correct_answer.en.includes('digging a grave'));
+    assert.ok(s35.reference.ar.includes('طوبيا 8'));
+    assert.ok(s35.prompt.includes('grave') && s35.prompt.includes('midnight'));
   });
 
   test('Scene 38 focuses on the riderless royal mule without hanging man', () => {
