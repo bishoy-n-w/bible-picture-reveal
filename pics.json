@@ -309,11 +309,11 @@
   },
   {
     "id": 42,
-    "correct_answer": "قصعة الثريد في حقل الحصادين والرياح النبوية (حبقوق النبي)",
-    "reference": "تتمة دانيال 14: 32-36",
-    "verse_text": "وَكَانَ حَبَقُوقُ النَّبِيُّ فِي أَرْضِ يَهُوذَا، وَقَدْ طَبَخَ طَبِيخًا وَثَرَدَ خُبْزًا فِي جَفْنَةٍ، وَكَانَ مُنْطَلِقًا إِلَى الْحَقْلِ لِيَحْمِلَهُ إِلَى الْحَصَّادِينَ.",
-    "prompt": "Cinematic rural shot: a wide clay bowl filled with steaming lentil pottage and chunks of broken flatbread sitting inside a woven reed basket in a sunny Judean wheat harvest field; iron reapers' sickles lie on wheat sheaves, while an abrupt, localized whirlwind spirals dust and golden chaff dramatically upward toward the azure sky, no angels shown --ar 16:9",
-    "prompt_ar": "مشهد ريفي سينمائي: وعاء طيني واسع مليء بثريد عدس ساخن يتصاعد منه البخار وقطع خبز مفتت داخل سلة قصب في حقل حصاد قمح يهوذي مشمس؛ مناجل حديدية ملقاة فوق حزم القمح، بينما دوامة ريح مفاجئة ترفع الغبار والقش الذهبي لأعلى نحو سماء زرقاء، دون ظهور ملائكة --ar 16:9"
+    "correct_answer": "شجرتا الضرو والسنديان في حديقة سوسنة (شهادة الشيخين المتناقضة)",
+    "reference": "تتمة دانيال 13: 54-58",
+    "verse_text": "«قُلْ لِي: تَحْتَ أَيَّةِ شَجَرَةٍ رَأَيْتَهُمَا؟» فَقَالَ: «تَحْتَ شَجَرَةِ الضَّرْوِ». ثُمَّ أَمَرَ بِإِحْضَارِ الآخَرِ، وَقَالَ لَهُ: «تَحْتَ أَيَّةِ شَجَرَةٍ؟» فَقَالَ: «تَحْتَ سِنْدِيَانَةٍ». فَقَالَ دَانِيآلُ: «حَقًّا لَقَدْ كَذَبْتَ عَلَى رَأْسِكَ!».",
+    "prompt": "Atmospheric historical landscape in an ancient private Babylonian walled orchard garden: on one side of a tiled limestone path stands a weeping, dark-green resinous Mastic tree with delicate leaves, and directly across the path stands a massive, gnarled ancient Holm Oak with dense, evergreen serrated foliage; in the background lies an ornate secluded marble bathing pool with bronze lion fountains surrounded by high stone garden walls with iron-bolted doors, warm late afternoon sunlight, cinematic realism --ar 16:9",
+    "prompt_ar": "مشهد طبيعي تاريخي سينمائي داخل حديقة بستان بابلية خاصة محاطة بأسوار عالية: على أحد جانبي ممر حجري مبلط يستقر شجر الضرو دائم الخضرة بأوراقه الرقيقة المتهدلة وقطرات صمغ راتنجي لامعة، وعلى الجانب الآخر تماماً تقف شجرة سنديان ضخمة معمرة ذات فروع قوية ملتوية وأوراق مسننة داكنة؛ وفي الخلفية تظهر بركة استحمام رخامية معزولة مع نوافير برونزية محاطة بأسوار حجرية شاهقة وأبواب مقفلة بمزالج حديدية، شمس العصر الدافئة --ar 16:9"
   },
   {
     "id": 43,

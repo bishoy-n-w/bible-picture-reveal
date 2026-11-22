@@ -727,19 +727,19 @@ window.PICS_DATA = [
     id: 42,
     image_url: "assets/img42.jpg",
     correct_answer: {
-      ar: "قصعة الثريد في حقل الحصادين والرياح النبوية (حبقوق النبي)",
-      en: "The earthen bowl of pottage and bread amidst a whirlwind in the harvest field"
+      ar: "شجرتا الضرو والسنديان في حديقة سوسنة (شهادة الشيخين المتناقضة)",
+      en: "The Mastic tree and the Holm Oak in Susanna's garden (Contradictory testimony of the elders)"
     },
     reference: {
-      ar: "تتمة دانيال 14: 32-36",
-      en: "Bel and the Dragon 1:33-36"
+      ar: "تتمة دانيال 13: 54-58",
+      en: "Daniel 13:54-58 (History of Susanna)"
     },
     verse_text: {
-      ar: "وَكَانَ حَبَقُوقُ النَّبِيُّ فِي أَرْضِ يَهُوذَا، وَقَدْ طَبَخَ طَبِيخًا وَثَرَدَ خُبْزًا فِي جَفْنَةٍ، وَكَانَ مُنْطَلِقًا إِلَى الْحَقْلِ لِيَحْمِلَهُ إِلَى الْحَصَّادِينَ.",
-      en: "Now there was in Judea a prophet called Habakkuk, and he had boiled pottage, and had broken bread in a bowl: and was going into the field, to carry it to the reapers."
+      ar: "«قُلْ لِي: تَحْتَ أَيَّةِ شَجَرَةٍ رَأَيْتَهُمَا؟» فَقَالَ: «تَحْتَ شَجَرَةِ الضَّرْوِ». ثُمَّ أَمَرَ بِإِحْضَارِ الآخَرِ، وَقَالَ لَهُ: «تَحْتَ أَيَّةِ شَجَرَةٍ؟» فَقَالَ: «تَحْتَ سِنْدِيَانَةٍ». فَقَالَ دَانِيآلُ: «حَقًّا لَقَدْ كَذَبْتَ عَلَى رَأْسِكَ!».",
+      en: "'Tell me, under what tree didst thou see them conversing together?' He said: 'Under a mastic tree.' And he commanded the other to come, and said to him: 'Under what tree?' And he said: 'Under a holm oak.' And Daniel said: 'Well hast thou also lied against thy own head!'"
     },
-    prompt: "Cinematic rural shot: a wide clay bowl filled with steaming lentil pottage and chunks of broken flatbread sitting inside a woven reed basket in a sunny Judean wheat harvest field; iron reapers' sickles lie on wheat sheaves, while an abrupt, localized whirlwind spirals dust and golden chaff dramatically upward toward the azure sky, no angels shown --ar 16:9",
-    prompt_ar: "مشهد ريفي سينمائي: وعاء طيني واسع مليء بثريد عدس ساخن يتصاعد منه البخار وقطع خبز مفتت داخل سلة قصب في حقل حصاد قمح يهوذي مشمس؛ مناجل حديدية ملقاة فوق حزم القمح، بينما دوامة ريح مفاجئة ترفع الغبار والقش الذهبي لأعلى نحو سماء زرقاء، دون ظهور ملائكة --ar 16:9"
+    prompt: "Atmospheric historical landscape in an ancient private Babylonian walled orchard garden: on one side of a tiled limestone path stands a weeping, dark-green resinous Mastic tree with delicate leaves, and directly across the path stands a massive, gnarled ancient Holm Oak with dense, evergreen serrated foliage; in the background lies an ornate secluded marble bathing pool with bronze lion fountains surrounded by high stone garden walls with iron-bolted doors, warm late afternoon sunlight, cinematic realism --ar 16:9",
+    prompt_ar: "مشهد طبيعي تاريخي سينمائي داخل حديقة بستان بابلية خاصة محاطة بأسوار عالية: على أحد جانبي ممر حجري مبلط يستقر شجر الضرو دائم الخضرة بأوراقه الرقيقة المتهدلة وقطرات صمغ راتنجي لامعة، وعلى الجانب الآخر تماماً تقف شجرة سنديان ضخمة معمرة ذات فروع قوية ملتوية وأوراق مسننة داكنة؛ وفي الخلفية تظهر بركة استحمام رخامية معزولة مع نوافير برونزية محاطة بأسوار حجرية شاهقة وأبواب مقفلة بمزالج حديدية، شمس العصر الدافئة --ar 16:9"
   },
   {
     id: 43,

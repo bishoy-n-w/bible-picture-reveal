@@ -430,9 +430,9 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(gameJsContent.includes('scrollIntoView'), 'js/game.js must scroll revelation card into view on reveal');
   });
 
-  test('Application version is updated to v5.15.0', () => {
+  test('Application version is updated to v5.16.0', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.15.0');
+    assert.strictEqual(window.APP_VERSION, 'v5.16.0');
   });
 });
 
@@ -1044,6 +1044,14 @@ describe('20. Extended 50-Scene Images Bank & Biblical Fidelity Tests', () => {
     const s39 = window.PICS_DATA.find(s => s.id === 39);
     assert.ok(s39.correct_answer.ar.includes('الكلب يركض'));
     assert.ok(s39.prompt.includes('dog'));
+  });
+
+  test('Scene 42 focuses on the Mastic tree and the Holm oak in Susanna garden', () => {
+    const s42 = window.PICS_DATA.find(s => s.id === 42);
+    assert.ok(s42.correct_answer.ar.includes('شجرتا الضرو والسنديان'));
+    assert.ok(s42.correct_answer.en.includes('Mastic tree and the Holm Oak'));
+    assert.ok(s42.reference.ar.includes('دانيال 13'));
+    assert.ok(s42.prompt.includes('Mastic') && s42.prompt.includes('Holm Oak'));
   });
 });
 
