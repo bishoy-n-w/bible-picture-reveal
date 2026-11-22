@@ -635,7 +635,7 @@ window.PICS_DATA = [
   },
   {
     id: 37,
-    image_url: "assets/img37.jpg",
+    image_url: "assets/img37.gif",
     correct_answer: {
       ar: "الترافيم ووسادة شعر المعزى في سرير داود (ميكال)",
       en: "The household idol and black goat-hair pillow disguised in bed"
@@ -653,7 +653,7 @@ window.PICS_DATA = [
   },
   {
     id: 38,
-    image_url: "assets/img38.jpg",
+    image_url: "assets/img38.gif",
     correct_answer: {
       ar: "البغل الملكي الهارب بسرج فارغ في غابة البلوط (موت أبشالوم)",
       en: "The riderless royal mule galloping through the dense oak forest"
@@ -671,7 +671,7 @@ window.PICS_DATA = [
   },
   {
     id: 39,
-    image_url: "assets/img39.jpg",
+    image_url: "assets/img39.gif",
     correct_answer: {
       ar: "طوبيا الشيخ الكفيف عند الباب والكلب يركض قادماً (عودة الابن)",
       en: "Blind old Tobit at the doorway as the dog runs ahead announcing his son"
@@ -689,7 +689,7 @@ window.PICS_DATA = [
   },
   {
     id: 40,
-    image_url: "assets/img40.jpg",
+    image_url: "assets/img40.gif",
     correct_answer: {
       ar: "ناموسية السرير وسيف أليفانا المعلق (يهوديت)",
       en: "The purple and gold bed netting and the scimitar on Holofernes' pillar"
@@ -707,14 +707,14 @@ window.PICS_DATA = [
   },
   {
     id: 41,
-    image_url: "assets/img41.jpg",
+    image_url: "assets/img41.gif",
     correct_answer: {
       ar: "كرات الزفت والشحم وشعر الماعز في القدر (تتمة دانيال)",
       en: "Boiling pitch, animal fat, and goat hair lumps on the brazier"
     },
     reference: {
-      ar: "تتمة دانيال 14: 26-27",
-      en: "Bel and the Dragon 1:27"
+      ar: "دانيال 14: 26-27",
+      en: "Daniel 14: 26-27"
     },
     verse_text: {
       ar: "فَأَخَذَ دَانِيآلُ زِفْتًا وَشَحْمًا وَشَعْرًا وَطَبَخَهَا مَعًا، وَصَنَعَ مِنْهَا كُتَلاً.",
