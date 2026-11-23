@@ -92,7 +92,7 @@ window.PICS_DATA = [
   },
   {
     id: 6,
-    image_url: "assets/img6.jpg",
+    image_url: "assets/img6.gif",
     correct_answer: {
       ar: "جيحزي يخفي الفضة والثياب التي أخذها من نعمان السرياني",
       en: "Gehazi concealing the silver and garments taken from Naaman the Syrian"
@@ -725,14 +725,14 @@ window.PICS_DATA = [
   },
   {
     id: 42,
-    image_url: "assets/img42.jpg",
+    image_url: "assets/img42.gif",
     correct_answer: {
       ar: "شجرتا الضرو والسنديان في حديقة سوسنة (شهادة الشيخين المتناقضة)",
       en: "The Mastic tree and the Holm Oak in Susanna's garden (Contradictory testimony of the elders)"
     },
     reference: {
-      ar: "تتمة دانيال 13: 54-58",
-      en: "Daniel 13:54-58 (History of Susanna)"
+      ar: "دانيال 13: 54-58",
+      en: "Daniel 13:54-58"
     },
     verse_text: {
       ar: "«قُلْ لِي: تَحْتَ أَيَّةِ شَجَرَةٍ رَأَيْتَهُمَا؟» فَقَالَ: «تَحْتَ شَجَرَةِ الضَّرْوِ». ثُمَّ أَمَرَ بِإِحْضَارِ الآخَرِ، وَقَالَ لَهُ: «تَحْتَ أَيَّةِ شَجَرَةٍ؟» فَقَالَ: «تَحْتَ سِنْدِيَانَةٍ». فَقَالَ دَانِيآلُ: «حَقًّا لَقَدْ كَذَبْتَ عَلَى رَأْسِكَ!».",
