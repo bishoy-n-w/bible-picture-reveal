@@ -1,8 +1,8 @@
 # أسرار ألواح الهيكل | مسابقة كشف الصورة الكتابية
-### Temple Codex Edition — Bilingual Servants Bible Picture Reveal (v5.18.0)
+### Temple Codex Edition — Bilingual Servants Bible Picture Reveal (v5.19.0)
 
-[![Tests](https://img.shields.io/badge/tests-91%20passed-success)](tests/game.test.js)
-[![Version](https://img.shields.io/badge/version-v5.18.0-gold)](js/version.js)
+[![Tests](https://img.shields.io/badge/tests-92%20passed-success)](tests/game.test.js)
+[![Version](https://img.shields.io/badge/version-v5.19.0-gold)](js/version.js)
 [![Architecture](https://img.shields.io/badge/architecture-offline--first-blue)](ARCHITECTURE.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](package.json)
 

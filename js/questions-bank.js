@@ -2522,7 +2522,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 82,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "كم كان عدد أنبياء البعل الذين تحدّاهم إيليا النبي على جبل الكرمل أمام كل الشعب؟",
       "en": "How many prophets of Baal did Elijah challenge on Mount Carmel before all the people of Israel?"
@@ -2615,20 +2615,20 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 85,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "كم ركبة في إسرائيل أبقى الرب لنفسه في عهد إيليا لم تجثُ للبعل ولم تقبله فم؟",
       "en": "How many knees in Israel did the LORD reserve for Himself who had not bowed to Baal nor kissed his image?"
     },
     "options": {
       "ar": [
-        "ألف رجل",
+        "ألف",
         "مئة وأربعون ألفاً",
         "عشرة آلاف",
         "سبعة آلاف"
       ],
       "en": [
-        "One thousand men",
+        "One thousand",
         "144,000",
         "Ten thousand",
         "Seven thousand"
@@ -2646,7 +2646,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 86,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ماذا كان أليشع النبي يفعل عندما مر به إيليا وطرح رداءه عليه ليدعوه للتلمذة؟",
       "en": "What was Elisha doing when Elijah passed by him and threw his mantle upon him to call him into discipleship?"
@@ -2677,7 +2677,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 87,
-    "level": 1,
+    "level": 3,
     "question": {
       "ar": "ما اسم النبي الأمين الذي سأله آخاب الملك في الحرب مع يهوشافاط وتنبأ بسقوط آخاب وموته في راموت جلعاد؟",
       "en": "Which prophet foretold Ahab's defeat and death at Ramoth Gilead when consulted by Ahab and Jehoshaphat?"
@@ -2708,7 +2708,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 88,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ما اسم الموضع الذي تاه فيه بنو إسرائيل واشتكوا لعدم وجود ماء فضرب موسى الصخرة مرتين بعصاه في قادش؟",
       "en": "At which wilderness site did the Israelites quarrel over lack of water where Moses struck the rock twice in Kadesh?"
@@ -2739,7 +2739,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 89,
-    "level": 1,
+    "level": 3,
     "question": {
       "ar": "ما اسم النهر الذي قطعه يعقوب لما كان عائداً إلى كنعان وصارع ملاك الرب هناك حتى مطلع الفجر؟",
       "en": "Which river did Jacob cross when returning to Canaan where he wrestled with the Angel until the break of dawn?"
@@ -2770,7 +2770,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 90,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ما الاسم الذي أطلقه يعقوب على المكان الذي صارع فيه ملاك الرب وقال: «لأَنِّي نَظَرْتُ اللهَ وَجْهًا لِوَجْهٍ، وَنُجِّيَتْ نَفْسِي»؟",
       "en": "What name did Jacob give to the place where he wrestled with God, declaring: 'For I have seen God face to face, and my life is preserved'?"
@@ -2801,7 +2801,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 91,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "كم كان عمر موسى النبي عندما وقف لأول مرة أمام فرعون مصر ليطالبه بإطلاق شعب إسرائيل؟",
       "en": "How old was Moses when he first stood before Pharaoh to demand the release of the Israelites from Egypt?"
@@ -2832,7 +2832,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 92,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ما اسم ابن موسى البكر الذي ولد له في مديان من صفورة ابنة يثرون؟",
       "en": "What was the name of Moses' firstborn son born to him in Midian by Zipporah daughter of Jethro?"
@@ -2863,20 +2863,20 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 93,
-    "level": 1,
+    "level": 3,
     "question": {
       "ar": "من هو الرجل الذي كان رئيس كتبة سليمان الملك ومعه يهوشافاط بن أخيلود مسجلاً؟",
       "en": "Who were the royal scribes of King Solomon mentioned alongside Jehoshaphat son of Ahilud the recorder?"
     },
     "options": {
       "ar": [
-        "أليحورف وأخيا ابنا شيشا",
+        "أخيا ابن شيشا",
         "صادوق",
         "بنايا بن يهوياداع",
         "ناثان"
       ],
       "en": [
-        "Elihoreph and Ahijah, sons of Shisha",
+        "Ahijah son of Shisha",
         "Zadok",
         "Benaiah son of Jehoiada",
         "Nathan"
@@ -2894,7 +2894,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 94,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ما اسم رئيس جيش داود الملك الذي قاد الجيوش في أغلب حروبه ومارس نفوذاً عسكرياً كبيراً؟",
       "en": "What was the name of King David's supreme military commander who led the armies in most of his wars?"
@@ -2925,7 +2925,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 95,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "من هو الرجل البنياميني الشرير الذي سبّ داود ورجمه بالحجارة والتراب وهو هارب من أبشالوم؟",
       "en": "Who was the Benjamite man of the house of Saul who cursed David and threw stones and dust at him as David fled from Absalom?"
@@ -2987,7 +2987,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 97,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ما اسم الصديق الوفي لداود الذي أرسله داود إلى أورشليم ليبطل مشورة أخيتوفل لأبشالوم؟",
       "en": "What faithful friend of David was sent back to Jerusalem to defeat and frustrate the counsel of Ahithophel?"
@@ -2997,13 +2997,13 @@ window.QUESTIONS_BANK = [
         "صادوق",
         "أبياثار",
         "بنايا",
-        "حوشاي الأركي"
+        "حوشاي"
       ],
       "en": [
         "Zadok",
         "Abiathar",
         "Benaiah",
-        "Hushai the Archite"
+        "Hushai"
       ]
     },
     "correctIndex": 3,
@@ -3018,7 +3018,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 98,
-    "level": 1,
+    "level": 3,
     "question": {
       "ar": "كم كان عدد أذرع البحر النحاسي العظيم الذي صنعه حيرام لسليمان في الهيكل من حافته إلى حافته؟",
       "en": "What was the diameter of the great bronze Sea made by Hiram for Solomon's temple from brim to brim?"
@@ -3049,7 +3049,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 99,
-    "level": 1,
+    "level": 3,
     "question": {
       "ar": "ما هما الاسمان اللذان أطلقهما سليمان الملك على العمودين النحاسيين العظيمين في رواق الهيكل؟",
       "en": "What names did King Solomon give to the two great bronze pillars set up in the vestibule of the temple?"
@@ -3080,7 +3080,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 100,
-    "level": 1,
+    "level": 3,
     "question": {
       "ar": "ما اسم العيد الذي احتفل به سليمان بتدشين الهيكل واستمر فيه الاحتفال أربعة عشر يوماً؟",
       "en": "At which sacred feast did King Solomon dedicate the temple, celebrating for fourteen days before all Israel?"
@@ -3142,7 +3142,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 102,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "ما اسم رئيس الخصيان البابلي الذي أوكل إليه نبوخذنصر تدريب دانيال ورفاقه وتغيير أسمائهم؟",
       "en": "What was the name of the master of the Babylonian eunuchs entrusted with training Daniel and his three companions?"

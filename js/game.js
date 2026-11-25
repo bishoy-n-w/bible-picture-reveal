@@ -739,7 +739,9 @@ class PictureRevealGame {
     if (!img || !canvas || !this.currentImage) return;
 
     const currentSequence = ++this.imageLoadSequence;
-    img.style.display = 'block';
+
+    // Prevent stale image bleed-through: hide image and canvas until new scene is fully loaded and decoded
+    img.style.display = 'none';
     canvas.style.display = 'none';
 
     const originalUrl = this.currentImage.image_url;

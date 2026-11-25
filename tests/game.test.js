@@ -454,9 +454,9 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(gameJsContent.includes('scrollIntoView'), 'js/game.js must scroll revelation card into view on reveal');
   });
 
-  test('Application version is updated to v5.18.0', () => {
+  test('Application version is updated to v5.19.0', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.18.0');
+    assert.strictEqual(window.APP_VERSION, 'v5.19.0');
   });
 });
 
@@ -466,6 +466,14 @@ describe('10. Phase 2 Deep Code Review & Bug Hardening Tests', () => {
     assert.ok(gameJsContent.includes('this.imageLoadSequence = 0;'), 'Must initialize imageLoadSequence');
     assert.ok(gameJsContent.includes('const currentSequence = ++this.imageLoadSequence;'), 'Must increment sequence on displayCurrentImage');
     assert.ok(gameJsContent.includes('if (currentSequence !== this.imageLoadSequence) return;'), 'Must guard in-flight image callbacks');
+  });
+
+  test('displayCurrentImage immediately isolates and hides stale image to prevent bleed-through', () => {
+    const gameJsContent = fs.readFileSync('js/game.js', 'utf8');
+    assert.ok(
+      gameJsContent.includes("img.style.display = 'none';") && gameJsContent.includes("canvas.style.display = 'none';"),
+      'Must immediately hide image and canvas on displayCurrentImage to prevent stale bleed-through'
+    );
   });
 
   test('Keyboard handler protects active input, select, and textarea elements', () => {

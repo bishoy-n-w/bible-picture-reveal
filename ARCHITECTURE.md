@@ -1,6 +1,6 @@
 # 🏛️ System Architecture & Engineering Specifications
 ## أسرار ألواح الهيكل | مسابقة كشف الصورة الكتابية (Temple Codex Edition)
-**Version:** 5.18.0  
+**Version:** 5.19.0  
 **Classification:** Offline-First Zero-Dependency Web Application (Single-Page Architecture)
 
 ---
@@ -144,14 +144,18 @@ interface ServantQuestion {
 
 ## 5. Concurrency, Timing & Security Hardening
 
-### 5.1 Multi-Format Image Resolution & Async Sequence Guard (`imageLoadSequence`)
+### 5.1 Multi-Format Image Resolution, Stale Ghosting Isolation & Sequence Guard (`imageLoadSequence`)
 To support animated/static GIFs alongside JPG, PNG, and WebP, the engine prioritizes the declared `image_url` and falls back across formats before drawing the procedural canvas:
 `[Declared URL (e.g. .gif)] ➔ [Candidate Formats (.jpg, .png, .webp, .jpeg)] ➔ [Procedural Canvas Fallback]`
 
-To resolve race conditions when moderators rapidly switch scenes, every image request increments a sequence token:
+To eliminate ghosting (where the previous scene's bitmap remains painted in the `<img>` element during background downloads), the engine immediately isolates and hides stale layers:
 ```javascript
 const currentSequence = ++this.imageLoadSequence;
-// Async image callbacks only resolve if sequence has not been superseded:
+// Immediately isolate stale layers to prevent previous scene bleeding through:
+img.style.display = 'none';
+canvas.style.display = 'none';
+
+// Async image callbacks only render when new bitmap is fully loaded, decoded, and matching sequence:
 img.onload = () => {
   if (currentSequence === this.imageLoadSequence) {
     img.style.display = 'block';
