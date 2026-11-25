@@ -7,7 +7,7 @@
 window.PICS_DATA = [
   {
     id: 1,
-    image_url: "assets/img1.jpg",
+    image_url: "assets/img1.gif",
     correct_answer: {
       ar: "غلام يوناثان يلتقط السهام (علامة النجاة لداود)",
       en: "Jonathan's lad retrieving the arrows (signal of safety for David)"
@@ -20,7 +20,7 @@ window.PICS_DATA = [
       ar: "وَقَالَ لِغُلاَمِهِ: «ارْكُضِ الْتَقِطِ السِّهَامَ الَّتِي أَنَا رَامِيهَا». وَبَيْنَمَا الْغُلاَمُ رَاكِضٌ رَمَى السَّهْمَ حَتَّى جَاوَزَهُ.",
       en: "And he said to his lad, 'Run, find now the arrows which I shoot.' As the lad ran, he shot an arrow beyond him."
     },
-    prompt: "Epic cinematic wide shot, a young boy running in a dry ancient field to pick up scattered wooden arrows, in the distant blurred background a man is hiding behind a massive rock, moody overcast sky, biblical historical setting, highly detailed, 8k --ar 16:9"
+    prompt: "Epic cinematic wide shot, a young boy running in a dry ancient field to pick up scattered wooden arrows, in the distant blurred background a blond nice looking man is hiding behind a massive far rock, moody overcast sky, biblical historical setting, highly detailed, 8k --ar 16:9"
   },
   {
     id: 2,
@@ -143,7 +143,7 @@ window.PICS_DATA = [
   },
   {
     id: 9,
-    image_url: "assets/img9.jpg",
+    image_url: "assets/img9.gif",
     correct_answer: {
       ar: "جدعون يعصر جزة الصوف ليمتلئ القدح ماءً",
       en: "Gideon wringing out the fleece of wool filling a bowl with water"
@@ -194,7 +194,7 @@ window.PICS_DATA = [
   },
   {
     id: 12,
-    image_url: "assets/img12.jpg",
+    image_url: "assets/img12.gif",
     correct_answer: {
       ar: "أواني الهيكل المسروقة وظل اليد التي تكتب على الحائط",
       en: "The looted temple vessels and the hand writing on the wall"
@@ -211,7 +211,7 @@ window.PICS_DATA = [
   },
   {
     id: 13,
-    image_url: "assets/img13.jpg",
+    image_url: "assets/img13.gif",
     correct_answer: {
       ar: "الشاب الهارب عارياً تاركاً إزاره (مرقس الرسول)",
       en: "The young man fleeing naked leaving his linen cloth (St. Mark)"
@@ -743,7 +743,7 @@ window.PICS_DATA = [
   },
   {
     id: 43,
-    image_url: "assets/img43.jpg",
+    image_url: "assets/img43.gif",
     correct_answer: {
       ar: "طاسة القلي البرونزية الضخمة المتوهجة على الفحم (2 المكابيين)",
       en: "The giant circular bronze pan glowing red-hot over the charcoal furnace"
@@ -756,7 +756,7 @@ window.PICS_DATA = [
       ar: "فَحَنِقَ الْمَلِكُ جِدًّا، وَأَمَرَ بِإِحْمَاءِ الطِّسَاسِ وَالْمَرَاجِلِ. فَلَمَّا أُحْمِيَتْ فِي الْحَالِ...",
       en: "Then the king being incensed with anger, commanded fryingpans and brazen caldrons to be made hot: which immediately being heated..."
     },
-    prompt: "Grim atmospheric macro in an ancient Hellenistic hall: a massive, thick circular bronze frying pan resting over a stone furnace bed of white-hot coals, its base glowing deep cherry red with intense heat waves warping the air; on a stone block beside it rest heavy iron tongs and shears, no human figures or violence shown --ar 16:9",
+    prompt: "Grim atmospheric macro in an ancient Hellenistic hall: a massive, thick circular bronze frying pot that would fit a whole human lying down, resting over a stone furnace bed of white-hot coals, its base glowing deep cherry red with intense heat waves warping the air; on a stone block beside it rest heavy iron tongs and shears (take care of proportions), soldier standing at the back --ar 16:9",
     prompt_ar: "لقطة ماكرو مهيبة داخل قاعة هيلينستية قديمة: طاسة قلي برونزية دائرية ضخمة وسميكة تستقر فوق كانون حجري من الجمر الأبيض المتوهج، وقاعدتها تتوهج بحمرة نارية ساطعة وموجات حرارة تموج في الهواء؛ وعلى كتلة حجرية بجوارها تستقر ملاقط ومقراضات حديدية ثقيلة، دون ظهور أشخاص --ar 16:9"
   },
   {
@@ -810,7 +810,7 @@ window.PICS_DATA = [
       ar: "فَقَالَ أَدُونِي بَازَقَ: «سَبْعُونَ مَلِكًا مَقْطُوعَةٌ أَبَاهِمُ أَيْدِيهِمْ وَأَرْجُلِهِمْ كَانُوا يَلْتَقِطُونَ تَحْتَ مَائِدَتِي. كَمَا فَعَلْتُ كَذلِكَ جَازَانِيَ اللهُ».",
       en: "And Adoni-Bezek said, 'Seventy kings with their thumbs and big toes cut off used to gather scraps under my table; as I have done, so God has repaid me.'"
     },
-    prompt: "Stark historical macro beneath a heavy wooden banquet table: scattered crusts of bread and meat bones on cold stone floor tiles; in the dim floor-level shadows, several hands with visibly amputated, scarred thumbs reach out to gather scraps from the dirt, while ornate bronze-greaved royal legs sit at the feast above, dark gritty realism --ar 16:9",
+    prompt: "Stark historical macro beneath a heavy wooden banquet table: scattered crusts of bread and meat bones on cold stone floor tiles; in the dim floor-level shadows, several hands, all of them with visibly amputated thumbs reach out to gather scraps from the dirt, while ornate bronze-greaved royal legs sit at the feast above, dark gritty realism --ar 16:9",
     prompt_ar: "لقطة تاريخية قاسية أسفل مائدة طعام خشبية ضخمة: كسرات خبز وعظام لحم متناثرة على بلاط حجري بارد؛ وفي ظلال الأرضية تمتد أيدٍ ذات إبهامات مبتورة وبها ندوب قديمة لتلتقط الفتات من التراب، بينما في الأعلى تجلس سيقان ملكية بدروع برونزية فخمة، واقعية درامية --ar 16:9"
   },
   {
