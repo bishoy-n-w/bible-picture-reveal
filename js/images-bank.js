@@ -833,7 +833,7 @@ window.PICS_DATA = [
   },
   {
     id: 48,
-    image_url: "assets/img48.jpg",
+    image_url: "assets/img48.gif",
     correct_answer: {
       ar: "الباب الحديدي الضخم المنفتح ذاتياً في الليل (نجاة بطرس)",
       en: "The massive iron city gate with heavy bolts sliding open by themselves"
@@ -851,7 +851,7 @@ window.PICS_DATA = [
   },
   {
     id: 49,
-    image_url: "assets/img49.jpg",
+    image_url: "assets/img49.gif",
     correct_answer: {
       ar: "حزام بولس الذي قيد به أغابوس يديه ورجليه (نبوة القيود)",
       en: "Paul's long leather girdle bound around Agabus the prophet's hands and feet"
@@ -869,7 +869,7 @@ window.PICS_DATA = [
   },
   {
     id: 50,
-    image_url: "assets/img50.jpg",
+    image_url: "assets/img50.gif",
     correct_answer: {
       ar: "حجارة داود الملساء الخمسة في كيس الرعاة مع المقلاع (وادي البطم)",
       en: "The five smooth stones chosen from the brook resting in the shepherd's bag with the sling"
