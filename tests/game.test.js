@@ -454,9 +454,9 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(gameJsContent.includes('scrollIntoView'), 'js/game.js must scroll revelation card into view on reveal');
   });
 
-  test('Application version is updated to v5.19.0', () => {
+  test('Application version is updated to v5.19.1', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.19.0');
+    assert.strictEqual(window.APP_VERSION, 'v5.19.1');
   });
 });
 

@@ -3204,7 +3204,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 104,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "كم قامة قاس الملاحون عمق البحر لما اقتربوا من اليابسة في سفر الأعمال 27؟",
       "en": "How many fathoms did the sailors measure when taking soundings near land during the shipwreck in Acts 27?"
@@ -3266,7 +3266,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 106,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "ما اسم الرجل الذي اشترى منه داود بيدر الحنطة ليبني مذبحاً للرب لرفع الوباء عن الشعب؟",
       "en": "From whom did David purchase the threshing floor to build an altar to the LORD to stay the plague?"
@@ -3390,7 +3390,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 110,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "ما اسم والي السامرة الذي استهزأ بنحميا وقاوم بشدة بناء سور أورشليم؟",
       "en": "Who was the governor who mocked Nehemiah and fiercely opposed the rebuilding of Jerusalem's walls?"
