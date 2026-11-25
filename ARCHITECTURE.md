@@ -1,6 +1,6 @@
 # 🏛️ System Architecture & Engineering Specifications
 ## أسرار ألواح الهيكل | مسابقة كشف الصورة الكتابية (Temple Codex Edition)
-**Version:** 5.17.0  
+**Version:** 5.18.0  
 **Classification:** Offline-First Zero-Dependency Web Application (Single-Page Architecture)
 
 ---
@@ -80,6 +80,12 @@ stateDiagram-v2
 
     GameBoard --> WelcomeScreen: Click Home Icon (Return Home)
 ```
+
+### 3.1 Grid Difficulty Allocation: Center Keystone Architecture
+The 3×3 stone slab matrix employs a **Center Keystone** architectural design:
+- **Center Tile (Index 4 / Tile #5):** Permanently allocated to **Level 3 (Mastery ✦✦✦ Keystone)** on every board. Because the center represents the visual focal point of biblical scenes, unlocking it requires solving the most rigorous challenge.
+- **Perimeter Ring (Indices 0, 1, 2, 3, 5, 6, 7, 8):** Shuffled randomly from the remaining array $[1, 1, 1, 2, 2, 2, 3, 3]$.
+- **Guaranteed Parity:** Total board counts strictly maintain the fair 3-3-3 balance (3 Level 1, 3 Level 2, 3 Level 3) across every round.
 
 ---
 

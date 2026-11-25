@@ -1375,7 +1375,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 45,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "من هو الوالي الروماني الذي ارتعب لما حاوره بولس عن البر والتعفف والدينونة العتيدة؟",
       "en": "Who was the Roman governor who trembled as Paul reasoned about righteousness, self-control, and the judgment to come?"
@@ -1406,7 +1406,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 46,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "من هو الملك الذي قال لبولس الرسول في قيصرية: «بِقَلِيل تُقْنِعُنِي أَنْ أَصِيرَ مَسِيحِيًّا»؟",
       "en": "Which king said to the Apostle Paul in Caesarea: 'You almost persuade me to become a Christian'?"
@@ -1468,7 +1468,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 48,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ما اسم الجزيرة التي نجا إليها ركاب سفينة بولس المكسورة وخرجت أفعى ونشبت في يد بولس؟",
       "en": "What was the name of the island where the shipwreck survivors landed and a viper bit Paul's hand without harming him?"
@@ -1499,7 +1499,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 49,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "كم سنة مكث بولس الرسول في روما في بيت استأجره لنفسه يكرز بملكوت الله بلا مانع؟",
       "en": "How many whole years did the Apostle Paul dwell in his own rented house in Rome preaching the kingdom of God?"
@@ -1561,7 +1561,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 51,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "من هو النبي الصغير الذي وبخ بني إسرائيل لأنهم أتوا بقرابين عمياء وعرجاء وسرقوا الرب في العشور؟",
       "en": "Which minor prophet rebuked the priests for offering blind and lame sacrifices and robbing God in tithes and offerings?"
@@ -1592,7 +1592,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 52,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ما اسم النبي الذي رأى وادياً مليئاً بعظام يابسة جداً وقال له الرب أن يتنبأ ليدخل فيها الروح؟",
       "en": "Which prophet saw a valley full of very dry bones and was commanded by the LORD to prophesy to the breath to enter them?"
@@ -1631,13 +1631,13 @@ window.QUESTIONS_BANK = [
     "options": {
       "ar": [
         "فيليتس",
-        "إسكندر النحاس",
+        "إسكندر",
         "هيميناوس",
         "ديمتريوس"
       ],
       "en": [
         "Philetus",
-        "Alexander the coppersmith",
+        "Alexander",
         "Hymenaeus",
         "Demetrius"
       ]
@@ -1685,7 +1685,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 55,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "من هو الشخص الذي كتب رسالة رومية بيده بإملاء بولس الرسول ووجه تحيته في الإصحاح 16؟",
       "en": "Who wrote down the Epistle to the Romans by Paul's dictation and sent his personal greeting in chapter 16?"
@@ -1718,7 +1718,7 @@ window.QUESTIONS_BANK = [
     "id": 56,
     "level": 1,
     "question": {
-      "ar": "كم كان عدد المجالس العشارية (الخبز) التي أشبع بها المسيح 4000 رجل وكم سلة رفعت من الكسر؟",
+      "ar": "كم كان عدد الخبز التي أشبع بها المسيح 4000 رجل وكم سلة رفعت من الكسر؟",
       "en": "How many loaves did Jesus multiply to feed the four thousand, and how many baskets of leftover fragments were taken up?"
     },
     "options": {
@@ -1749,7 +1749,7 @@ window.QUESTIONS_BANK = [
     "id": 57,
     "level": 1,
     "question": {
-      "ar": "ما اسم رئيس دير الكهنة الفريسيين الذي دافع عن الرسل وقال لليهود إن كان هذا الرأي من الناس فسوف ينتقض؟",
+      "ar": "ما هو اسم الفريسيي المعلم الذي دافع عن الرسل وقال لليهود إن كان هذا الرأي من الناس فسوف ينتقض؟",
       "en": "What was the name of the respected Pharisee doctor of the law who told the Sanhedrin that if this work is of men it will come to nothing?"
     },
     "options": {
@@ -1778,7 +1778,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 58,
-    "level": 1,
+    "level": 3,
     "question": {
       "ar": "ما اسم البئر التي حفرها رعاة إسحق فخاصمهم عليها رعاة جرار قائلين لنا الماء؟",
       "en": "What was the name of the well Isaac's herdsmen dug, over which the herdsmen of Gerar quarreled saying, 'The water is ours'?"
@@ -1840,7 +1840,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 60,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "من هو الملك الصالح الذي أزال المرتفعات وكسر تمثال حية النحاس (نهشتان) لأن بني إسرائيل عبدوها؟",
       "en": "Which righteous king of Judah removed the high places and broke in pieces the bronze serpent Nehushtan that Israel had idolized?"
@@ -2119,7 +2119,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 69,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "من هو التلميذ الذي أحضر الصبي الذي معه خمسة أرغفة شعير وسمكتان في معجزة الخمسة آلاف؟",
       "en": "Which disciple brought the young boy with five barley loaves and two small fish to Jesus at the feeding of the five thousand?"
@@ -2181,7 +2181,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 71,
-    "level": 1,
+    "level": 3,
     "question": {
       "ar": "من هو النبي الذي كتب نبوة كاملة عبارة عن رؤيا موجهة ضد آدوم الشرير المتكبر؟",
       "en": "Which prophet recorded a complete book consisting of a single vision of judgment against proud Edom?"
@@ -2212,7 +2212,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 72,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ما اسم المدينة التي ذهب إليها يونان في البداية هارباً في السفينة ليمضي إلى ترشيش؟",
       "en": "To which port city did the prophet Jonah flee to find a ship sailing to Tarshish away from the presence of the LORD?"
@@ -2274,7 +2274,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 74,
-    "level": 1,
+    "level": 3,
     "question": {
       "ar": "من هو النبي الذي صرخ في إصحاحه الأخير برؤيا بهجة: «فَمَعَ أَنَّهُ لاَ يُزْهِرُ التِّينُ... فَإِنِّي أَبْتَهِجُ بِالرَّبِّ وَأَفْرَحُ بِإِلهِ خَلاَصِي»؟",
       "en": "Which prophet concluded his book rejoicing: 'Though the fig tree may not blossom... Yet I will rejoice in the LORD, I will joy in the God of my salvation'?"
@@ -2429,9 +2429,9 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 79,
-    "level": 1,
+    "level": 2,
     "question": {
-      "ar": "ما اسم الملك الشاب الذي كان عمره سبع سنين لما مسحه يهوياداع الكاهن ملكاً في الهيكل وقتلت أمه الشريرة عثليا؟",
+      "ar": "ما اسم الملك الشاب الذي كان عمره سبع سنين لما مسحه يهوياداع الكاهن ملكاً في الهيكل لما قتلت عثليا الشريرة؟",
       "en": "What was the name of the boy king who was seven years old when Jehoiada the priest anointed him in the temple after wicked Athaliah was overthrown?"
     },
     "options": {
@@ -2491,7 +2491,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 81,
-    "level": 1,
+    "level": 3,
     "question": {
       "ar": "أين اختبأ إيليا النبي بعد إعلانه انقطاع المطر وكانت الغربان تعوله بخبز ولحم صباحاً ومساءً؟",
       "en": "Where did Elijah hide after declaring the drought, where ravens brought him bread and meat morning and evening?"

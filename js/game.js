@@ -602,12 +602,19 @@ class PictureRevealGame {
      POOL MANAGEMENT & RANDOM SHUFFLING
      ========================================================================== */
   generateRandomDifficultyMap() {
-    // Fair 3-3-3 distribution: 3 Level 1 (Advanced ✦), 3 Level 2 (Deep ✦✦), 3 Level 3 (Mastery ✦✦✦)
-    const baseLevels = [1, 1, 1, 2, 2, 2, 3, 3, 3];
-    const shuffled = this.shuffleArray(baseLevels);
+    // Fair 3-3-3 distribution with Fixed Center Keystone:
+    // Center tile (index 4 / tile 5) is permanently fixed to Level 3 (Mastery ✦✦✦ Keystone).
+    // The remaining 8 perimeter positions shuffle exactly 3 Level 1 (Advanced ✦), 3 Level 2 (Deep ✦✦), and 2 Level 3 (Mastery ✦✦✦).
+    const outerLevels = [1, 1, 1, 2, 2, 2, 3, 3];
+    const shuffledOuter = this.shuffleArray(outerLevels);
     const map = {};
+    let outerIdx = 0;
     for (let i = 0; i < 9; i++) {
-      map[i] = shuffled[i];
+      if (i === 4) {
+        map[i] = 3;
+      } else {
+        map[i] = shuffledOuter[outerIdx++];
+      }
     }
     return map;
   }

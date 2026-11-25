@@ -1,8 +1,8 @@
 # أسرار ألواح الهيكل | مسابقة كشف الصورة الكتابية
-### Temple Codex Edition — Bilingual Servants Bible Picture Reveal (v5.17.0)
+### Temple Codex Edition — Bilingual Servants Bible Picture Reveal (v5.18.0)
 
-[![Tests](https://img.shields.io/badge/tests-90%20passed-success)](tests/game.test.js)
-[![Version](https://img.shields.io/badge/version-v5.17.0-gold)](js/version.js)
+[![Tests](https://img.shields.io/badge/tests-91%20passed-success)](tests/game.test.js)
+[![Version](https://img.shields.io/badge/version-v5.18.0-gold)](js/version.js)
 [![Architecture](https://img.shields.io/badge/architecture-offline--first-blue)](ARCHITECTURE.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](package.json)
 
@@ -47,8 +47,9 @@ flowchart TD
 - **تدقيق لغوي صارم (Zero Giveaways):** خلو كافة الخيارات من الأقواس التفسيرية `(...)`، وتماثل أطوال التراكيب الأربعة، وعشوائية موضع الإجابة الصحيحة بنسبة متوازنة (25% لكل من 1، 2، 3، 4).
 - ظهور **بطاقة كشف الإجابة والآية الكاملة** بعد كل إجابة موثقة بالشاهد ونصوص الآيات الكاملة من الفاندايك و NKJV دون إغلاق تلقائي متسرع.
 
-### 3. التوزيع العشوائي الديناميكي للصعوبات (3-3-3 Dynamic Randomization)
-- يخلط النظام عشوائياً 3 مربعات متقدمة (✦)، 3 مربعات عميقة (✦✦)، و 3 مربعات فائقة (✦✦✦) عبر المواضع التسعة في كل جولة جديدة لمنع حفظ مواقع الصعوبات وزيادة التشويق.
+### 3. معمارية حجر الزاوية الأوسط والتوزيع العادل (Center Keystone & 3-3-3 Balance)
+- **اللوح الأوسط حجر زاوية فائق (Center Keystone ✦✦✦):** تثبيت اللوح المركزي رقم 5 (index 4) دائماً للمستوى الثالث (فائق الصعوبة)، لحماية البؤرة البصرية للمشهد من الكشف السهل المبكر ومكافأة الفرق الجريئة التي تجيب على أصعب الأسئلة.
+- **التوزيع المحيطي العشوائي العادل (Fair 3-3-3 Parity):** تخلط الألواح الثمانية المحيطية عشوائياً بين 3 ألواح متقدمة (✦)، 3 ألواح عميقة (✦✦)، ولوحين فائقين (✦✦✦)، مما يضمن تحقيق توازن عددي صارم (3 من كل مستوى) في كل جولة مع عنصر مفاجأة متجدد.
 
 ### 4. المؤقت التنازلي التكيفي ونمط الوقت اللانهائي (Wall-Clock Delta Timer)
 - شريحة تحكم مدمجة لتحديد وقت السؤال من 15 إلى 120 ثانية، مع حفظ التفضيل محلياً في المتصفح.

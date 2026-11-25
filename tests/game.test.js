@@ -268,7 +268,15 @@ describe('4. 3x3 Grid Dynamic Randomized Difficulty Allocation Tests', () => {
     assert.strictEqual(counts[3], 3, 'Must have exactly 3 Level 3 tiles');
   });
 
-  test('Allocation of levels to tiles is randomized across multiple rounds', () => {
+  test('Center tile (index 4 / tile 5) is permanently allocated to Level 3 (Keystone)', () => {
+    const game = new global.PictureRevealGame();
+    for (let round = 0; round < 50; round++) {
+      const map = game.generateRandomDifficultyMap();
+      assert.strictEqual(map[4], 3, `Round ${round + 1}: Center tile (index 4) must always be Level 3`);
+    }
+  });
+
+  test('Allocation of levels to outer tiles is randomized across multiple rounds', () => {
     const game = new global.PictureRevealGame();
     const allocations = new Set();
     for (let round = 0; round < 20; round++) {
@@ -446,9 +454,9 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(gameJsContent.includes('scrollIntoView'), 'js/game.js must scroll revelation card into view on reveal');
   });
 
-  test('Application version is updated to v5.17.0', () => {
+  test('Application version is updated to v5.18.0', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.17.0');
+    assert.strictEqual(window.APP_VERSION, 'v5.18.0');
   });
 });
 
