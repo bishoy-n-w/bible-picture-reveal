@@ -21,13 +21,13 @@ window.QUESTIONS_BANK = [
         "يوئيل",
         "ميخا",
         "عاموس",
-        "هوشع بن بئيري"
+        "هوشع"
       ],
       "en": [
         "Joel",
         "Micah",
         "Amos",
-        "Hosea son of Beeri"
+        "Hosea"
       ]
     },
     "correctIndex": 3,
@@ -42,7 +42,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 2,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ما هو اسم الجبل الذي صعد عليه إبراهيم ليقدم إسحق ذبيحة لله؟",
       "en": "What was the name of the land and mountain where Abraham went up to offer Isaac as a sacrifice to God?"
@@ -228,7 +228,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 8,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "من هو القاضي الذي ضرب ستمئة رجل من الفلسطينيين بمنساس البقر فقط؟",
       "en": "Which judge struck down six hundred Philistines with an oxgoad and delivered Israel?"
@@ -321,7 +321,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 11,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "كم سنة عاش إبراهيم الخليل بحسب سفر التكوين؟",
       "en": "How many years did Abraham live according to the Book of Genesis?"
@@ -476,7 +476,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 16,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ما هي المعجزة التي صنعها أليشع النبي لجيش إسرائيل وإدام حين كادوا يموتون عطشاً؟",
       "en": "What miracle did Elisha perform for the armies of Israel and Edom when they were perishing of thirst during their campaign?"
@@ -538,7 +538,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 18,
-    "level": 1,
+    "level": 3,
     "question": {
       "ar": "كم وزنة من الذهب أهدتها ملكة سبأ للملك سليمان عند زيارتها لأورشليم؟",
       "en": "How many talents of gold did the Queen of Sheba give to King Solomon during her visit to Jerusalem?"
@@ -600,7 +600,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 20,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ما اسم المكان الذي اشترى فيه إبراهيم مغارة المكفيلة لدفن سارة زوجته؟",
       "en": "In what location did Abraham purchase the field and cave of Machpelah to bury his wife Sarah?"
@@ -693,7 +693,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 23,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ما اسم المرأة التي قتلت سيسرا قائد جيش يابين بوتد الخيمة بعد نومه؟",
       "en": "What was the name of the woman who killed Sisera, commander of Jabin's army, with a tent peg?"
@@ -724,7 +724,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 24,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ما اسم الموضع الذي رأى فيه يعقوب السلم المنصوب ورأسه يمس السماء وملائكة الله تصعد وتنزل؟",
       "en": "Where did Jacob see the ladder set up on earth with its top reaching to heaven and angels ascending and descending?"
@@ -755,7 +755,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 25,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "كم يوماً مكث طوفان نوح وتعاظمت المياه على الأرض حتى غطت رؤوس الجبال؟",
       "en": "How many days did the waters of Noah's flood prevail on the earth covering the highest mountains?"
@@ -786,7 +786,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 26,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ما اسم الرجل الذي سقط ميتاً عندما لمس تابوت العهد بيده لما انحرفت الثيران في بيدر ناخون؟",
       "en": "Who died instantly when he took hold of the ark of God with his hand because the oxen stumbled at Nachon's threshing floor?"
@@ -817,7 +817,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 27,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "من هو الرجل الذي بارك الرب بيته وكل ما له بسبب بقاء تابوت الرب في بيته ثلاثة أشهر؟",
       "en": "Whose house and all that he had did the LORD bless because the ark of the LORD remained in his house for three months?"
@@ -848,7 +848,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 28,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "ما اسم المدينة التي كان شمشون محصوراً فيها فقام نصف الليل وخلع مصراعي بابها وقائمتيها؟",
       "en": "From which Philistine city did Samson arise at midnight and pull up the doors of the city gate, posts, and bar?"
@@ -873,8 +873,8 @@ window.QUESTIONS_BANK = [
       "en": "Judges 16: 3"
     },
     "verse": {
-      "ar": "فَاضْطَجَعَ شَمْشُونُ إِلَى نِصْفِ اللَّيْلِ، ثُمَّ قَامَ فِي نِصْفِ اللَّيْلِ وَأَخَذَ مِصْرَاعَيْ بَابِ الْمَدِينَةِ وَالْقَائِمَتَيْنِ وَقَلَعَهُمَا مَعَ الْعَارِضَةِ...",
-      "en": "And Samson lay low till midnight; then he arose at midnight, took hold of the doors of the gate of the city and the two gateposts, pulled them up, bar and all, put them on his shoulders, and carried them to the top of the hill that faces Hebron."
+      "ar": "فثُمَّ ذَهَبَ شَمْشُونُ إِلَى غَزَّةََ ...اضْطَجَعَ شَمْشُونُ إِلَى نِصْفِ اللَّيْلِ، ثُمَّ قَامَ فِي نِصْفِ اللَّيْلِ وَأَخَذَ مِصْرَاعَيْ بَابِ الْمَدِينَةِ وَالْقَائِمَتَيْنِ وَقَلَعَهُمَا مَعَ الْعَارِضَةِ...",
+      "en": "Then Samson went to Gaza...And Samson lay low till midnight; then he arose at midnight, took hold of the doors of the gate of the city and the two gateposts, pulled them up, bar and all, put them on his shoulders, and carried them to the top of the hill that faces Hebron."
     }
   },
   {
@@ -941,7 +941,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 31,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "من هو النبي الذي كتب: «وَأَمَّا أَنْتِ يَا بَيْتَ لَحْمِ أَفْرَاتَةَ... مِنْكِ يَخْرُجُ لِي الَّذِي يَكُونُ مُتَسَلِّطًا عَلَى إِسْرَائِيلَ»؟",
       "en": "Which prophet prophesied: 'But you, Bethlehem Ephrathah... out of you shall come forth to Me The One to be Ruler in Israel'?"
@@ -1003,7 +1003,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 33,
-    "level": 1,
+    "level": 2,
     "question": {
       "ar": "كم سمكة كبيرة صعدت في الشبكة بعد القيامة عند بحيرة طبرية ولم تتخرق الشبكة؟",
       "en": "How many large fish were drawn up in the unbroken net on the Sea of Tiberias after the resurrection?"

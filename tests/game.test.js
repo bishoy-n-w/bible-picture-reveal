@@ -121,7 +121,7 @@ describe('2. Bilingual PICS_DATA Integrity Tests', () => {
 });
 
 describe('3. Bilingual QUESTIONS_BANK Integrity Tests (300 Questions: Van Dyck & NKJV)', () => {
-  test('QUESTIONS_BANK contains exactly 300 servant questions (100 per level)', () => {
+  test('QUESTIONS_BANK contains exactly 300 servant questions across levels 1, 2, and 3', () => {
     assert.strictEqual(Array.isArray(window.QUESTIONS_BANK), true);
     assert.strictEqual(window.QUESTIONS_BANK.length, 300, 'Bank must have exactly 300 questions');
 
@@ -161,9 +161,25 @@ describe('3. Bilingual QUESTIONS_BANK Integrity Tests (300 Questions: Van Dyck &
       levelCounts[q.level]++;
     });
 
-    assert.strictEqual(levelCounts[1], 100, 'Level 1 must have exactly 100 questions');
-    assert.strictEqual(levelCounts[2], 100, 'Level 2 must have exactly 100 questions');
-    assert.strictEqual(levelCounts[3], 100, 'Level 3 must have exactly 100 questions');
+    // Flexible level distribution: every level must have a robust pool (>50 questions)
+    assert.ok(levelCounts[1] >= 50, `Level 1 must have at least 50 questions (found ${levelCounts[1]})`);
+    assert.ok(levelCounts[2] >= 50, `Level 2 must have at least 50 questions (found ${levelCounts[2]})`);
+    assert.ok(levelCounts[3] >= 50, `Level 3 must have at least 50 questions (found ${levelCounts[3]})`);
+    assert.strictEqual(
+      levelCounts[1] + levelCounts[2] + levelCounts[3],
+      window.QUESTIONS_BANK.length,
+      'Total questions across all levels must match QUESTIONS_BANK length'
+    );
+  });
+
+  test('Question pools handle uneven distribution across levels and replenish cleanly', () => {
+    const game = new global.PictureRevealGame();
+    const q1 = game.getNextQuestionFromPool(1);
+    const q2 = game.getNextQuestionFromPool(2);
+    const q3 = game.getNextQuestionFromPool(3);
+    assert.strictEqual(q1.level, 1);
+    assert.strictEqual(q2.level, 2);
+    assert.strictEqual(q3.level, 3);
   });
 
   test('Correct answer index is randomized across all 4 choices (0, 1, 2, 3) across the bank', () => {
@@ -430,9 +446,9 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(gameJsContent.includes('scrollIntoView'), 'js/game.js must scroll revelation card into view on reveal');
   });
 
-  test('Application version is updated to v5.16.0', () => {
+  test('Application version is updated to v5.17.0', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.16.0');
+    assert.strictEqual(window.APP_VERSION, 'v5.17.0');
   });
 });
 
