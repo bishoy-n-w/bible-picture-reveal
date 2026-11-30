@@ -3576,7 +3576,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 116,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "ما اسم والد إستير بالتبني وابن عمها الذي كان يجلس عند باب الملك واكتشف مؤامرة بغثان وتيرش؟",
       "en": "Who was Esther's cousin and adoptive guardian who sat at the king's gate and uncovered the plot against the king?"
@@ -3585,13 +3585,13 @@ window.QUESTIONS_BANK = [
       "ar": [
         "هامان",
         "ميموخان",
-        "مردخاي بن يائير",
+        "مردخاي",
         "حربونا"
       ],
       "en": [
         "Haman",
         "Memucan",
-        "Mordecai son of Jair",
+        "Mordecai",
         "Harbonah"
       ]
     },
@@ -3607,7 +3607,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 117,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "كم كان ارتفاع الخشبة التي أعدها هامان الشرير ليصلب عليها مردخاي فصلب هو عليها؟",
       "en": "How high was the gallows that Haman constructed to hang Mordecai, upon which he himself was hanged?"
@@ -3638,7 +3638,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 118,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "ما هو العيد اليهودي المذكور في سفر إستير الذي يحتفل فيه اليهود بنجاتهم من مؤامرة هامان؟",
       "en": "What Jewish festival instituted in the Book of Esther commemorates the deliverance of the Jews from Haman's plot?"
@@ -3669,7 +3669,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 119,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "من هو النبي الذي سأل الرب في الإصحاح الأول: «حَتَّى مَتَى يَا رَبُّ أَدْعُو وَأَنْتَ لاَ تَسْمَعُ؟»؟",
       "en": "Which prophet opened his prophecy crying: 'O LORD, how long shall I cry, and You will not hear?'"
@@ -3700,7 +3700,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 120,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "ما هي الشجرة التي استظل تحتها إيليا في البرية وطلب الموت لنفسه قبل أن يطعمه الملاك كعكة رضف وكوز ماء؟",
       "en": "Under which desert tree did Elijah sit down and pray that he might die before an angel refreshed him with cake and water?"
@@ -3762,7 +3762,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 122,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "من هو الرجل الذي ذبح ابنه البكر وأصغر أولاده لما بنى أريحا وفق نبوة يشوع بن نون؟",
       "en": "Who laid the foundation of Jericho at the cost of his firstborn Abiram and set up its gates at the cost of his youngest son Segub?"
@@ -3824,7 +3824,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 124,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "ما اسم الرجل الذي سأله داود قائلاً: «أَمِنْ سَلاَمٍ لِلْفَتَى أَبْشَالُومَ؟» عند وصول أخبار المعركة؟",
       "en": "What anxious question did King David ask the messengers arriving from the battle in the forest of Ephraim?"
@@ -3832,7 +3832,7 @@ window.QUESTIONS_BANK = [
     "options": {
       "ar": [
         "يوآب",
-        "أخيماص",
+        "أخيمعص",
         "بنايا",
         "إيتاي"
       ],
@@ -3849,7 +3849,7 @@ window.QUESTIONS_BANK = [
       "en": "2 Samuel 18: 29"
     },
     "verse": {
-      "ar": "فَقَالَ الْمَلِكُ: «أَسَلاَمٌ لِلْفَتَى أَبْشَالُومَ؟» فَقَالَ أَخِيمَاعَصُ: «رَأَيْتُ جُمْهُورًا عَظِيمًا... وَلكِنِّي لَمْ أَعْلَمْ مَاذَا».",
+      "ar": "فَقَالَ الْمَلِكُ: «أَسَلاَمٌ لِلْفَتَى أَبْشَالُومَ؟» فَقَالَ أَخِيمَعَصُ: «رَأَيْتُ جُمْهُورًا عَظِيمًا... وَلكِنِّي لَمْ أَعْلَمْ مَاذَا».",
       "en": "The king said, 'Is the young man Absalom safe?' Ahimaaz answered, 'When Joab sent the king’s servant and me your servant, I saw a great tumult, but I did not know what it was about.'"
     }
   },
@@ -4010,7 +4010,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 130,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "ما الاسم الذي أطلقته زوجة فينحاس على طفلها عند ولادته وهي تموت وقالت: «زَالَ الْمَجْدُ مِنْ إِسْرَائِيلَ»؟",
       "en": "What name did Phinehas's dying wife give to her newborn child, declaring: 'The glory has departed from Israel'?"
@@ -4167,24 +4167,24 @@ window.QUESTIONS_BANK = [
     "id": 135,
     "level": 2,
     "question": {
-      "ar": "ما اسم المدينة التي صعد إليها إلقانة وحنة سنوياً ليسجدوا ويذبحوا لرب الجنود في شيلوه؟",
-      "en": "From which city did Elkanah and Hannah travel annually to worship and sacrifice to the LORD of hosts in Shiloh?"
+      "ar": "ما اسم المدينة التي صعد إليها إلقانة وحنة سنوياً ليسجدوا ويذبحوا لرب الجنود؟",
+      "en": "From which city did Elkanah and Hannah travel annually to worship and sacrifice to the LORD of hosts?"
     },
     "options": {
       "ar": [
         "بيت لحم",
-        "أورشليم",
+        "شيلوه",
         "الرامة",
         "حبرون"
       ],
       "en": [
         "Bethlehem",
-        "Jerusalem",
+        "Shiloh",
         "Ramah",
         "Hebron"
       ]
     },
-    "correctIndex": 2,
+    "correctIndex": 1,
     "reference": {
       "ar": "1 صموئيل 1: 3",
       "en": "1 Samuel 1: 3"
@@ -4196,7 +4196,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 136,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "كم كان عدد السنوات التي قضى فيها داود ملكاً على كل إسرائيل ويهوذا في أورشليم وحبرون؟",
       "en": "How many total years did David reign over Israel and Judah, including his reign in Hebron and Jerusalem?"
@@ -4227,7 +4227,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 137,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "من هو النبي الذي سار حافياً وعرياناً ثلاث سنين آية وأعجوبة على مصر وكوش؟",
       "en": "Which prophet walked naked and barefoot for three years as a sign and wonder against Egypt and Ethiopia?"
@@ -4235,13 +4235,13 @@ window.QUESTIONS_BANK = [
     "options": {
       "ar": [
         "ميخا",
-        "إشعياء بن آموص",
+        "إشعياء",
         "إرميا",
         "حزقيال"
       ],
       "en": [
         "Micah",
-        "Isaiah son of Amoz",
+        "Isaiah",
         "Jeremiah",
         "Ezekiel"
       ]
@@ -4258,7 +4258,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 138,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "ما اسم السفر المكتوب بلغة شعرية رثائية حزينة على خراب أورشليم وسقوط هيكلها؟",
       "en": "Which poetic book of the Old Testament opens with the lament: 'How lonely sits the city that was full of people!'?"
@@ -4289,7 +4289,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 139,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "ما اسم التلميذين اللذين مشى معهما يسوع بعد القيامة وتحدث معهما ولم يعرفاه حتى كسر الخبز؟",
       "en": "What was the name of the disciple on the road to Emmaus who conversed with the risen Christ without recognizing Him?"
@@ -4297,13 +4297,13 @@ window.QUESTIONS_BANK = [
     "options": {
       "ar": [
         "توما ومتى",
-        "كليوباس ورفيقه",
+        "كليوباس ولوقا",
         "يعقوب وفيلبس",
         "بطرس ويوحنا"
       ],
       "en": [
         "Thomas and Matthew",
-        "Cleopas and his companion",
+        "Cleopas and Luke",
         "James and Philip",
         "Peter and John"
       ]
@@ -4320,9 +4320,9 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 140,
-    "level": 2,
+    "level": 1,
     "question": {
-      "ar": "ما اسم القرية التي كانا منطلقين إليها على بعد نحو ستين غلوة من أورشليم وكسر يسوع الخبز فيها؟",
+      "ar": "ما اسم القرية التي كانا منطلقين إليها التلميذان على بعد نحو ستين غلوة من أورشليم وكسر يسوع الخبز فيها؟",
       "en": "What was the name of the village about seven miles from Jerusalem where the two disciples recognized Jesus in the breaking of bread?"
     },
     "options": {
@@ -4413,7 +4413,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 143,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "ما اسم الزوجين صانعي الخيام اللذين أخذا أبلوس وشرحا له طريق الرب بأكثر تدقيق؟",
       "en": "Which tentmaking couple took Apollos aside in Ephesus and explained the way of God to him more accurately?"
@@ -4475,7 +4475,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 145,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "ما اسم الصائغ في أفسس الذي صنع هياكل فضة لأرطاميس وأثار هيجاناً عظيماً ضد بولس؟",
       "en": "What silversmith in Ephesus stirred up a major riot against Paul because his preaching threatened the worship of Artemis?"
@@ -4506,7 +4506,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 146,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "ماذا هتف الجمع في مسرح أفسس لمدة نحو ساعتين دفاعاً عن وثنهم؟",
       "en": "What cry did the mob in the theater at Ephesus shout for about two hours in defense of their pagan idol?"
@@ -4723,7 +4723,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 153,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "كم رجلاً أخذ جدعون معه في محلة مديان بأبواق وجرار ومصابيح لهزيمة المديانيين؟",
       "en": "How many men did Gideon take with him into the camp of Midian carrying trumpets, pitchers, and torches?"
@@ -4787,7 +4787,7 @@ window.QUESTIONS_BANK = [
     "id": 155,
     "level": 2,
     "question": {
-      "ar": "ما اسم أصغر أبناء جدعون الذي نجا من المذبحة ووقف على رأس جبل جرزيم ونطق بمثل الأشجار والعتوس؟",
+      "ar": "ما اسم أصغر أبناء جدعون الذي نجا من المذبحة ووقف على رأس جبل جرزيم ونطق بمثل الأشجار؟",
       "en": "Which youngest son of Gideon escaped the massacre and spoke the Parable of the Trees from the top of Mount Gerizim?"
     },
     "options": {
@@ -4816,7 +4816,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 156,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "ما هو النذر المأساوي الذي نذره يفتاح الجلعادي للرب قبل أن ينتصر على بني عمون؟",
       "en": "What was the tragic vow made by Jephthah the Gileadite before defeating the children of Ammon?"
@@ -4847,7 +4847,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 157,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "ما هي الأحجية التي طرحها شمشون على أصحابه الفلسطينيين الثلاثين في وليمة عرسه بتمنة؟",
       "en": "What riddle did Samson put forth to the thirty Philistine companions at his wedding feast in Timnah?"
@@ -4878,7 +4878,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 158,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "بأي سلاح ضرب شمشون ألف رجل من الفلسطينيين في لحي وسمى الموضع رمت لحي؟",
       "en": "With what weapon did Samson strike down one thousand Philistines at Lehi?"
@@ -5033,7 +5033,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 163,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "ما اسم والد شاول الملك الذي كان من سبط بنيامين ورجلاً جبار بأس؟",
       "en": "What was the name of King Saul's father from the tribe of Benjamin?"
@@ -5126,7 +5126,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 166,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "في أي مغارة عفا داود عن شاول وقطع طرف جبته فقط بينما كان شاول نائماً؟",
       "en": "In which cave did David spare Saul's life by cutting off only the corner of Saul's robe while Saul slept?"
@@ -5157,7 +5157,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 167,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "في أي برية تسلل داود وأبيشاي ليلاً إلى معسكر شاول وأخذا رمحه وكوز الماء من عند رأسه؟",
       "en": "In which desert wilderness did David again spare Saul's life, taking only Saul's spear and jug of water from beside his head?"
@@ -5219,7 +5219,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 169,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "على أي جبل قُتل شاول الملك وأبناؤه يوناثان وأبيناداب وملكيشوع في الحرب ضد الفلسطينيين؟",
       "en": "On which mountain did King Saul and his sons Jonathan, Abinadab, and Malchishua die in battle against the Philistines?"
@@ -5250,7 +5250,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 170,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "من هم الرجال الأبطال الذين ساروا الليل كله وأنزلوا جثث شاول وبنيه عن سور بيت شان ودفنوها بإكرام؟",
       "en": "Who were the courageous men who journeyed all night to rescue the bodies of Saul and his sons from the wall of Beth Shan?"
@@ -5337,7 +5337,7 @@ window.QUESTIONS_BANK = [
       "en": "2 Samuel 2:18-23"
     },
     "verse": {
-      "ar": "وَكَانَ هُنَاكَ بَنُو صَرُويَةَ الثَّلاَثَةُ: يُوآبُ وَأَبِيشَايُ وَعَسَاهِيلُ. وَكَانَ عَسَاهِيلُ خَفِيفَ الرِّجْلَيْنِ كَظَبْيِ الْبَرِّ... فَطَعَنَهُ أَبْنِيرُ بِزُجِّ الرُّمْحِ فِي بَطْنِهِ فَخَرَجَ الرُّمْحُ مِنْ خَلْفِهِ، فَسَقَطَ هُنَاكَ وَمَاتَ.",
+      "ar": "وَكَانَ هُنَاكَ بَنُو صَرُويَةَ الثَّلاَثَةُ: يُوآبُ وَأَبِيشَايُ وَعَسَاهِيلُ. وَكَانَ عَسَائيلُ خَفِيفَ الرِّجْلَيْنِ كَظَبْيِ الْبَرِّ... فَطَعَنَهُ أَبْنِيرُ بِزُجِّ الرُّمْحِ فِي بَطْنِهِ فَخَرَجَ الرُّمْحُ مِنْ خَلْفِهِ، فَسَقَطَ هُنَاكَ وَمَاتَ.",
       "en": "Now Asahel was as fleet of foot as a wild gazelle. So Asahel pursued Abner, and in contemplating his pursuit he did not turn to the right hand or to the left from following Abner... So Abner struck him in the stomach with the blunt end of the spear... and he fell down there and died."
     }
   },
@@ -5374,7 +5374,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 174,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "من هما الرجلان اللذان دخلا مخدع إيشبوشث في وقت الظهيرة وقتلاه وقطعا رأسه وحملاه لداود في حبرون؟",
       "en": "Who assassinated Ishbosheth in his bed at noon in his house and brought his head to David in Hebron?"
@@ -5405,7 +5405,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 175,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "من أي شعب كنعاني استولى داود على حصن صهيون وبناه وسماه مدينة داود؟",
       "en": "From which ancient people did David capture the stronghold of Zion, renaming it the City of David?"
@@ -5467,7 +5467,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 177,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "ما هو الوعد العهدي العظيم الذي قطعه الله لداود على فم ناثان النبي بشأن مملكته وعرشه؟",
       "en": "What was the covenant promise made by God to David through Nathan regarding his dynasty and throne?"
@@ -5498,7 +5498,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 178,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "ما اسم البطل الأول من أبطال داود الثلاثة الكبار الذي هزّ رمحه على ثمانمئة قتيل دفعة واحدة؟",
       "en": "What was the name of the chief of David's three mighty men who lifted his spear against eight hundred men slain at one time?"
@@ -5506,7 +5506,7 @@ window.QUESTIONS_BANK = [
     "options": {
       "ar": [
         "شمة الهراري",
-        "يوشيب بشبث",
+        "يشيب بشبث",
         "ألعازار بن دودو",
         "بنايا بن يهوياداع"
       ],
@@ -5523,7 +5523,7 @@ window.QUESTIONS_BANK = [
       "en": "2 Samuel 23:8"
     },
     "verse": {
-      "ar": "هذِهِ أَسْمَاءُ الأَبْطَالِ الَّذِينَ لِدَاوُدَ: يُوشَيْبَ بَشَّبَثُ التَّحْكَمُونِيُّ رَئِيسُ الثَّلاَثَةِ. هُوَ هَزَّ رُمْحَهُ عَلَى ثَمَانِ مِئَةٍ قَتَلَهُمْ دَفْعَةً وَاحِدَةً.",
+      "ar": "هذِهِ أَسْمَاءُ الأَبْطَالِ الَّذِينَ لِدَاوُدَ: يُشَيْبَ بَشَّبَثُ التَّحْكَمُونِيُّ رَئِيسُ الثَّلاَثَةِ. هُوَ هَزَّ رُمْحَهُ عَلَى ثَمَانِ مِئَةٍ قَتَلَهُمْ دَفْعَةً وَاحِدَةً.",
       "en": "These are the names of the mighty men whom David had: Josheb-Basshebeth the Tachmonite, chief among the captains. He was called Adino the Eznite, because he had killed eight hundred men at one time."
     }
   },
@@ -5560,7 +5560,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 180,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "في أي مدينة أعلن أبشالوم نفسه ملكاً وأشعل فتنة التمرد ضد أبيه داود الملك؟",
       "en": "In which city did Absalom first proclaim himself king and launch his rebellion against his father David?"
@@ -5591,7 +5591,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 181,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "في أي وعر وغابة دارت المعركة الحاسمة بين جيش داود ورجال أبشالوم؟",
       "en": "In which forest did the battle take place between the armies of David and the forces of Absalom?"
@@ -5622,7 +5622,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 182,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "كيف عُلق أبشالوم في الوعر بين السماء والأرض قبل أن يقتله يوآب بسهامه؟",
       "en": "How was Absalom caught and suspended in the forest before Joab struck him with three darts through his heart?"
@@ -5662,7 +5662,7 @@ window.QUESTIONS_BANK = [
       "ar": [
         "أخيتوفل الجيلوني",
         "دواغ الأدومي",
-        "شبعا بن بكرى",
+        "شبع بن بكرى",
         "شمعي بن جيرا"
       ],
       "en": [
@@ -5684,9 +5684,9 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 184,
-    "level": 2,
+    "level": 3,
     "question": {
-      "ar": "في أي مدينة حُوصر شبعا بن بكرى حتى قامت امرأة حكيمة وأقنعت أهل المدينة بإلقاء رأسه ليوآب فوق السور؟",
+      "ar": "في أي مدينة حُوصر شبع بن بكرى حتى قامت امرأة حكيمة وأقنعت أهل المدينة بإلقاء رأسه ليوآب فوق السور؟",
       "en": "In which city was Sheba son of Bichri besieged until a wise woman persuaded the citizens to throw his severed head over the wall?"
     },
     "options": {
@@ -5777,7 +5777,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 187,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "عند أي نبع ماء بالقرب من أورشليم مُسح سليمان ملكاً على إسرائيل بأمر داود؟",
       "en": "At which water source near Jerusalem was Solomon anointed king of Israel by Zadok the priest and Nathan the prophet?"
@@ -5808,7 +5808,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 188,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "ماذا طلب سليمان الملك من الرب في حلم جبعون لما خيّره الله قائلاً: «اسْأَلْ مَاذَا أُعْطِيكَ»؟",
       "en": "What request did King Solomon make of the LORD in his dream at Gibeon when God offered him whatever he asked?"
@@ -5839,7 +5839,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 189,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "ما هو الحكم الحكيم الذي أصدره سليمان لكشف الأم الحقيقية للطفل المتنازع عليه بين المرأتين؟",
       "en": "What wise judgment did Solomon make to discover the true mother of the disputed infant between the two women?"
@@ -5870,7 +5870,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 190,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "ما اسم ملك صور الفينيقي الذي أرسل أخشاب الأرز والسرو والذهب لسليمان لبناء الهيكل؟",
       "en": "What Phoenician king of Tyre supplied cedar and cypress timbers and gold to Solomon for the building of the temple?"
@@ -5901,7 +5901,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 191,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "في أي سنة من ملك سليمان وفي أي شهر بدأ بناء بيت الرب في أورشليم؟",
       "en": "In what year of Solomon's reign, and in which month, did construction begin on the house of the LORD in Jerusalem?"
@@ -5963,7 +5963,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 193,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "أين وضع يربعام بن نباط عجلي الذهب قائلاً لإسرائيل: «هُوَذَا آلِهَتُكَ يَا إِسْرَائِيلُ»؟",
       "en": "Where did Jeroboam son of Nebat set up two golden calves so that northern Israel would not go up to Jerusalem to sacrifice?"
@@ -5994,7 +5994,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 194,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "ما اسم النبي الذي مزق رداءه الجديد إلى اثنتي عشرة قطعة وأعطى عشر قطع ليربعام؟",
       "en": "Which prophet tore his new garment into twelve pieces and gave ten to Jeroboam?"
@@ -6025,7 +6025,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 195,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "ما اسم رجل الله الذي نهى رحبعام ملك يهوذا عن محاربة إخوته بني إسرائيل وقال: «لاَ تَصْعَدُوا وَلاَ تُحَارِبُوا إِخْوَتَكُمْ»؟",
       "en": "Which prophet told King Rehoboam and Judah not to fight against their brethren of the northern tribes of Israel?"
@@ -6087,7 +6087,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 197,
-    "level": 2,
+    "level": 3,
     "question": {
       "ar": "من هو ملك إسرائيل الذي اشترى جبل السامرة من شامر بوزنتين من فضة وبنى عليه مدينة السامرة لتكون عاصمة؟",
       "en": "Which king of Israel built the new capital city of Samaria on a hill purchased from Shemer for two talents of silver?"
@@ -6118,7 +6118,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 198,
-    "level": 2,
+    "level": 1,
     "question": {
       "ar": "من هي الأميرة الصيدونية ابنة أثبعل ملك الصيدونيين التي تزوجها آخاب وأدخلت عبادة البعل بقوة إلى إسرائيل؟",
       "en": "Who was the Sidonian princess, daughter of Ethbaal king of the Sidonians, who married King Ahab and introduced Baal worship to Israel?"
@@ -6242,7 +6242,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 202,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "ما اسم الكاهن المصري في مدينة أون الذي تزوّج يوسف الصديق ابنته أسنات بأمر فرعون؟",
       "en": "What was the name of the Egyptian priest of On whose daughter Asenath was given to Joseph as his wife?"
@@ -6273,7 +6273,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 203,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "ما اسم الملك الموآبي البدين جداً الذي قتله إهود بن جيرا بسيف ذي حدين طوله ذراع في علية بروده؟",
       "en": "What was the name of the very fat king of Moab who was struck down in his cool upper chamber by Ehud son of Gera?"
@@ -6306,19 +6306,19 @@ window.QUESTIONS_BANK = [
     "id": 204,
     "level": 3,
     "question": {
-      "ar": "ما هي الكلمة السرية التي امتحن بها الجلعاديون أهل إفرايم الهاربين عند مخاضات الأردن وكانوا يلفظونها سيناً؟",
-      "en": "What test word did the Gileadites demand at the Jordan crossings, which the fleeing Ephraimites mispronounced as 'Sibboleth'?"
+      "ar": "ما هي الكلمة السرية التي امتحن بها الجلعاديون أهل إفرايم الهاربين عند مخاضات الأردن وكانوا يلفظونها خطأ؟",
+      "en": "What test word did the Gileadites demand at the Jordan crossings, which the fleeing Ephraimites mispronounced?"
     },
     "options": {
       "ar": [
-        "شيبولت",
-        "سابوليت",
-        "شِبّولَت",
-        "سِبّولَت"
+        "شيتولات",
+        "سيتولات",
+        "شبولت",
+        "سبولت"
       ],
       "en": [
-        "Shibboleth",
-        "Saboleth",
+        "Shitolat",
+        "Sitolat",
         "Shibboleth",
         "Sibboleth"
       ]
@@ -6366,7 +6366,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 206,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "كم كان عمر الملك يوشيا الصالح عندما بدأ يملك على أورشليم وقام بإصلاحاته العظيمة؟",
       "en": "How old was King Josiah when he began his reign over Judah, initiating great religious and covenant renewals?"
@@ -6428,7 +6428,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 208,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "ما اسم الجبل ورأسه الذي صعد عليه موسى ليرى أرض كنعان ومات هناك ودفنه الرب ولم يعرف أحد قبره؟",
       "en": "What was the mountain and summit that Moses climbed to view the Promised Land before his death, where the LORD buried him?"
@@ -6552,7 +6552,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 212,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "ما اسم أم موسى وهارون ومريم المذكورة بالاسم في سفري الخروج والعدد؟",
       "en": "What was the name of the mother of Aaron, Moses, and Miriam, explicitly named in Exodus and Numbers?"
@@ -6583,7 +6583,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 213,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "ما هما اسما القابلتين العبرانيتين اللتين خافتا الله ولم تفعلا كما أمر ملك مصر بحفظ الذكور أحياء؟",
       "en": "What were the names of the two Hebrew midwives who feared God and refused Pharaoh's decree to kill newborn male children?"
@@ -6645,7 +6645,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 215,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "من هما الرجلان اللذان رفعا يدي موسى النبي حتى غروب الشمس فغلب يشوع عماليق في رفيديم؟",
       "en": "Who were the two men who held up Moses' hands until sunset so that Joshua defeated Amalek at Rephidim?"
@@ -6707,7 +6707,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 217,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "ما اسما الحرفيين الماهرين الممتلئين من روح الله بالحكمة والصناعة لبناء خيمة الاجتماع؟",
       "en": "What were the names of the two master craftsmen filled with the Spirit of God to construct the Tabernacle and its furnishings?"
@@ -6738,7 +6738,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 218,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "ما هما اسما ابني هارون اللذين قدما ناراً غريبة أمام الرب لم يأمرهما بها فخرجت نار وأكلتهما؟",
       "en": "What were the names of the two sons of Aaron who offered profane fire before the LORD and died before the LORD?"
@@ -6769,7 +6769,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 219,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "عند أي موضع أو عصيان فتحت الأرض فاها وابتلعت المتمردين وعائلاتهم ونزلوا أحياء إلى الهاوية؟",
       "en": "In which rebellion did the earth open its mouth and swallow the rebels with their households alive into the pit?"
@@ -6800,7 +6800,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 220,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ماذا أخرجت عصا هارون التي وُضعت في خيمة الشهادة دليلاً على اختيار سبط لاوي للكهنوت؟",
       "en": "What miraculous signs appeared on Aaron's rod in the Tabernacle of Witness confirming the Levitical priesthood?"
@@ -6862,7 +6862,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 222,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ما اسم البرج في أورشليم الذي سقط وقتل ثمانية عشر شخصاً وذكره السيد المسيح داعياً للتوبة؟",
       "en": "What tower in Jerusalem collapsed, killing eighteen people, which Jesus cited when warning all to repent?"
@@ -6895,7 +6895,7 @@ window.QUESTIONS_BANK = [
     "id": 223,
     "level": 3,
     "question": {
-      "ar": "ما اسم رئيس دير الكهنة الذي قتله دواغ الأدومي بأمر شاول الملك مع 85 رجلاً لابسي أفود كتان؟",
+      "ar": "ما اسم رئيس الكهنة الذي قتله دواغ الأدومي بأمر شاول الملك مع 85 رجلاً لابسي أفود كتان؟",
       "en": "Who was the chief priest of Nob slaughtered alongside eighty-five priests wearing linen ephods by Doeg the Edomite?"
     },
     "options": {
@@ -6924,7 +6924,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 224,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "من هو الابن الوحيد لأخيمالك الذي نجا من مذبحة دواغ وهرب وراء داود ومعه الأفود؟",
       "en": "Who was the only son of Ahimelech who escaped the massacre of Nob and fled to David with the priestly ephod?"
@@ -7017,7 +7017,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 227,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "كم كان عدد الرجال الذين صعدوا مع إبراهيم لإنقاذ لوط من الملوك الأربعة وكانوا مدربين غلمان بيته؟",
       "en": "How many trained men born in Abraham's household went with him to rescue his nephew Lot from the four kings?"
@@ -7048,7 +7048,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 228,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "من هو كاهن الله العلي الذي أخرج خبزاً وخمراً في شاليم وبارك إبراهيم ودفع له إبراهيم العُشر؟",
       "en": "Who was the priest of God Most High in Salem who brought out bread and wine and blessed Abraham?"
@@ -7110,20 +7110,20 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 230,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "ما اسم الخادم الوفي كبير بيت إبراهيم الذي حلف له وأرسله ليأتي بزوجة لإسحق من حاران؟",
       "en": "Who was Abraham's chief servant and manager of his household, sent to Haran to find a wife for Isaac?"
     },
     "options": {
       "ar": [
-        "أليعازر الدمشقي",
+        "أليعازر",
         "أوري",
         "فوطيفار",
         "جرشوم"
       ],
       "en": [
-        "Eliezer of Damascus",
+        "Eliezer",
         "Uri",
         "Potiphar",
         "Gershom"
@@ -7273,13 +7273,13 @@ window.QUESTIONS_BANK = [
     "options": {
       "ar": [
         "بعشا",
-        "تبني بن جينة",
+        "تبني",
         "ناداب",
         "زمري"
       ],
       "en": [
         "Baasha",
-        "Tibni son of Ginath",
+        "Tibni",
         "Nadab",
         "Zimri"
       ]
@@ -7298,7 +7298,7 @@ window.QUESTIONS_BANK = [
     "id": 236,
     "level": 3,
     "question": {
-      "ar": "ما اسم ملك إسرائيل الذي اغتيل في ترصة وهو يشرب ويسكر في بيت أPattern وكيل بيته؟",
+      "ar": "ما اسم ملك إسرائيل الذي اغتيل في ترصة وهو يشرب ويسكر في بيت أرصا وكيل بيته؟",
       "en": "Which king of Israel was assassinated in Tirzah while drinking himself drunk in the house of Arza, steward of his house?"
     },
     "options": {
@@ -7389,7 +7389,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 239,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ما اسم أم الملك شلومو (سليمان) الحكيم التي دخلت إلى داود لتذكره بوعده لملكه؟",
       "en": "What was the name of Solomon's mother who went in to King David to remind him of his oath regarding Solomon's succession?"
@@ -7420,7 +7420,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 240,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ما اسم الفتاة الشونمية الجميلة التي اختيرت لتخدم داود الملك في شيخوخته وتدفئه؟",
       "en": "What was the name of the beautiful Shunammite girl chosen to serve King David in his old age and keep him warm?"
@@ -7453,7 +7453,7 @@ window.QUESTIONS_BANK = [
     "id": 241,
     "level": 3,
     "question": {
-      "ar": "كم كان عدد حكام الأقاليم الاثني عشر الذين أقامهم سليمان على جميع إسرائيل ليمونوا الملك وبيته شهراً في السنة لكل واحد؟",
+      "ar": "كم كان عدد الوكلاء الذين أقامهم سليمان على جميع إسرائيل ليمونوا الملك وبيته شهراً في السنة لكل واحد؟",
       "en": "How many governors did King Solomon appoint over all Israel who provided food for the king and his household, each for one month in a year?"
     },
     "options": {
@@ -7554,7 +7554,7 @@ window.QUESTIONS_BANK = [
         "حجيث",
         "أبيطال",
         "أبيشج",
-        "رزفة"
+        "رصفة"
       ],
       "en": [
         "Haggith",
@@ -7730,7 +7730,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 250,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "أين هرب يوآب بن صروية وتمسك بقرون المذبح عندما سمع بمقتل أدونيا وعزل أبياثار؟",
       "en": "Where did Joab son of Zeruiah flee and grab the horns of the altar when he heard of Adonijah's execution and Abiathar's removal?"
@@ -7770,7 +7770,7 @@ window.QUESTIONS_BANK = [
       "ar": [
         "أبيشاي بن صروية",
         "عماسا",
-        "بنايا بن يهوياداع",
+        "بناياهو بن يهوياداع",
         "إيتاي الجتي"
       ],
       "en": [
@@ -7794,7 +7794,7 @@ window.QUESTIONS_BANK = [
     "id": 252,
     "level": 3,
     "question": {
-      "ar": "أين انحدر بنايا بن يهوياداع وقتل أسداً مفترساً في ظروف جوية قاسية شتاءً؟",
+      "ar": "أين انحدر بناياهو بن يهوياداع وقتل أسداً مفترساً في ظروف جوية قاسية شتاءً؟",
       "en": "Where did Benaiah son of Jehoiada go down and kill a fierce lion under harsh winter weather?"
     },
     "options": {
@@ -7823,7 +7823,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 253,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "ما هما المدينتان الكنعانيتان العظيمتان اللتان بناهما بنو إسرائيل مدن مخازن لفرعون تحت السخرة؟",
       "en": "What were the two great treasure supply cities that the children of Israel built for Pharaoh under harsh bondage?"
@@ -7885,7 +7885,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 255,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "في أي نبات أو شجرة ظهر ملاك الرب لموسى بلهيب نار في برية حوريب دون أن يحترق؟",
       "en": "In what plant did the Angel of the LORD appear to Moses in a flame of fire at Mount Horeb without being consumed?"
@@ -8009,14 +8009,14 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 259,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "عظام من من الآباء حملها موسى النبي معه عند خروج بني إسرائيل من مصر وفاءً لقسمه؟",
       "en": "Whose bones did Moses take with him when the children of Israel departed from Egypt, fulfilling a solemn oath?"
     },
     "options": {
       "ar": [
-        "عظام يوسف الصديق",
+        "عظام يوسف",
         "عظام يعقوب",
         "عظام إبراهيم",
         "عظام يوحنا"
@@ -8040,7 +8040,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 260,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ماذا ألقى موسى في مياه مارة المرة بأمر الرب فصارت المياه عذبة صالحة للشرب؟",
       "en": "What did Moses cast into the bitter waters of Marah so that the waters became sweet?"
@@ -8071,7 +8071,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 261,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "كم كان مكيال المن السماوي الذي أُمر كل رجل بجمعه يومياً لكل فرد في خيمته؟",
       "en": "What was the daily measurement of manna commanded for each person in their tent?"
@@ -8102,7 +8102,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 262,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ما هو الوعاء الذي حُفظ فيه مكيال من المن ووُضع أمام الشهادة للذكرى للأجيال؟",
       "en": "In what container was an omer of manna kept before the Testimony as a memorial for future generations?"
@@ -8133,7 +8133,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 263,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "ما اسم حمي موسى كاهن مديان الذي زار موسى في البرية وأشار عليه بتعيين قضاة ورؤساء ألوف ومئات وخماسين وعشرات؟",
       "en": "What was the name of Moses' father-in-law, priest of Midian, who advised him to appoint rulers of thousands, hundreds, fifties, and tens?"
@@ -8164,7 +8164,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 264,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "من أي خشب صُنع تابوت العهد ومذبح المحرقة ومائدة خبز الوجوه بحسب وصية الرب لموسى؟",
       "en": "From what type of wood were the Ark of the Covenant, the Altar of Burnt Offering, and the Table of Showbread constructed?"
@@ -8195,7 +8195,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 265,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "كم كان عدد فروع المنارة الذهبية النقية ذات السرج السبعة المصنوعة من وزنة ذهب نقي في القدس؟",
       "en": "How many branches extended from the sides of the pure golden lampstand with seven lamps in the Holy Place?"
@@ -8226,7 +8226,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 266,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ما هما الشيئان الموضوعان في صدرة القضاء فوق قلب هارون عندما يدخل إلى القدس لمعرفة مشيئة الله؟",
       "en": "What two sacred objects were placed in the breastplate of judgment over Aaron's heart to inquire of the LORD's will?"
@@ -8257,7 +8257,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 267,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ما العبارة المنقوشة كالخاتم على الصفيحة الذهبية النقية الموضوعة على عمامة هارون في جبهته؟",
       "en": "What phrase was engraved like an inscription of a signet on the pure gold plate upon Aaron's turban forehead?"
@@ -8288,7 +8288,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 268,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "ما هما الاسمان اللذان أطلقهما موسى على موضع تجربة بني إسرائيل لما خاصموه وقالوا: «أَفِي وَسَطِنَا الرَّبُّ أَمْ لاَ؟»؟",
       "en": "What two names did Moses give to the place where Israel tested the LORD, saying: 'Is the LORD among us or not?'"
@@ -8319,7 +8319,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 269,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "كم يوماً صام موسى النبي على جبل سيناء مرتين متتاليتين عندما استلم لوحي الشريعة الحجريين؟",
       "en": "How many days and nights did Moses fast on Mount Sinai while receiving the stone tablets of the Law?"
@@ -8350,7 +8350,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 270,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ماذا وضع موسى على وجهه عندما نزل من جبل سيناء لأن جلد وجهه كان يلمع ولم يقدر الشعب أن يقتربوا إليه؟",
       "en": "What did Moses put over his face when descending Mount Sinai because the skin of his face shone so brilliantly?"
@@ -8381,7 +8381,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 271,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "كم مرة في السنة كان يدخل رئيس الكهنة وحده إلى قدس الأقداس بدم الذبيحة في يوم الكفارة العظيم؟",
       "en": "How many times in a year did the High Priest alone enter the Most Holy Place with sacrificial blood on the Day of Atonement?"
@@ -8412,7 +8412,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 272,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ما اسما التيسين اللذين أُلقيت عليهما القرعة في يوم الكفارة العظيم: واحد للرب والآخر لمن؟",
       "en": "In the Day of Atonement ritual, lots were cast for two goats: one for the LORD, and the other for whom?"
@@ -8443,7 +8443,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 273,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "في أي سنة يحل عام اليوبيل العظيم في شريعة موسى حيث يُنادى بالعتق في الأرض لجميع سكانها ويرجع كل إنسان إلى ملكه؟",
       "en": "In which year did the Year of Jubilee occur in Mosaic law, proclaiming liberty throughout all the land to all its inhabitants?"
@@ -8474,7 +8474,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 274,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ما اسم الجاسوسين الصالحين اللذين أرسلهما موسى من قادش برنيع وشجعا الشعب قائلين: «إِنَّنَا نَقْدِرُ عَلَيْهَا»؟",
       "en": "Who were the two faithful spies sent by Moses from Kadesh Barnea who encouraged Israel saying: 'Let us go up at once and take possession'?"
@@ -8505,7 +8505,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 275,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "كم كان عدد شيوخ إسرائيل الذين جمعهم موسى ونزل الرب ومسحهم من الروح الذي عليه فتنبأوا في المحلة؟",
       "en": "How many elders of Israel were gathered by Moses upon whom the LORD put the Spirit that was on Moses, causing them to prophesy?"
@@ -8538,8 +8538,8 @@ window.QUESTIONS_BANK = [
     "id": 276,
     "level": 3,
     "question": {
-      "ar": "ما اسما الرجلين اللذين بقيا في المحلة ولم يخرجا إلى الخيمة وحل عليهما الروح فتنبآ داخل المحلة؟",
-      "en": "What were the names of the two men who remained in the camp and prophesied when the Spirit rested upon them?"
+      "ar": "ما اسما الرجلين اللذين بقيا في المحلة ولم يخرجا إلى الخيمة مع موسي وحل عليهما الروح فتنبآ داخل المحلة؟",
+      "en": "What were the names of the two men who remained, and didn't go with Moses, in the camp and prophesied when the Spirit rested upon them?"
     },
     "options": {
       "ar": [
@@ -8567,7 +8567,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 277,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "بماذا ضُربت مريم أخت موسى عندما تكلمت هي وهارون ضد موسى بسبب المرأة الكوشية التي اتخذها؟",
       "en": "With what affliction was Miriam stricken when she and Aaron spoke against Moses because of the Ethiopian woman he had married?"
@@ -8598,7 +8598,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 278,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ماذا صنع موسى بأمر الرب لشفاء كل من تلدغه الحيات المحرقة في البرية عندما ينظر إليها بإيمان؟",
       "en": "What did Moses make at the command of the LORD so that anyone bitten by fiery vipers would live when looking at it?"
@@ -8629,7 +8629,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 279,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "ما اسم الملك الموآبي الذي استأجر بلعام بن بعور ليلعن شعب إسرائيل؟",
       "en": "What was the name of the king of Moab who hired Balaam son of Beor to curse the people of Israel?"
@@ -8639,13 +8639,13 @@ window.QUESTIONS_BANK = [
         "سيحون",
         "ميشع",
         "عجلون",
-        "بالاق بن صفور"
+        "بالاق"
       ],
       "en": [
         "Sihon",
         "Mesha",
         "Eglon",
-        "Balak son of Zippor"
+        "Balak"
       ]
     },
     "correctIndex": 3,
@@ -8660,7 +8660,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 280,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ما هي المعجزة الفريدة التي أجراها الرب لدابة بلعام لتوبخ حماقة النبي لما ضربها ثلاث مرات بعصاه؟",
       "en": "What unique miracle did the LORD cause with Balaam's riding beast to rebuke the prophet's madness when he struck her?"
@@ -8693,7 +8693,7 @@ window.QUESTIONS_BANK = [
     "id": 281,
     "level": 3,
     "question": {
-      "ar": "ما اسم الكاهن الغيور حفيد هارون الذي طعن الزمري وكزبي بحربة فكفّ الوباء عن بني إسرائيل؟",
+      "ar": "ما اسم الكاهن الغيور حفيد هارون الذي طعن زمري وكزبي بحربة فكفّ الوباء عن بني إسرائيل؟",
       "en": "What was the name of the zealous priest, grandson of Aaron, who pierced Zimri and Cozbi with a javelin, halting the plague?"
     },
     "options": {
@@ -8722,7 +8722,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 282,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "كم مدينة جعلها بنو إسرائيل مدناً للملجأ ليهرب إليها القاتل سهواً بغير قصد؟",
       "en": "How many cities of refuge did the Israelites designate for someone who killed a person accidentally without premeditation?"
@@ -8753,7 +8753,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 283,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ما هي الكلمات الافتتاحية العظيمة للـ «شماع» (اسمع يا إسرائيل) في سفر التثنية 6؟",
       "en": "What is the great opening proclamation of the 'Shema' in Deuteronomy 6:4?"
@@ -8784,7 +8784,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 284,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "من هو الرجل الذي خان عهد الله وأخذ من الحرام رداء شنعارياً ومئتي شاقل فضة ولسان ذهب فسبب هزيمة إسرائيل في عاي؟",
       "en": "Who violated the covenant of the LORD by taking from the accursed things at Jericho a Babylonian garment, silver, and gold, causing the defeat at Ai?"
@@ -8792,13 +8792,13 @@ window.QUESTIONS_BANK = [
     "options": {
       "ar": [
         "دواغ",
-        "عخان بن كرمي",
+        "عخان",
         "زمري",
         "كورح"
       ],
       "en": [
         "Doeg",
-        "Achan son of Carmi",
+        "Achan",
         "Zimri",
         "Korah"
       ]
@@ -8846,7 +8846,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 286,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ما الحيلة التي لجأ إليها سكان جبعون ليخدعوا يشوع ورؤساء إسرائيل ويقطعوا معهم عهداً؟",
       "en": "What deception did the Gibeonites use to trick Joshua and the leaders of Israel into making a covenant with them?"
@@ -8877,7 +8877,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 287,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "ما العمل الذي عينه يشوع لأهل جبعون عقاباً على حيلتهم ولأنهم صاروا في أمان بسبب قسم الرؤساء؟",
       "en": "What perpetual role did Joshua assign to the Gibeonites because of the leaders' sworn oath?"
@@ -8908,7 +8908,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 288,
-    "level": 3,
+    "level": 2,
     "question": {
       "ar": "ما اسم ملك أورشليم الكنعاني الذي قاد حلف الملوك الأموريين الخمسة ضد جبعون وهزمهم يشوع؟",
       "en": "What was the name of the king of Jerusalem who led the confederacy of five Amorite kings against Gibeon, defeated by Joshua?"
@@ -9158,8 +9158,8 @@ window.QUESTIONS_BANK = [
     "id": 296,
     "level": 3,
     "question": {
-      "ar": "كم رجلاً من محاربي بنيامين بقوا على قيد الحياة وهربوا واعتصموا في صخرة ريمون أربعة أشهر؟",
-      "en": "How many Benjamite warriors survived the battle and fled to the Rock of Rimmon for four months?"
+      "ar": "في القضاة، كم رجلاً من محاربي بنيامين بقوا على قيد الحياة وهربوا واعتصموا في صخرة ريمون أربعة أشهر؟",
+      "en": "In Judges, how many Benjamite warriors survived the battle and fled to the Rock of Rimmon for four months?"
     },
     "options": {
       "ar": [
@@ -9249,7 +9249,7 @@ window.QUESTIONS_BANK = [
   },
   {
     "id": 299,
-    "level": 3,
+    "level": 1,
     "question": {
       "ar": "ما هي الآية الختامية الشهيرة التي يختم بها كاتب سفر القضاة سفره واصفاً الفوضى الروحية في ذلك الزمان؟",
       "en": "What famous concluding verse closes the Book of Judges, describing the spiritual chaos of that era?"
