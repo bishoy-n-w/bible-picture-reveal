@@ -1912,18 +1912,19 @@ body.english-only-mode {
 .btn-restore-win-card {
   display: none;
   align-items: center;
-  gap: 8px;
-  padding: 7px 16px;
+  gap: 6px;
+  padding: 6px 14px;
   border-radius: 50px;
   background: var(--gold-foil);
   color: #1a1200;
   font-family: var(--font-arabic-display);
-  font-size: 0.88rem;
+  font-size: 0.84rem;
   font-weight: 800;
   border: 1.5px solid var(--gold-bright);
   box-shadow: 0 0 14px var(--gold-glow);
   cursor: pointer;
   white-space: nowrap;
+  flex-shrink: 0 !important;
   transition: all var(--transition-fast);
   animation: pulseGoldSubtle 2.5s infinite ease-in-out;
 }
@@ -2021,7 +2022,7 @@ body.english-only-mode {
   position: relative;
   z-index: 30;
   width: 100%;
-  max-width: 1040px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: 8px max(16px, var(--sar)) max(14px, var(--sab)) max(16px, var(--sal));
 }
@@ -2030,19 +2031,27 @@ body.english-only-mode {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  background: rgba(14, 18, 28, 0.85);
+  gap: 10px;
+  background: rgba(14, 18, 28, 0.9);
   border: 1px solid rgba(59, 70, 92, 0.5);
   border-radius: 50px;
-  padding: 7px 16px;
+  padding: 6px 14px;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  overflow: visible;
 }
 
-.mod-left-group,
+.mod-left-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
 .mod-right-group {
   display: flex;
   align-items: center;
   gap: 8px;
+  flex-shrink: 0 !important;
 }
 
 .mod-btn {
@@ -2091,17 +2100,20 @@ body.english-only-mode {
 }
 
 .mod-btn-icon {
-  width: 36px;
-  height: 36px;
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+  min-height: 38px;
   border-radius: 50%;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   padding: 0;
   background: #151b27;
-  border: 1px solid rgba(212, 175, 55, 0.3);
+  border: 1.5px solid rgba(212, 175, 55, 0.4);
   color: var(--gold-bright);
   cursor: pointer;
+  flex-shrink: 0 !important;
   transition: all var(--transition-fast);
 }
 .mod-btn-icon:hover {
@@ -2109,6 +2121,7 @@ body.english-only-mode {
   border-color: var(--gold-bright);
   transform: translateY(-2px);
   color: #fff;
+  box-shadow: 0 0 12px var(--gold-glow);
 }
 
 /* Dropdown (Number Only - No Spoilers) */
@@ -2130,7 +2143,13 @@ body.english-only-mode {
 .mod-select option { background: #0e131d; color: #fff; }
 
 /* Secret Peek Popover */
-.mod-peek-wrapper { position: relative; }
+.mod-peek-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0 !important;
+}
 .mod-peek-popover {
   position: absolute;
   bottom: calc(100% + 14px);
@@ -2193,6 +2212,29 @@ body.english-only-mode {
 @media (max-width: 1100px), (max-height: 650px) {
   .floating-version-badge {
     display: none !important;
+  }
+}
+
+/* Compact adjustments on medium screens to keep toolbar buttons perfectly spaced */
+@media (max-width: 1040px) {
+  .mod-inner {
+    gap: 6px;
+    padding: 5px 10px;
+  }
+  .mod-left-group {
+    gap: 6px;
+  }
+  .mod-right-group {
+    gap: 6px;
+  }
+  .mod-btn {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+    gap: 5px;
+  }
+  .mod-select {
+    padding: 6px 8px;
+    font-size: 0.8rem;
   }
 }
 

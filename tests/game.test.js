@@ -123,7 +123,7 @@ describe('1. Multilingual i18n Engine Tests', () => {
     const viewBoard = window.i18n.t('viewBoard');
     assert.ok(viewBoard.includes('عرض اللوحة') && viewBoard.includes('View Board'));
     const restore = window.i18n.t('restoreWinCard');
-    assert.ok(restore.includes('بطاقة الآية') && restore.includes('Scripture Card'));
+    assert.ok(restore.includes('بطاقة الآية') && restore.includes('Scripture'));
     const badge = window.i18n.t('winImageBadge');
     assert.ok(badge.includes('المشهد المكتمل') && badge.includes('Completed Scene'));
     const verse = window.i18n.formatVerse({ ar: 'آية', en: 'verse' });
@@ -530,9 +530,19 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(gameJsContent.includes("this.dom.btnRestoreWinCard.classList.add('active');"), 'Must activate btnRestoreWinCard on revealFullImage');
   });
 
-  test('Application version is updated to v5.19.4', () => {
+  test('mod-peek-wrapper and btn-mod-peek enforce flex-shrink 0 to guarantee permanent visibility', () => {
+    const css = fs.readFileSync('css/style.css', 'utf8');
+    const peekWrapMatch = css.match(/\.mod-peek-wrapper\s*\{([^}]+)\}/);
+    assert.ok(peekWrapMatch, '.mod-peek-wrapper must be defined');
+    assert.ok(peekWrapMatch[1].includes('flex-shrink: 0 !important'), '.mod-peek-wrapper must have flex-shrink: 0 !important');
+    const btnPeekMatch = css.match(/\.mod-btn-icon\s*\{([^}]+)\}/);
+    assert.ok(btnPeekMatch, '.mod-btn-icon must be defined');
+    assert.ok(btnPeekMatch[1].includes('flex-shrink: 0 !important'), '.mod-btn-icon must have flex-shrink: 0 !important');
+  });
+
+  test('Application version is updated to v5.19.5', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.19.4');
+    assert.strictEqual(window.APP_VERSION, 'v5.19.5');
   });
 });
 

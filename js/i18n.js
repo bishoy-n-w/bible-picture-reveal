@@ -233,7 +233,7 @@ class I18nEngine {
       if (key === 'tileLabel') return 'المربع • Tile';
       if (key === 'continueToBoard') return 'متابعة إلى لوحة الصورة • Continue';
       if (key === 'viewBoard') return '<span class="btn-lbl-ar" dir="rtl">عرض اللوحة</span> • <span class="btn-lbl-en" dir="ltr">View Board 👁️</span>';
-      if (key === 'restoreWinCard') return '<span class="btn-lbl-ar" dir="rtl">بطاقة الآية</span> • <span class="btn-lbl-en" dir="ltr">Scripture Card 📜</span>';
+      if (key === 'restoreWinCard') return '<span class="btn-lbl-ar" dir="rtl">بطاقة الآية</span> • <span class="btn-lbl-en" dir="ltr">Scripture 📜</span>';
       if (key === 'winImageBadge') return '<span class="badge-ar" dir="rtl">المشهد المكتمل</span> • <span class="badge-en" dir="ltr">Completed Scene</span>';
       if (key === 'winEmblem') return '<span class="emblem-ar" dir="rtl">✦ تم كشف المشهد بنجاح ✦</span>';
 
