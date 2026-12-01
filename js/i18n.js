@@ -72,6 +72,14 @@ class I18nEngine {
         diffEasy: "متقدم",
         diffMedium: "عميق",
         diffHard: "فائق",
+        eliminateOption: "حذف إجابة",
+        swapQuestion: "تبديل السؤال",
+        sceneClue: "تلميح المشهد 💡",
+        sceneClueTitle: "💡 تلميح المشهد:",
+        sceneHardness: "صعوبة المشهد:",
+        diffLevel1: "سهل / شهير",
+        diffLevel2: "متوسط / رمزي",
+        diffLevel3: "دقيق / تحدي",
         langSelectorTitle: "اللغة:",
         volumeLabel: "مستوى الصوت:",
         timerSettingLabel: "وقت السؤال:",
@@ -126,6 +134,14 @@ class I18nEngine {
         diffEasy: "Advanced",
         diffMedium: "Deep",
         diffHard: "Mastery",
+        eliminateOption: "Remove Answer",
+        swapQuestion: "Swap Question",
+        sceneClue: "Scene Clue 💡",
+        sceneClueTitle: "💡 Scene Clue:",
+        sceneHardness: "Scene Difficulty:",
+        diffLevel1: "Easy / Iconic",
+        diffLevel2: "Medium / Symbolic",
+        diffLevel3: "Hard / Mastery",
         langSelectorTitle: "Language:",
         arabicLang: "Arabic (العربية)",
         englishLang: "English",
@@ -234,6 +250,9 @@ class I18nEngine {
       if (key === 'continueToBoard') return 'متابعة إلى لوحة الصورة • Continue';
       if (key === 'viewBoard') return '<span class="btn-lbl-ar" dir="rtl">عرض اللوحة</span> • <span class="btn-lbl-en" dir="ltr">View Board 👁️</span>';
       if (key === 'restoreWinCard') return '<span class="btn-lbl-ar" dir="rtl">بطاقة الآية</span> • <span class="btn-lbl-en" dir="ltr">Scripture 📜</span>';
+      if (key === 'eliminateOption') return '<span class="lbl-ar" dir="rtl">حذف إجابة</span> • <span class="lbl-en" dir="ltr">Remove</span>';
+      if (key === 'swapQuestion') return '<span class="lbl-ar" dir="rtl">تبديل السؤال</span> • <span class="lbl-en" dir="ltr">Swap</span>';
+      if (key === 'sceneClue') return '<span class="lbl-ar" dir="rtl">تلميح المشهد</span> • <span class="lbl-en" dir="ltr">Clue 💡</span>';
       if (key === 'winImageBadge') return '<span class="badge-ar" dir="rtl">المشهد المكتمل</span> • <span class="badge-en" dir="ltr">Completed Scene</span>';
       if (key === 'winEmblem') return '<span class="emblem-ar" dir="rtl">✦ تم كشف المشهد بنجاح ✦</span>';
 

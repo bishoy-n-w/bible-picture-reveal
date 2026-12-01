@@ -4,140 +4,240 @@
     "correct_answer": "غلام يوناثان يلتقط السهام (علامة النجاة لداود)",
     "reference": "1 صموئيل 20: 36",
     "verse_text": "وَقَالَ لِغُلاَمِهِ: «ارْكُضِ الْتَقِطِ السِّهَامَ الَّتِي أَنَا رَامِيهَا». وَبَيْنَمَا الْغُلاَمُ رَاكِضٌ رَمَى السَّهْمَ حَتَّى جَاوَزَهُ.",
-    "prompt": "Epic cinematic wide shot, a young boy running in a dry ancient field to pick up scattered wooden arrows, in the distant blurred background a man is hiding behind a massive rock, moody overcast sky, biblical historical setting, highly detailed, 8k --ar 16:9"
+    "prompt": "Epic cinematic wide shot, a young boy running in a dry ancient field to pick up scattered wooden arrows, in the distant blurred background a man is hiding behind a massive rock, moody overcast sky, biblical historical setting, highly detailed, 8k --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "السهام الثلاثة وعهد المحبة بين صديقين",
+      "en": "Three arrows and the covenant of love between two friends"
+    }
   },
   {
     "id": 2,
     "correct_answer": "الجرة المتروكة عند البئر (المرأة السامرية)",
     "reference": "يوحنا 4: 28",
     "verse_text": "فَتَرَكَتِ الْمَرْأَةُ جَرَّتَهَا وَمَضَتْ إِلَى الْمَدِينَةِ وَقَالَتْ لِلنَّاسِ:",
-    "prompt": "Close up on a traditional clay waterpot left on the edge of an ancient stone well, in the blurred distant background a lone woman is running enthusiastically towards a walled city, golden hour lighting, cinematic composition, photorealistic --ar 16:9"
+    "prompt": "Close up on a traditional clay waterpot left on the edge of an ancient stone well, in the blurred distant background a lone woman is running enthusiastically towards a walled city, golden hour lighting, cinematic composition, photorealistic --ar 16:9",
+    "difficulty": 1,
+    "hint": {
+      "ar": "لقاء الظهيرة والماء الحي الذي لا يعطش شاربه",
+      "en": "Noontime encounter and the living water that quenches forever"
+    }
   },
   {
     "id": 3,
     "correct_answer": "الملك يهوياقيم يقطع درج إرميا بسكين الكاتب ويلقيه في النار",
     "reference": "إرميا 36: 23",
     "verse_text": "وَكَانَ لَمَّا قَرَأَ يَهُودِي ثَلاَثَةَ شُقُوق أَوْ أَرْبَعَةً، أَنَّهُ شَقَّهُ بِمِبْرَاةِ الْكَاتِبِ وَأَلْقَاهُ إِلَى النَّارِ الَّتِي فِي الْكَانُونِ، حَتَّى فَنِيَ كُلُّ الدَّرْجِ فِي النَّارِ الَّتِي فِي الْكَانُونِ.",
-    "prompt": "Dark cinematic interior, an ancient middle eastern king sitting by a burning hearth in a winter house, using a small sharp scribe's knife to cut pieces of a parchment scroll and throwing them into the fire, dramatic shadows, realistic --ar 16:9"
+    "prompt": "Dark cinematic interior, an ancient middle eastern king sitting by a burning hearth in a winter house, using a small sharp scribe's knife to cut pieces of a parchment scroll and throwing them into the fire, dramatic shadows, realistic --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "تقطيع كلمات النبوة بالشفرة وإحراقها في الموقدة",
+      "en": "Cutting the prophetic scroll with a penknife and burning it in the fire"
+    }
   },
   {
     "id": 4,
     "correct_answer": "إخوة يوسف يغمسون قميصه الملون في دم تيس",
     "reference": "تكوين 37: 31",
     "verse_text": "فَأَخَذُوا قَمِيصَ يُوسُفَ وَذَبَحُوا تَيْسًا مِنَ الْمَعْزِ وَغَمَسُوا الْقَمِيصَ فِي الدَّمِ.",
-    "prompt": "Tense historical scene inside a dark nomadic tent, a group of ancient shepherds dipping a torn, multi-colored tunic into a clay bowl filled with animal blood, a slain male goat lies in the shadows, dim firelight, dramatic and gritty --ar 16:9"
+    "prompt": "Tense historical scene inside a dark nomadic tent, a group of ancient shepherds dipping a torn, multi-colored tunic into a clay bowl filled with animal blood, a slain male goat lies in the shadows, dim firelight, dramatic and gritty --ar 16:9",
+    "difficulty": 1,
+    "hint": {
+      "ar": "حسد الإخوة وثوب ملون مخضب بالدماء",
+      "en": "Brotherly jealousy and a colorful coat stained with blood"
+    }
   },
   {
     "id": 5,
     "correct_answer": "نقب سقف البيت لإنزال المفلوج",
     "reference": "مرقس 2: 4",
     "verse_text": "وَإِذْ لَمْ يَقْدِرُوا أَنْ يَقْتَرِبُوا إِلَيْهِ مِنْ أَجْلِ الْجَمْعِ، كَشَفُوا السَّقْفَ حَيْثُ كَانَ. وَبَعْدَ مَا نَقَبُوهُ دَلَّوُا السَّرِيرَ الَّذِي كَانَ الْمَفْلُوجُ مُضْطَجِعًا عَلَيْهِ.",
-    "prompt": "Low angle shot looking up at a rustic clay and straw ceiling being broken open from above, debris and dust falling down into a very crowded, dimly lit ancient room, streaks of sunlight piercing through the hole, cinematic --ar 16:9"
+    "prompt": "Low angle shot looking up at a rustic clay and straw ceiling being broken open from above, debris and dust falling down into a very crowded, dimly lit ancient room, streaks of sunlight piercing through the hole, cinematic --ar 16:9",
+    "difficulty": 1,
+    "hint": {
+      "ar": "إيمان الأصدقاء الأربعة ونزول الفراش من السقف",
+      "en": "Faith of four friends and healing lowered through the roof"
+    }
   },
   {
     "id": 6,
     "correct_answer": "جيحزي يخفي الفضة والثياب التي أخذها من نعمان السرياني",
     "reference": "2 ملوك 5: 24",
     "verse_text": "وَلَمَّا وَصَلَ إِلَى الأَكَمَةِ أَخَذَهَا مِنْ أَيْدِيهِمْ وَأَوْدَعَهَا فِي الْبَيْتِ وَأَطْلَقَ الرَّجُلَيْنِ فَانْطَلَقَا.",
-    "prompt": "Suspenseful cinematic shot, an ancient servant secretly hiding two heavy silver bags and luxurious garments inside a dark mudbrick house, through a small window a majestic horse chariot is seen departing in the distance, moody lighting --ar 16:9"
+    "prompt": "Suspenseful cinematic shot, an ancient servant secretly hiding two heavy silver bags and luxurious garments inside a dark mudbrick house, through a small window a majestic horse chariot is seen departing in the distance, moody lighting --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "طمع التلميذ في عطايا الشفاء وضربة البرص",
+      "en": "Greedy servant hiding silver from a cleansed leper"
+    }
   },
   {
     "id": 7,
     "correct_answer": "سفينة الإسكندرية الموسومة بعلامة الجوزاء (كاستور وبولوكس)",
     "reference": "أعمال الرسل 28: 11",
     "verse_text": "وَبَعْدَ ثَلاَثَةِ أَشْهُرٍ أَقْلَعْنَا فِي سَفِينَةٍ إِسْكَنْدَرِيَّةٍ مَوْسُومَةٍ بِعَلاَمَةِ الْجَوْزَاءِ، كَانَتْ قَدْ شَتَّتْ فِي الْجَزِيرَةِ.",
-    "prompt": "Epic view of an ancient Alexandrian wooden ship docked in a gloomy winter harbor, the ship's figurehead features detailed wooden carvings of the twin gods Castor and Pollux, a campfire burning on the distant shore, foggy atmosphere --ar 16:9"
+    "prompt": "Epic view of an ancient Alexandrian wooden ship docked in a gloomy winter harbor, the ship's figurehead features detailed wooden carvings of the twin gods Castor and Pollux, a campfire burning on the distant shore, foggy atmosphere --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "الإبحار نحو روما على سفينة تحمل شعار التوأمين",
+      "en": "Sailing to Rome on a ship bearing the Twin Brothers figurehead"
+    }
   },
   {
     "id": 8,
     "correct_answer": "بطرس يصطلي عند جمر النار في دار رئيس الكهنة",
     "reference": "يوحنا 18: 18",
     "verse_text": "وَكَانَ الْعَبِيدُ وَالْخُدَّامُ وَاقِفِينَ، وَهُمْ قَدْ أَضْرَمُوا نَارًا لأَنَّهُ كَانَ بَرْدٌ، وَكَانُوا يَصْطَلُونَ، وَكَانَ بُطْرُسُ وَاقِفًا مَعَهُمْ يَصْطَلِي.",
-    "prompt": "Dark cold night, close up on a glowing fire of coals in an ancient stone courtyard, servants warming their hands, one servant with a missing ear looks suspiciously at a fisherman hiding in the dark shadows, cinematic contrast --ar 16:9"
+    "prompt": "Dark cold night, close up on a glowing fire of coals in an ancient stone courtyard, servants warming their hands, one servant with a missing ear looks suspiciously at a fisherman hiding in the dark shadows, cinematic contrast --ar 16:9",
+    "difficulty": 1,
+    "hint": {
+      "ar": "دفء الجمر في ليلة المحاكمة قبل صياح الديك",
+      "en": "Warming by the coals before the rooster crows"
+    }
   },
   {
     "id": 9,
     "correct_answer": "جدعون يعصر جزة الصوف ليمتلئ القدح ماءً",
     "reference": "قضاة 6: 38",
     "verse_text": "وَكَانَ كَذلِكَ. فَبَكَّرَ فِي الْغَدِ وَعَصَرَ الْجَزَّةَ، فَمَاصَّ مَاءً مِنَ الْجَزَّةِ مِلْءَ قَصْعَةٍ.",
-    "prompt": "Macro cinematic shot, ancient warrior's hands wringing out a piece of completely soaked sheep fleece, drops of water filling a clay bowl, the ground around the bowl is cracked and completely dry bone, realistic textures, soft morning light --ar 16:9"
+    "prompt": "Macro cinematic shot, ancient warrior's hands wringing out a piece of completely soaked sheep fleece, drops of water filling a clay bowl, the ground around the bowl is cracked and completely dry bone, realistic textures, soft morning light --ar 16:9",
+    "difficulty": 1,
+    "hint": {
+      "ar": "علامة الندى في البيدر للتأكد من الدعوة الإلهية",
+      "en": "Sign of morning dew on the threshing floor confirming divine calling"
+    }
   },
   {
     "id": 10,
     "correct_answer": "العلية المليئة بالمصابيح حيث سقط أفتيخوس",
     "reference": "أعمال الرسل 20: 8",
     "verse_text": "وَكَانَتْ مَصَابِيحُ كَثِيرَةٌ فِي الْعِلِّيَّةِ الَّتِي كَانُوا مُجْتَمِعِينَ فِيهَا.",
-    "prompt": "Atmospheric shot of a crowded ancient upper room illuminated by dozens of smoky oil lamps, focus on an open wooden window frame revealing pitch black night outside, silhouette of a young man sitting dangerously on the window sill, hyper-detailed --ar 16:9"
+    "prompt": "Atmospheric shot of a crowded ancient upper room illuminated by dozens of smoky oil lamps, focus on an open wooden window frame revealing pitch black night outside, silhouette of a young man sitting dangerously on the window sill, hyper-detailed --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "خطاب بولس الطويل وسقوط شاب نائم من طاقة الطابق الثالث",
+      "en": "Paul's midnight sermon and a sleeping youth falling from the third-story window"
+    }
   },
   {
     "id": 11,
     "correct_answer": "ترك الحجارة والانصراف (المرأة التي أمسكت في زنا)",
     "reference": "يوحنا 8: 9",
     "verse_text": "وَأَمَّا هُمْ فَلَمَّا سَمِعُوا وَكَانَتْ ضَمَائِرُهُمْ تُبَكِّتُهُمْ، خَرَجُوا وَاحِدًا فَوَاحِدًا، مُبْتَدِئِينَ مِنَ الشُّيُوخِ إِلَى الآخِرِينَ. وَبَقِيَ يَسُوعُ وَحْدَهُ وَالْمَرْأَةُ وَاقِفَةٌ فِي الْوَسْطِ.",
-    "prompt": "Extreme close up on an old wrinkled hand dropping a heavy rough stone onto the dusty ground, the man is turning away to leave, in the soft blurred background a figure is stooping down writing in the dirt with his finger, cinematic lighting --ar 16:9"
+    "prompt": "Extreme close up on an old wrinkled hand dropping a heavy rough stone onto the dusty ground, the man is turning away to leave, in the soft blurred background a figure is stooping down writing in the dirt with his finger, cinematic lighting --ar 16:9",
+    "difficulty": 1,
+    "hint": {
+      "ar": "«من كان منكم بلا خطية فليرمها أولاً بحجر»",
+      "en": "'He who is without sin among you, let him throw a stone at her first'"
+    }
   },
   {
     "id": 12,
     "correct_answer": "أواني الهيكل المسروقة وظل اليد التي تكتب على الحائط",
     "reference": "دانيال 5: 5",
     "verse_text": "فِي تِلْكَ السَّاعَةِ ظَهَرَتْ أَصَابِعُ يَدِ إِنْسَانٍ، وَكَتَبَتْ بِإِزَاءِ النِّبْرَاسِ عَلَى مُكَلَّسِ حَائِطِ قَصْرِ الْمَلِكِ، وَالْمَلِكُ يَنْظُرُ طَرَفَ الْيَدِ الَّتِي تَكْتُبُ.",
-    "prompt": "Opulent Babylonian banquet table filled with sacred golden vessels being poured with red wine, deep shadows, in the background a glowing disembodied hand casts a sharp shadow while writing strange letters on a plaster wall, epic historical --ar 16:9"
+    "prompt": "Opulent Babylonian banquet table filled with sacred golden vessels being poured with red wine, deep shadows, in the background a glowing disembodied hand casts a sharp shadow while writing strange letters on a plaster wall, epic historical --ar 16:9",
+    "difficulty": 1,
+    "hint": {
+      "ar": "وليمة بيلشاصر وظهور أصابع يد تكتب مصير المملكة",
+      "en": "Belshazzar's banquet and fingers writing doom upon the palace wall"
+    }
   },
   {
     "id": 13,
     "correct_answer": "الشاب الهارب عارياً تاركاً إزاره (مرقس الرسول)",
     "reference": "مرقس 14: 52",
     "verse_text": "فَتَرَكَ الإِزَارَ وَهَرَبَ مِنْهُمْ عُرْيَانًا.",
-    "prompt": "Nighttime action shot in an ancient olive grove, a Roman soldier gripping an empty white linen cloth with a confused expression, in the deep dark background a young man is fleeing into the shadows, torchlight illumination, dramatic --ar 16:9"
+    "prompt": "Nighttime action shot in an ancient olive grove, a Roman soldier gripping an empty white linen cloth with a confused expression, in the deep dark background a young man is fleeing into the shadows, torchlight illumination, dramatic --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "الهروب ليلاً في بستان جثسيماني وترك الإزار في يد الحراس",
+      "en": "Fleeing into the night at Gethsemane leaving the linen sheet behind"
+    }
   },
   {
     "id": 14,
     "correct_answer": "الجحش المربوط عند الباب على الطريق (أحد الشعانين)",
     "reference": "مرقس 11: 4",
     "verse_text": "فَمَضَيَا وَوَجَدَا الْجَحْشَ مَرْبُوطًا عِنْدَ الْبَابِ خَارِجًا عَلَى الطَّرِيقِ، فَحَلاَّهُ.",
-    "prompt": "Cinematic street view of a small young donkey tied to a wooden door outside in a dusty ancient street where two ways meet, two men in humble robes are approaching to untie it, golden sunlight, photorealistic historical setting --ar 16:9"
+    "prompt": "Cinematic street view of a small young donkey tied to a wooden door outside in a dusty ancient street where two ways meet, two men in humble robes are approaching to untie it, golden sunlight, photorealistic historical setting --ar 16:9",
+    "difficulty": 1,
+    "hint": {
+      "ar": "موكب الملك الوديع إلى أورشليم وسط هتاف «أوصنا»",
+      "en": "The gentle King entering Jerusalem to the shouts of 'Hosanna'"
+    }
   },
   {
     "id": 15,
     "correct_answer": "راحيل تجلس على حداجة الجمل لتخفي الأصنام",
     "reference": "تكوين 31: 34",
     "verse_text": "وَكَانَتْ رَاحِيلُ قَدْ أَخَذَتِ الأَصْنَامَ وَوَضَعَتْهَا فِي حِدَاجَةِ الْجَمَلِ وَجَلَسَتْ عَلَيْهَا. فَجَسَّ لاَبَانُ كُلَّ الْخَيْمَةِ وَلَمْ يَجِدْ.",
-    "prompt": "Tense historical interior of a nomadic tent, a serene woman sitting firmly on a large camel saddle placed on the rug, in the background an angry old man is frantically searching through wooden chests and pottery, dim lighting --ar 16:9"
+    "prompt": "Tense historical interior of a nomadic tent, a serene woman sitting firmly on a large camel saddle placed on the rug, in the background an angry old man is frantically searching through wooden chests and pottery, dim lighting --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "تفتيش لابان وترافيم مخبأة تحت سرج الجمل",
+      "en": "Laban's search and household gods hidden under the camel's saddle"
+    }
   },
   {
     "id": 16,
     "correct_answer": "الرجل الحامل جرة الماء (الذي دل التلميذين على العلية)",
     "reference": "لوقا 22: 10",
     "verse_text": "فَقَالَ لَهُمَا: «إِذَا دَخَلْتُمَا الْمَدِينَةَ يَسْتَقْبِلُكُمَا إِنْسَانٌ حَامِلٌ جَرَّةَ مَاءٍ. اِتْبَعَاهُ إِلَى الْبَيْتِ الَّذِي يَدْخُلُهُ،",
-    "prompt": "Cinematic wide street shot of an ancient crowded Jerusalem alleyway, a single man walking away carrying a heavy clay water pitcher on his shoulder, two men are secretly following him from a distance, dusty and gritty historical realism, cinematic lighting --ar 16:9"
+    "prompt": "Cinematic wide street shot of an ancient crowded Jerusalem alleyway, a single man walking away carrying a heavy clay water pitcher on his shoulder, two men are secretly following him from a distance, dusty and gritty historical realism, cinematic lighting --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "العلامة السرية للوصول إلى علية العشاء الأخير",
+      "en": "The secret guide leading disciples to the Upper Room of the Last Supper"
+    }
   },
   {
     "id": 17,
     "correct_answer": "الأفعى التي نشبت في يد بولس الرسول من حرارة النار",
     "reference": "أعمال الرسل 28: 3",
     "verse_text": "فَجَمَعَ بُولُسُ كَثِيرًا مِنَ الْقُضْبَانِ وَوَضَعَهَا عَلَى النَّارِ، فَخَرَجَتْ مِنَ الْحَرَارَةِ أَفْعَى وَنَشَبَتْ فِي يَدِهِ.",
-    "prompt": "Extreme close up on a pile of wooden sticks being gathered near a burning campfire on a sandy beach, a venomous viper snake is suddenly emerging from the heat and biting the wrist of a man's hand, blurred ancient shipwreck in the background, dark stormy weather --ar 16:9"
+    "prompt": "Extreme close up on a pile of wooden sticks being gathered near a burning campfire on a sandy beach, a venomous viper snake is suddenly emerging from the heat and biting the wrist of a man's hand, blurred ancient shipwreck in the background, dark stormy weather --ar 16:9",
+    "difficulty": 1,
+    "hint": {
+      "ar": "جزيرة مالطة وأفعى تُنفض في النار دون أذى",
+      "en": "Island of Malta and a poisonous viper shaken harmlessly into the fire"
+    }
   },
   {
     "id": 18,
     "correct_answer": "فأس الحديد التي طفت على وجه الماء (معجزة أليشع)",
     "reference": "2 ملوك 6: 6",
     "verse_text": "فَقَالَ رَجُلُ اللهِ: «أَيْنَ سَقَطَ؟» فَأَرَاهُ الْمَوْضِعَ، فَقَطَعَ عُودًا وَأَلْقَاهُ هُنَاكَ، فَطَفَا الْحَدِيدُ.",
-    "prompt": "Surreal cinematic close up on the murky surface of an ancient river, a heavy iron axe head is miraculously floating on top of the water right next to a small wooden stick, realistic water reflections, mystical mood --ar 16:9"
+    "prompt": "Surreal cinematic close up on the murky surface of an ancient river, a heavy iron axe head is miraculously floating on top of the water right next to a small wooden stick, realistic water reflections, mystical mood --ar 16:9",
+    "difficulty": 1,
+    "hint": {
+      "ar": "«آهِ يَا سَيِّدِي لأَنَّهُ عَارِيَّةٌ!» وعود خشب في نهر الأردن",
+      "en": "'Alas, master! For it was borrowed!' and a floating axe head in the Jordan"
+    }
   },
   {
     "id": 19,
     "correct_answer": "مذبح لإله مجهول في أثينا",
     "reference": "أعمال الرسل 17: 23",
     "verse_text": "لأَنَّنِي بَيْنَمَا كُنْتُ أَجْتَازُ وَأَنْظُرُ إِلَى مَعْبُودَاتِكُمْ، وَجَدْتُ أَيْضًا مَذْبَحًا مَكْتُوبًا عَلَيْهِ: «لإِلهٍ مَجْهُول». فَالَّذِي تَتَّقُونَهُ وَأَنْتُمْ تَجْهَلُونَهُ، هُوَ أُنَادِي لَكُمْ بِهِ.",
-    "prompt": "Atmospheric shot of a diverse ancient Greek city street filled with many ornate marble idols and statues, in a quiet corner stands a solitary, unadorned stone altar with Greek inscriptions reading 'TO AN UNKNOWN GOD', cinematic lighting, highly detailed historical realism --ar 16:9"
+    "prompt": "Atmospheric shot of a diverse ancient Greek city street filled with many ornate marble idols and statues, in a quiet corner stands a solitary, unadorned stone altar with Greek inscriptions reading 'TO AN UNKNOWN GOD', cinematic lighting, highly detailed historical realism --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "خطاب أريوس باغوس ونقش على حجر في عاصمة الفلسفة",
+      "en": "Areopagus discourse and an inscribed altar in the capital of philosophy"
+    }
   },
   {
     "id": 20,
     "correct_answer": "جيش جدعون (الذين يلغون الماء بألسنتهم ككلب)",
     "reference": "قضاة 7: 5",
     "verse_text": "فَنَزَلَ بِالشَّعْبِ إِلَى الْمَاءِ. وَقَالَ الرَّبُّ لِجِدْعُونَ: «كُلُّ مَنْ يَلَغُ بِلِسَانِهِ مِنَ الْمَاءِ كَمَا يَلَغُ الْكَلْبُ فَأَوْقِفْهُ وَحْدَهُ. وَكَذَا كُلُّ مَنْ جَثَا عَلَى رُكْبَتَيْهِ لِلشُّرْبِ».",
-    "prompt": "Low angle cinematic shot at the edge of an ancient river, a gritty warrior scooping up water with his hand and lapping it like a dog, while in the background other soldiers are kneeling down on their knees to drink directly from the stream, morning mist, epic realism --ar 16:9"
+    "prompt": "Low angle cinematic shot at the edge of an ancient river, a gritty warrior scooping up water with his hand and lapping it like a dog, while in the background other soldiers are kneeling down on their knees to drink directly from the stream, morning mist, epic realism --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "اختبار عين حارود واختيار الـ 300 مقاتل للشرب",
+      "en": "The water test at the spring of Harod choosing the 300 warriors"
+    }
   },
   {
     "id": 21,
@@ -145,7 +245,12 @@
     "reference": "1 ملوك 19: 6",
     "verse_text": "فَنَظَرَ وَإِذَا كَعْكَةُ رَضْفٍ وَكُوزُ مَاءٍ عِنْدَ رَأْسِهِ، فَأَكَلَ وَشَرِبَ ثُمَّ رَجَعَ فَاضْطَجَعَ.",
     "prompt": "Macro cinematic shot, a freshly baked flatbread cake smoking lightly on dark charcoal-heated river stones (radaph), an ancient terracotta water jug with cool condensation drops beside it on desert sand, blurred background showing a tired prophet sleeping beneath a solitary thin broom bush under a harsh desert sky, ultra-detailed textures, 8k --ar 16:9",
-    "prompt_ar": "لقطة سينمائية مقربة، قرص خبز مسطح ساخن ينبعث منه بخار خفيف فوق حجارة سوداء محماة بالجمر (رضف)، وبجواره إبريق ماء فخاري قديم عليه قطرات ندى على رمال الصحراء، وفي الخلفية الضبابية يظهر نبي متعب نائم تحت شجيرة رتيمة وحيدة تحت سماء صحراوية قاحلة، تفاصيل فائقة الواقعية --ar 16:9"
+    "prompt_ar": "لقطة سينمائية مقربة، قرص خبز مسطح ساخن ينبعث منه بخار خفيف فوق حجارة سوداء محماة بالجمر (رضف)، وبجواره إبريق ماء فخاري قديم عليه قطرات ندى على رمال الصحراء، وفي الخلفية الضبابية يظهر نبي متعب نائم تحت شجيرة رتيمة وحيدة تحت سماء صحراوية قاحلة، تفاصيل فائقة الواقعية --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "طعام الملائكة تحت شجرة الرتم في طريق جبل حوريب",
+      "en": "Angelic meal under the broom tree on the 40-day journey to Horeb"
+    }
   },
   {
     "id": 22,
@@ -153,7 +258,12 @@
     "reference": "إرميا 38: 11-13",
     "verse_text": "وَقَالَ عَبْدُ مَلِكٍ الْكُوشِيُّ لإِرْمِيَا: «ضَعْ ثِيَابَ الرِّثَاثِ وَالْخِرَقَ الْبَالِيَةَ تَحْتَ إِبْطَيْكَ تَحْتَ الْحِبَالِ». فَفَعَلَ إِرْمِيَا كَذلِكَ. فَجَذَبُوا إِرْمِيَا بِالْحِبَالِ وَأَطْلَعُوهُ مِنَ الْجُبِّ.",
     "prompt": "Cinematic macro angle inside a subterranean muddy cistern, thick coarse hemp ropes pulled taut upwards, cushioned underneath by shredded, weathered burlap cloth and worn rags wrapped under a mud-soaked man's armpits, wet stone textures, ray of light entering from a circular opening far above, 8k --ar 16:9",
-    "prompt_ar": "زاوية سينمائية مقربة داخل بئر صخرية طينية تحت الأرض، حبال كتان سميكة مشدودة بقوة لأعلى، مبطنة من الأسفل بقطع أقمشة بالية ممزقة وخيش مهترئ يلتف تحت إبطي رجل غارق في الوحل، ملمس الحجارة المبتلة، وشعاع ضوء يخترق فتحة البئر الدائرية من أعلى، 8k --ar 16:9"
+    "prompt_ar": "زاوية سينمائية مقربة داخل بئر صخرية طينية تحت الأرض، حبال كتان سميكة مشدودة بقوة لأعلى، مبطنة من الأسفل بقطع أقمشة بالية ممزقة وخيش مهترئ يلتف تحت إبطي رجل غارق في الوحل، ملمس الحجارة المبتلة، وشعاع ضوء يخترق فتحة البئر الدائرية من أعلى، 8k --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "نجدة عبد الملك الكوشي وإخراج النبي من وحل بئر الموت",
+      "en": "Ebed-Melech's rescue drawing the prophet from the muddy cistern with rags"
+    }
   },
   {
     "id": 23,
@@ -161,7 +271,12 @@
     "reference": "قضاة 9: 53",
     "verse_text": "فَطَرَحَتِ امْرَأَةٌ قِطْعَةَ رَحًى عَلَى رَأْسِ أَبِيمَالِكَ فَشَجَّتْ جُمْجُمَتَهُ.",
     "prompt": "Intense focus on the weathered, determined hands of a peasant woman atop a high stone fortress parapet, holding and poising a heavy, circular broken basalt upper millstone over the edge, ready to drop it; far below, blurred smoke and wooden gate fires flicker beneath the tower walls, dramatic low-angle sunlight, photorealistic --ar 16:9",
-    "prompt_ar": "تركيز مكثف على يدي امرأة ريفية حازمة تقف فوق شرفة حصن حجري شاهق، ترفع بكلتا يديها قطعة حجر رحى بازلتي رمادي دائري ثقيل ومكسور فوق حافة السور مستعدة لإلقائها لأسفل؛ في الأسفل البعيد دخان خفيف ونيران مشتعلة عند الباب الخشبي، إضاءة درامية بزاوية منخفضة --ar 16:9"
+    "prompt_ar": "تركيز مكثف على يدي امرأة ريفية حازمة تقف فوق شرفة حصن حجري شاهق، ترفع بكلتا يديها قطعة حجر رحى بازلتي رمادي دائري ثقيل ومكسور فوق حافة السور مستعدة لإلقائها لأسفل؛ في الأسفل البعيد دخان خفيف ونيران مشتعلة عند الباب الخشبي، إضاءة درامية بزاوية منخفضة --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "حجر رحى يُلقى من أعلى البرج فيكسر جمجمة الملك المغتصب",
+      "en": "Upper millstone dropped from a tower crushing the usurper king's skull"
+    }
   },
   {
     "id": 24,
@@ -169,7 +284,12 @@
     "reference": "قضاة 7: 13",
     "verse_text": "وَإِذَا رَغِيفُ خُبْزِ شَعِيرٍ يَتَدَحْرَجُ فِي مَحَلَّةِ الْمِدْيَانِيِّينَ، وَجَاءَ إِلَى الْخَيْمَةِ وَضَرَبَهَا فَسَقَطَتْ، وَقَلَبَهَا إِلَى فَوْقُ فَسَقَطَتِ الْخَيْمَةُ.",
     "prompt": "Low-angle dynamic shot: a dense, rustic round loaf of coarse barley bread rolling forcefully across desert gravel, striking the wooden stake of a nomadic tent; the heavy black woven goat-hair tent is buckling and overturning in a cloud of dust, night campfires flickering in the distant valley, cinematic and mysterious --ar 16:9",
-    "prompt_ar": "لقطة ديناميكية من زاوية منخفضة: رغيف خبز شعير ريفي خشن مستدير يتدحرج بقوة فوق حصباء الصحراء، يصطدم بوتد خشبي لخيمة بدوية؛ خيمة سوداء من شعر الماعز تنهار وتنقلب في سحابة غبار، ونيران معسكرات بعيدة تتلألأ في ظلمة الوادي ليلاً --ar 16:9"
+    "prompt_ar": "لقطة ديناميكية من زاوية منخفضة: رغيف خبز شعير ريفي خشن مستدير يتدحرج بقوة فوق حصباء الصحراء، يصطدم بوتد خشبي لخيمة بدوية؛ خيمة سوداء من شعر الماعز تنهار وتنقلب في سحابة غبار، ونيران معسكرات بعيدة تتلألأ في ظلمة الوادي ليلاً --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "رغيف شعير يتدحرج في الحلم ليدمر خيمة الأعداء",
+      "en": "A tumbling loaf of barley bread collapsing the enemy tent in a soldier's dream"
+    }
   },
   {
     "id": 25,
@@ -177,7 +297,12 @@
     "reference": "1 صموئيل 26: 7-12",
     "verse_text": "وَإِذَا بِشَاوُلَ مُضْطَجِعٌ نَائِمٌ فِي الدَّائِرَةِ، وَرُمْحُهُ مَغْرُوزٌ فِي الأَرْضِ عِنْدَ رَأْسِهِ، وَأَبْنَيْرُ وَالشَّعْبُ مُضْطَجِعُونَ حَوَالَيْهِ.",
     "prompt": "Atmospheric moonlight close-up: an ancient king in royal purple robes asleep on his side on a camp cot; right beside his head, an ornate iron spearhead is firmly planted into the dirt next to an ancient terracotta water jug; in the shadowy background, soldiers and wooden chariot barricades lie asleep in the quiet camp --ar 16:9",
-    "prompt_ar": "لقطة ليلية هادئة تحت ضوء القمر: ملك قديم بثياب أرجوانية ملكية ينام على جنبه فوق فراش المعسكر؛ بجوار رأسه تماماً، سنان رمح حديدي منقوش مغروز في الأرض بجانب كوز ماء فخاري عتيق؛ وفي الخلفية المعتمة جنود وعربات حربية غارقون في النوم --ar 16:9"
+    "prompt_ar": "لقطة ليلية هادئة تحت ضوء القمر: ملك قديم بثياب أرجوانية ملكية ينام على جنبه فوق فراش المعسكر؛ بجوار رأسه تماماً، سنان رمح حديدي منقوش مغروز في الأرض بجانب كوز ماء فخاري عتيق؛ وفي الخلفية المعتمة جنود وعربات حربية غارقون في النوم --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "تسلل داود وأبيشاي ليلاً إلى وسط معسكر الملك النائم",
+      "en": "David and Abishai creeping at night into the sleeping king's encampment"
+    }
   },
   {
     "id": 26,
@@ -185,7 +310,12 @@
     "reference": "1 صموئيل 6: 10-12",
     "verse_text": "فَفَعَلَ الرِّجَالُ كَذلِكَ، وَأَخَذُوا بَقَرَتَيْنِ مُرْضِعَتَيْنِ وَشَدُّوهُمَا إِلَى الْعَجَلَةِ، وَحَبَسُوا عِجْلَيْهِمَا فِي الْبَيْتِ... فَاسْتَقَامَتِ الْبَقَرَتَانِ الطَّرِيقَ إِلَى طَرِيقِ بَيْتِ شَمْسٍ.",
     "prompt": "Close-up shot of two sturdy milk cows pulling an unpainted fresh wooden cart with a new yoke across a dusty ancient highway, swollen udders showing they are nursing mothers, eyes looking forward resolutely while lowing, distant golden wheat harvest fields of Beth Shemesh in sunny morning lighting, photorealistic --ar 16:9",
-    "prompt_ar": "لقطة مقربة لبقرتين حلوبتين تجران عربة خشبية جديدة بنير خشبي خام عبر طريق قديم غبراء، أثداؤهما ممتلئة بالحليب كأمهات مرضعات، وعيونهما تنظران للأمام بثبات وهما تخوران، وفي الأفق البعيد حقول حصاد حنطة ذهبية في بيت شمس تحت شمس الصباح --ar 16:9"
+    "prompt_ar": "لقطة مقربة لبقرتين حلوبتين تجران عربة خشبية جديدة بنير خشبي خام عبر طريق قديم غبراء، أثداؤهما ممتلئة بالحليب كأمهات مرضعات، وعيونهما تنظران للأمام بثبات وهما تخوران، وفي الأفق البعيد حقول حصاد حنطة ذهبية في بيت شمس تحت شمس الصباح --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "تابوت العهد يعود في طريق مستقيم نحو بيت شمس",
+      "en": "The Ark of the Covenant returning straight on the road to Beth Shemesh"
+    }
   },
   {
     "id": 27,
@@ -193,7 +323,12 @@
     "reference": "2 ملوك 20: 7",
     "verse_text": "وَقَالَ إِشَعْيَاءُ: «خُذُوا قُرْصَ تِينٍ». فَأَخَذُوهُ وَوَضَعُوهُ عَلَى الدَّبْلِ فَبَرِئَ.",
     "prompt": "Macro detailed shot of a poultice lump of dark compressed dried figs being gently pressed onto an inflamed boil on a royal patient's shoulder, clean linen bandage rolls waiting on a wooden table, in the background a sick pale Judean king lies on a luxurious couch, dramatic historical lighting --ar 16:9",
-    "prompt_ar": "لقطة ماكرو مفصلة لضمادة من قرص تين مجفف داكن مضغوط يوضع بلطف فوق دمل ملتهب على كتف مريض ملكي، ولفائف شاش كتاني أبيض نظيف جاهزة على طاولة خشبية، وفي الخلفية ملك يهوذي شاحب الوجه يرقد على سرير فخم، إضاءة تاريخية درامية --ar 16:9"
+    "prompt_ar": "لقطة ماكرو مفصلة لضمادة من قرص تين مجفف داكن مضغوط يوضع بلطف فوق دمل ملتهب على كتف مريض ملكي، ولفائف شاش كتاني أبيض نظيف جاهزة على طاولة خشبية، وفي الخلفية ملك يهوذي شاحب الوجه يرقد على سرير فخم، إضاءة تاريخية درامية --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "وصفة الشفاء النبوي وإضافة 15 عاماً لعمر الملك",
+      "en": "Prophetic remedy of figs adding 15 years to the king's life"
+    }
   },
   {
     "id": 28,
@@ -201,7 +336,12 @@
     "reference": "2 ملوك 5: 17",
     "verse_text": "فَقَالَ نُعْمَانُ: «مِنْ بَعْدِ أَنْ لاَ يُعْطَى لِعَبْدِكَ حِمْلُ بَغْلَيْنِ مِنْ تُرَابٍ، لأَنَّهُ لاَ يُقَرِّبُ بَعْدُ عَبْدُكَ مُحْرَقَةً وَلاَ ذَبِيحَةً لآلِهَةٍ أُخْرَى بَلْ لِلرَّبِّ».",
     "prompt": "Authentic historical macro: large wicker pack-saddles mounted on two pack mules, brim-full with rich, dark red soil and earth scooped from the Jordan River bed, loose soil granules falling on the stony road, background shows Syrian armored general Naaman standing beside his war chariot, cinematic golden hour --ar 16:9",
-    "prompt_ar": "لقطة تاريخية أصيلة: سلال خوص كبيرة مثبتة على ظهري بغلين، ممتلئة عن آخرها بتراب بني محمر داكن مأخوذ من ضفة نهر الأردن، وحبيبات التراب تتساقط على الطريق الحجري، وفي الخلفية يقف القائد السرياني نعمان بجانب مركبته الحربية في ساعة الغروب الذهبية --ar 16:9"
+    "prompt_ar": "لقطة تاريخية أصيلة: سلال خوص كبيرة مثبتة على ظهري بغلين، ممتلئة عن آخرها بتراب بني محمر داكن مأخوذ من ضفة نهر الأردن، وحبيبات التراب تتساقط على الطريق الحجري، وفي الخلفية يقف القائد السرياني نعمان بجانب مركبته الحربية في ساعة الغروب الذهبية --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "تراب مقدس يُنقل إلى دمشق لبناء مذبح للرب الإله الحقيقي",
+      "en": "Two mules' burden of holy earth taken to Damascus to worship the true God"
+    }
   },
   {
     "id": 29,
@@ -209,7 +349,12 @@
     "reference": "2 ملوك 4: 40-41",
     "verse_text": "فَقَالَ: «هَاتُوا دَقِيقًا». فَأَلْقَاهُ فِي الْقِدْرِ وَقَالَ: «صُبَّ لِلشَّعْبِ فَيَأْكُلُوا». فَكَانَ لاَ شَيْءٌ رَدِيءٌ فِي الْقِدْرِ.",
     "prompt": "Macro culinary action shot: an open hand dropping a dense shower of powdery white flour directly into a bubbling bronze stew cauldron; slices of wild, bitter yellowish wild gourds float in the steaming broth, surrounded in the background by anxious prophets seated on ground rugs with clay bowls, atmospheric hearth fire --ar 16:9",
-    "prompt_ar": "لقطة حركة مقربة: يد مفتوحة تنثر سحابة من دقيق القمح الأبيض الناعم مباشرة داخل قدر برونزي يغلي بالمرق؛ وشرائح من ثمار القثاء البري الصفراء المرة تطفو في المرق الساخن، وفي الخلفية بنو الأنبياء قلقون يجلسون على الحصير بصحافهم الفخارية --ar 16:9"
+    "prompt_ar": "لقطة حركة مقربة: يد مفتوحة تنثر سحابة من دقيق القمح الأبيض الناعم مباشرة داخل قدر برونزي يغلي بالمرق؛ وشرائح من ثمار القثاء البري الصفراء المرة تطفو في المرق الساخن، وفي الخلفية بنو الأنبياء قلقون يجلسون على الحصير بصحافهم الفخارية --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "«فِي الْقِدْرِ مَوْتٌ يَا رَجُلَ اللهِ!» والدقيق الذي أذهب السم",
+      "en": "'There is death in the pot, O man of God!' and flour curing the deadly stew"
+    }
   },
   {
     "id": 30,
@@ -217,7 +362,12 @@
     "reference": "قضاة 3: 16",
     "verse_text": "فَعَمِلَ إِيهُودُ لِنَفْسِهِ سَيْفًا، ذَا حَدَّيْنِ طُولُهُ ذِرَاعٌ، وَتَقَلَّدَهُ تَحْتَ ثِيَابِهِ عَلَى فَخْذِهِ الْيُمْنَى.",
     "prompt": "Tactical historical close-up: beneath the inner folds of a coarse linen tunic, a sharp, double-edged cubit-long iron dagger in a leather scabbard strapped securely to a man's right thigh with leather thongs, background showing a royal Moabite summer upper chamber with an obese king seated far in the throne room, moody lighting --ar 16:9",
-    "prompt_ar": "لقطة تكتيكية تاريخية مقربة: تحت طيات رداء كتاني خشن، خنجر حديدي ذو حدين طوله ذراع في غمد جلدي مربوط بإحكام حول الفخذ اليمنى بسيور جلدية، وتظهر في الخلفية علية صيفية موآبية يجلس فيها ملك بدين في أقصى قاعة العرش، إضاءة غامضة --ar 16:9"
+    "prompt_ar": "لقطة تكتيكية تاريخية مقربة: تحت طيات رداء كتاني خشن، خنجر حديدي ذو حدين طوله ذراع في غمد جلدي مربوط بإحكام حول الفخذ اليمنى بسيور جلدية، وتظهر في الخلفية علية صيفية موآبية يجلس فيها ملك بدين في أقصى قاعة العرش، إضاءة غامضة --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "سلاح سري طوله ذراع ورسالة إلهية لملك موآب السمين",
+      "en": "Hidden double-edged dagger and a secret divine message for the fat king of Moab"
+    }
   },
   {
     "id": 31,
@@ -225,7 +375,12 @@
     "reference": "تكوين 38: 18",
     "verse_text": "فَقَالَ: «مَا الرَّهْنُ الَّذِي أُعْطِيكِ؟» فَقَالَتْ: «خَاتِمُكَ وَعِصَابَتُكَ وَعَصَاكَ الَّتِي فِي يَدِكَ». فَأَعْطَاهَا وَدَخَلَ عَلَيْهَا، فَحَبِلَتْ مِنْهُ.",
     "prompt": "Macro still-life on an ancient limestone wayside rock: an engraved cylinder stone signet seal threaded through a twisted blue-dyed linen neck cord, resting alongside a distinctively carved olivewood shepherd's walking staff, blurred background of a veiled woman standing at a desert crossroad at sunset, 8k --ar 16:9",
-    "prompt_ar": "لقطة طبيعة صامتة مقربة على صخرة جيرية بجانب الطريق: خاتم ختم أسطواني منقوش يمر به خيط كتان أزرق مجدول، يستقر بجانب عصا رعي خشبية منقوشة بعناية من خشب الزيتون، وفي الخلفية الضبابية امرأة محجبة تقف عند مفترق طرق صحراوي وقت الغروب --ar 16:9"
+    "prompt_ar": "لقطة طبيعة صامتة مقربة على صخرة جيرية بجانب الطريق: خاتم ختم أسطواني منقوش يمر به خيط كتان أزرق مجدول، يستقر بجانب عصا رعي خشبية منقوشة بعناية من خشب الزيتون، وفي الخلفية الضبابية امرأة محجبة تقف عند مفترق طرق صحراوي وقت الغروب --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "ثلاث رهائن تركت عند مفترق الطرق لكشف الحق والنسب الملكي",
+      "en": "Three pledges left at the roadside revealing truth and the royal lineage"
+    }
   },
   {
     "id": 32,
@@ -233,7 +388,12 @@
     "reference": "راعوث 3: 15",
     "verse_text": "ثُمَّ قَالَ: «هَاتِي الرِّدَاءَ الَّذِي عَلَيْكِ وَأَمْسِكِيهِ». فَأَمْسَكَتْهُ، فَاكْتَالَ سِتَّةً مِنَ الشَّعِيرِ وَوَضَعَهَا عَلَيْهَا، ثُمَّ دَخَلَ الْمَدِينَةَ.",
     "prompt": "Intimate historical macro on a threshing floor: weathered masculine hands pouring a cascade of raw golden barley grains from a large wooden scoop into the folds of a woman's rough beige linen shawl held tightly like a basket, pre-dawn cold blue light blending with faint lantern glow, photorealistic --ar 16:9",
-    "prompt_ar": "لقطة ماكرو تاريخية على أرضية بيدر: يدا رجل خشنة تسكبان شلالاً من حبوب الشعير الذهبية من مكيال خشبي كبير في طيات شال كتاني بيج تمسكه امرأة بإحكام كأنه سلة، ضوء الفجر الأزرق البارد يمتزج بنور مصباح خافت --ar 16:9"
+    "prompt_ar": "لقطة ماكرو تاريخية على أرضية بيدر: يدا رجل خشنة تسكبان شلالاً من حبوب الشعير الذهبية من مكيال خشبي كبير في طيات شال كتاني بيج تمسكه امرأة بإحكام كأنه سلة، ضوء الفجر الأزرق البارد يمتزج بنور مصباح خافت --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "بركة البيدر في الليل والولي الصالح يملأ الرداء بالحبوب",
+      "en": "Nighttime blessing on the threshing floor as the kinsman fills the mantle"
+    }
   },
   {
     "id": 33,
@@ -241,7 +401,12 @@
     "reference": "1 صموئيل 6: 4-11",
     "verse_text": "وَضَعُوا تَابُوتَ الرَّبِّ عَلَى الْعَجَلَةِ مَعَ الصُّنْدُوقِ وَفِئْرَانِ الذَّهَبِ وَتَمَاثِيلِ بَوَاسِيرِهِمْ.",
     "prompt": "Mysterious close-up on the rough wooden floorboard of an ox cart: a small ornate cedar chest with a bronze clasp, slightly ajar; inside on dark purple cloth rests a tiny gleaming cast-gold field mouse figurine and small golden offerings, no religious ark visible, dusty countryside road background, cinematic lighting --ar 16:9",
-    "prompt_ar": "لقطة مقربة غامضة على لوح خشبي خشن لعربة ثيران: صندوق أرز صغير مزخرف بإبزيم برونزي، موارب قليلاً؛ وفي داخله على قماش أرجواني داكن يلمع تمثال صغير من الذهب الخالص لفأر حقل وتماثيل ذهبية دقيقة، دون ظهور تابوت العهد، وخلفية طريق ريفي مغبر --ar 16:9"
+    "prompt_ar": "لقطة مقربة غامضة على لوح خشبي خشن لعربة ثيران: صندوق أرز صغير مزخرف بإبزيم برونزي، موارب قليلاً؛ وفي داخله على قماش أرجواني داكن يلمع تمثال صغير من الذهب الخالص لفأر حقل وتماثيل ذهبية دقيقة، دون ظهور تابوت العهد، وخلفية طريق ريفي مغبر --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "قربان الإثم الذهبي لرفع الوباء عن مدن الفلسطينيين الخمس",
+      "en": "Golden guilt offering from five Philistine lords to lift the plague"
+    }
   },
   {
     "id": 34,
@@ -249,7 +414,12 @@
     "reference": "تتمة دانيال 14: 14",
     "verse_text": "فَلَمَّا كَانَ الْغَدُ... نَظَرَ الْمَلِكُ إِلَى الأَرْضِ فَقَالَ: «أَرَى آثَارَ أَقْدَامِ رِجَالٍ وَنِسَاءٍ وَأَوْلاَدٍ!».",
     "prompt": "Macro low-angle view of an ancient dark stone temple floor dusted with a smooth, undisturbed layer of pale wood ash; two distinct sets of bare footprints (one adult man, one small child) are pressed deeply into the ash, leading mysteriously toward the dark shadow behind a massive stone column base, no idols visible, dramatic low raking light --ar 16:9",
-    "prompt_ar": "لقطة ماكرو من زاوية منخفضة لأرضية معبد حجري داكن مكسوة بطبقة ناعمة من رماد الخشب الأبيض؛ تظهر فيها بوضوح طبعتان لقدمين حافيتين (رجل بالغ وطفل صغير) غائرتان في الرماد وتتجهان بغموض نحو الظل خلف قاعدة عمود حجري ضخم، دون ظهور أصنام، إضاءة جانبية درامية --ar 16:9"
+    "prompt_ar": "لقطة ماكرو من زاوية منخفضة لأرضية معبد حجري داكن مكسوة بطبقة ناعمة من رماد الخشب الأبيض؛ تظهر فيها بوضوح طبعتان لقدمين حافيتين (رجل بالغ وطفل صغير) غائرتان في الرماد وتتجهان بغموض نحو الظل خلف قاعدة عمود حجري ضخم، دون ظهور أصنام، إضاءة جانبية درامية --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "رماد منخول يكشف خداع كهنة الصنم وطعامهم السري بالليل",
+      "en": "Sifted ashes exposing false priests stealing food through secret trapdoors"
+    }
   },
   {
     "id": 35,
@@ -257,7 +427,12 @@
     "reference": "طوبيا 8: 9-11",
     "verse_text": "فَقَالَ رَعُوئِيلُ: «لَعَلَّهُ قَدْ أَصَابَهُ مَا أَصَابَ السَّبْعَةَ الرِّجَالَ الَّذِينَ دَخَلُوا عَلَيْهَا!». فَلَمَّا كَانَ نِصْفُ اللَّيْلِ، دَعَا غِلْمَانَهُ وَخَرَجُوا مَعَهُ لِيَحْفِرُوا قَبْرًا قَبْلَ أَنْ يَطْلُعَ الصَّبَاحُ لِئَلاَّ نَكُونَ عُرْضَةً لِلْعَارِ وَالْهُزْءِ.",
     "prompt": "Dramatic nocturnal historical scene in an ancient walled courtyard garden at midnight: two rugged servants in simple linen tunics digging a fresh rectangular grave trench in the dark damp soil using crude iron spades and pickaxes; a mound of freshly excavated earth beside the pit illuminated by the warm, flickering amber flame of a single oil torch thrust into the ground; in the soft-focus shadows behind them stands an anxious elderly Hebrew patriarch in heavy draped robes watching in silent sorrow, cinematic low-angle lighting, atmospheric realism, 8k --ar 16:9",
-    "prompt_ar": "مشهد تاريخي ليلي درامي في حديقة فناء شرقية قديمة بسور حجري عند منتصف الليل: خادمان بثياب كتانية بسيطة يحفران قبراً مستطيلاً حديثاً في التربة الداكنة الرطبة بمجارف وفؤوس حديدية بدائية؛ كومة تراب محفورة بجانب الحفرة مضاءة بتوهج لهب كهرماني دافئ ومرتجف لشعلة زيتية واحدة مغروسة في الأرض؛ وفي الظلال الخافتة بالخلفية يقف شيخ عبراني وقور برداء ثقيل يراقب بحزن وصمت، إضاءة سينمائية منخفضة، واقعية تاريخية فائقة الدقة --ar 16:9"
+    "prompt_ar": "مشهد تاريخي ليلي درامي في حديقة فناء شرقية قديمة بسور حجري عند منتصف الليل: خادمان بثياب كتانية بسيطة يحفران قبراً مستطيلاً حديثاً في التربة الداكنة الرطبة بمجارف وفؤوس حديدية بدائية؛ كومة تراب محفورة بجانب الحفرة مضاءة بتوهج لهب كهرماني دافئ ومرتجف لشعلة زيتية واحدة مغروسة في الأرض؛ وفي الظلال الخافتة بالخلفية يقف شيخ عبراني وقور برداء ثقيل يراقب بحزن وصمت، إضاءة سينمائية منخفضة، واقعية تاريخية فائقة الدقة --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "حفرة مظلمة في الفجر خوفاً من مصير الأزواج السبعة السابقين",
+      "en": "Grave dug in the dark garden fearing the fate of seven previous grooms"
+    }
   },
   {
     "id": 36,
@@ -265,7 +440,12 @@
     "reference": "خروج 15: 25",
     "verse_text": "فَصَرَخَ إِلَى الرَّبِّ. فَأَرَاهُ الرَّبُّ شَجَرَةً فَطَرَحَهَا فِي الْمَاءِ فَصَارَ الْمَاءُ عَذْبًا.",
     "prompt": "Dramatic close-up at water surface level: a freshly cut, gnarled desert tree branch with dense foliage partially submerged in a desert pool; crystal-clear water ripples outward from the branch, clearing the murky greenish mineral water with white salt crusts on the edge, distant arid desert background, 8k --ar 16:9",
-    "prompt_ar": "لقطة مقربة درامية عند سطح الماء: فرع شجرة صحراوية ذو أوراق كثيفة مقطوع حديثاً يطفو في بركة صحراوية؛ ماء نقي بلوري يخرج في دوائر من الفرع مصفياً الماء الأخضر العكر المحاط برواسب ملح بيضاء، وخلفية صحراوية قاحلة --ar 16:9"
+    "prompt_ar": "لقطة مقربة درامية عند سطح الماء: فرع شجرة صحراوية ذو أوراق كثيفة مقطوع حديثاً يطفو في بركة صحراوية؛ ماء نقي بلوري يخرج في دوائر من الفرع مصفياً الماء الأخضر العكر المحاط برواسب ملح بيضاء، وخلفية صحراوية قاحلة --ar 16:9",
+    "difficulty": 1,
+    "hint": {
+      "ar": "شجرة تحول المياه المرة في البرية إلى عذبة صالحة للشرب",
+      "en": "A tree branch thrown into the bitter desert spring turning it sweet"
+    }
   },
   {
     "id": 37,
@@ -273,7 +453,12 @@
     "reference": "1 صموئيل 19: 13",
     "verse_text": "فَأَخَذَتْ مِيكَالُ التَّرَافِيمَ وَوَضَعَتْهُ فِي السَّرِيرِ، وَوَضَعَتْ لِبْدَةَ مَعْزَى تَحْتَ رَأْسِهِ وَغَطَّتْهُ بِثَوْبٍ.",
     "prompt": "Dimly lit historical interior macro: an ancient wooden bed draped with heavy woolen blankets shaped like a sleeping figure; at the head resting on a bolster is a textured, tangled pelt of coarse black goat hair mimicking human hair, an open stone window in the shadow with an escaped rope, guards bursting through a heavy door in the background --ar 16:9",
-    "prompt_ar": "لقطة داخلية تاريخية خافتة الإضاءة: سرير خشبي مغطى ببطانيات صوفية سميكة على شكل جسد رجل نائم؛ وعند موضع الرأس وسادة محشوة بكتلة شعر ماعز أسود خشن تشبه شعر الإنسان، وفي الظل نافذة صخرية مفتوحة بها حبل متدلٍ --ar 16:9"
+    "prompt_ar": "لقطة داخلية تاريخية خافتة الإضاءة: سرير خشبي مغطى ببطانيات صوفية سميكة على شكل جسد رجل نائم؛ وعند موضع الرأس وسادة محشوة بكتلة شعر ماعز أسود خشن تشبه شعر الإنسان، وفي الظل نافذة صخرية مفتوحة بها حبل متدلٍ --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "تمثال ووسادة في السرير لخداع رسل شاول الملك وإنقاذ الزوج",
+      "en": "Idol and goat-hair pillow in bed deceiving Saul's messengers to save David"
+    }
   },
   {
     "id": 38,
@@ -281,7 +466,12 @@
     "reference": "2 صموئيل 18: 9",
     "verse_text": "فَدَخَلَ الْبَغْلُ تَحْتَ فُرُوعِ الْبُطْمَةِ الْعَظِيمَةِ الْمَلْتَفَّةِ، فَنَشِبَ رَأْسُهُ بِالْبُطْمَةِ، وَعُلِّقَ بَيْنَ السَّمَاءِ وَالأَرْضِ، وَالْبَغْلُ الَّذِي تَحْتَهُ مَرَّ.",
     "prompt": "Cinematic wilderness shot: an ornate white royal mule with an embroidered crimson and gold saddle trotting rapidly along a misty trail beneath enormous, gnarled ancient oak branches; the saddle is completely empty with stirrups swaying, leaves fluttering down, no person or hanging figure visible, atmospheric morning light --ar 16:9",
-    "prompt_ar": "لقطة سينمائية في غابة برية: بغل ملكي أبيض يرتدي سرجاً جلدياً فخماً مطرزاً بالأحمر والذهب يعدو مسرعاً في ممر ضبابي تحت أغصان شجر بلوط ضخمة ملتفة؛ السرج فارغ تماماً والركابات تتمايل، وأوراق الشجر تتساقط، دون ظهور أي إنسان أو جسد معلق --ar 16:9"
+    "prompt_ar": "لقطة سينمائية في غابة برية: بغل ملكي أبيض يرتدي سرجاً جلدياً فخماً مطرزاً بالأحمر والذهب يعدو مسرعاً في ممر ضبابي تحت أغصان شجر بلوط ضخمة ملتفة؛ السرج فارغ تماماً والركابات تتمايل، وأوراق الشجر تتساقط، دون ظهور أي إنسان أو جسد معلق --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "شعر طويل يعلق في أغصان شجرة البلوط العظيمة ونهاية التمرد",
+      "en": "Long hair caught in the great terebinth branches ending the rebellion"
+    }
   },
   {
     "id": 39,
@@ -289,7 +479,12 @@
     "reference": "طوبيا 11: 4-9",
     "verse_text": "فَتَقَدَّمَ الْكَلْبُ الَّذِي كَانَ مَعَهُمَا فِي الطَّرِيقِ، وَكَأَنَّهُ يُبَشِّرُ، يُبَصْبِصُ بِذَنَبِهِ وَيَفْرَحُ. فَقَامَ أَبُوهُ الأَعْمَى وَجَعَلَ يَعْدُو وَهُوَ يَعْثُرُ بِرِجْلَيْهِ.",
     "prompt": "Poignant historical scene: an elderly blind patriarch with clouded white eyes leaning on an olivewood cane at an ancient stone threshold; a cheerful, scruffy travel dog bounds eagerly through the dust toward him, wagging its tail and leaping in joyful herald, while in the far distant horizon a traveler walks on the sunlit road --ar 16:9",
-    "prompt_ar": "مشهد تاريخي مؤثر: شيخ جليل كفيف ذو عينين بهما غشاوة بيضاء يتوكأ على عصا من خشب الزيتون عند عتبة باب حجري قديم؛ وكلب سفر صغير يركض ببهجة في التراب نحوه مهتزاً بذيله مبشراً، بينما في الأفق البعيد يظهر مسافر يسير على طريق مشمس --ar 16:9"
+    "prompt_ar": "مشهد تاريخي مؤثر: شيخ جليل كفيف ذو عينين بهما غشاوة بيضاء يتوكأ على عصا من خشب الزيتون عند عتبة باب حجري قديم؛ وكلب سفر صغير يركض ببهجة في التراب نحوه مهتزاً بذيله مبشراً، بينما في الأفق البعيد يظهر مسافر يسير على طريق مشمس --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "كلب وفيّ يسبق الابن بالبشارة ومرارة سمك تشفي العينين",
+      "en": "Faithful dog announcing the son's return and fish gall restoring sight"
+    }
   },
   {
     "id": 40,
@@ -297,7 +492,12 @@
     "reference": "يهوديت 13: 8-10",
     "verse_text": "وَانْتَزَعَتِ النَّامُوسِيَّةَ مِنَ الأَعْمِدَةِ وَدَحْرَجَتْ جَسَدَهُ... وَاسْتَلَّتْ سَيْفَهُ الْمُعَلَّقَ عَلَيْهِ.",
     "prompt": "Macro interior shot of a luxurious royal Assyrian war tent: a sheer royal-purple bed canopy net woven with actual gold filaments and glistening raw emerald gemstones being torn down from an ivory bedpost, a curved Damascus steel scimitar unsheathed nearby, spilled golden wine goblets, dramatic candlelight --ar 16:9",
-    "prompt_ar": "لقطة داخلية ماكرو لخيمة حربية آشورية فخمة: ناموسية سرير رقيقة من الحرير الأرجواني الملكي منسوجة بأسلاك ذهبية نقية ومرصعة بخرز الزمرد تتساقط من عمود سرير عاجي، وبجوارها سيف دمشقي مقوس، وكؤوس خمر ذهبية مسكوبة، إضاءة شموع درامية --ar 16:9"
+    "prompt_ar": "لقطة داخلية ماكرو لخيمة حربية آشورية فخمة: ناموسية سرير رقيقة من الحرير الأرجواني الملكي منسوجة بأسلاك ذهبية نقية ومرصعة بخرز الزمرد تتساقط من عمود سرير عاجي، وبجوارها سيف دمشقي مقوس، وكؤوس خمر ذهبية مسكوبة، إضاءة شموع درامية --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "سيف القائد الأجنبي المقطوع رأسه وخلاص مدينة بيت فلوى",
+      "en": "The enemy general's scimitar taken from his bed pillar saving Bethulia"
+    }
   },
   {
     "id": 41,
@@ -305,7 +505,12 @@
     "reference": "تتمة دانيال 14: 26-27",
     "verse_text": "فَأَخَذَ دَانِيآلُ زِفْتًا وَشَحْمًا وَشَعْرًا وَطَبَخَهَا مَعًا، وَصَنَعَ مِنْهَا كُتَلاً.",
     "prompt": "Grim ancient laboratory macro: an iron pot simmering over glowing charcoal coals containing a sticky, dark concoction of bubbling black pitch and melted animal fat; on a bronze tray nearby rest several solidified, golf-ball-sized black lumps with coarse goat hair visibly embedded in the surface, an ancient clay measuring cup beside it --ar 16:9",
-    "prompt_ar": "لقطة ماكرو قديمة غامضة: قدر حديدي يغلي فوق جمر فحم متقد يحوي مزيجاً أسود لزجاً من القطران والدهن الحيواني المذاب؛ وعلى صينية برونزية بجانبه تستقر عدة كرات سوداء صلبة يبرز من سطحها شعر ماعز خشن، ومكيال فخاري بجوارها --ar 16:9"
+    "prompt_ar": "لقطة ماكرو قديمة غامضة: قدر حديدي يغلي فوق جمر فحم متقد يحوي مزيجاً أسود لزجاً من القطران والدهن الحيواني المذاب؛ وعلى صينية برونزية بجانبه تستقر عدة كرات سوداء صلبة يبرز من سطحها شعر ماعز خشن، ومكيال فخاري بجوارها --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "طعام غريب يبتلعه التنين المعبود فينشق بطنه ويموت",
+      "en": "Pitch, fat, and hair cakes fed to the worshipped dragon bursting it asunder"
+    }
   },
   {
     "id": 42,
@@ -313,7 +518,12 @@
     "reference": "تتمة دانيال 13: 54-58",
     "verse_text": "«قُلْ لِي: تَحْتَ أَيَّةِ شَجَرَةٍ رَأَيْتَهُمَا؟» فَقَالَ: «تَحْتَ شَجَرَةِ الضَّرْوِ». ثُمَّ أَمَرَ بِإِحْضَارِ الآخَرِ، وَقَالَ لَهُ: «تَحْتَ أَيَّةِ شَجَرَةٍ؟» فَقَالَ: «تَحْتَ سِنْدِيَانَةٍ». فَقَالَ دَانِيآلُ: «حَقًّا لَقَدْ كَذَبْتَ عَلَى رَأْسِكَ!».",
     "prompt": "Atmospheric historical landscape in an ancient private Babylonian walled orchard garden: on one side of a tiled limestone path stands a weeping, dark-green resinous Mastic tree with delicate leaves, and directly across the path stands a massive, gnarled ancient Holm Oak with dense, evergreen serrated foliage; in the background lies an ornate secluded marble bathing pool with bronze lion fountains surrounded by high stone garden walls with iron-bolted doors, warm late afternoon sunlight, cinematic realism --ar 16:9",
-    "prompt_ar": "مشهد طبيعي تاريخي سينمائي داخل حديقة بستان بابلية خاصة محاطة بأسوار عالية: على أحد جانبي ممر حجري مبلط يستقر شجر الضرو دائم الخضرة بأوراقه الرقيقة المتهدلة وقطرات صمغ راتنجي لامعة، وعلى الجانب الآخر تماماً تقف شجرة سنديان ضخمة معمرة ذات فروع قوية ملتوية وأوراق مسننة داكنة؛ وفي الخلفية تظهر بركة استحمام رخامية معزولة مع نوافير برونزية محاطة بأسوار حجرية شاهقة وأبواب مقفلة بمزالج حديدية، شمس العصر الدافئة --ar 16:9"
+    "prompt_ar": "مشهد طبيعي تاريخي سينمائي داخل حديقة بستان بابلية خاصة محاطة بأسوار عالية: على أحد جانبي ممر حجري مبلط يستقر شجر الضرو دائم الخضرة بأوراقه الرقيقة المتهدلة وقطرات صمغ راتنجي لامعة، وعلى الجانب الآخر تماماً تقف شجرة سنديان ضخمة معمرة ذات فروع قوية ملتوية وأوراق مسننة داكنة؛ وفي الخلفية تظهر بركة استحمام رخامية معزولة مع نوافير برونزية محاطة بأسوار حجرية شاهقة وأبواب مقفلة بمزالج حديدية، شمس العصر الدافئة --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "شجرتان مختلفتان فضحتا كذب قضاة الشعب الأشرار أمام حكمة دانيال",
+      "en": "Two different trees under which false elders exposed their own perjury"
+    }
   },
   {
     "id": 43,
@@ -321,7 +531,12 @@
     "reference": "2 مكابيين 7: 3-5",
     "verse_text": "فَحَنِقَ الْمَلِكُ جِدًّا، وَأَمَرَ بِإِحْمَاءِ الطِّسَاسِ وَالْمَرَاجِلِ. فَلَمَّا أُحْمِيَتْ فِي الْحَالِ...",
     "prompt": "Grim atmospheric macro in an ancient Hellenistic hall: a massive, thick circular bronze frying pan resting over a stone furnace bed of white-hot coals, its base glowing deep cherry red with intense heat waves warping the air; on a stone block beside it rest heavy iron tongs and shears, no human figures or violence shown --ar 16:9",
-    "prompt_ar": "لقطة ماكرو مهيبة داخل قاعة هيلينستية قديمة: طاسة قلي برونزية دائرية ضخمة وسميكة تستقر فوق كانون حجري من الجمر الأبيض المتوهج، وقاعدتها تتوهج بحمرة نارية ساطعة وموجات حرارة تموج في الهواء؛ وعلى كتلة حجرية بجوارها تستقر ملاقط ومقراضات حديدية ثقيلة، دون ظهور أشخاص --ar 16:9"
+    "prompt_ar": "لقطة ماكرو مهيبة داخل قاعة هيلينستية قديمة: طاسة قلي برونزية دائرية ضخمة وسميكة تستقر فوق كانون حجري من الجمر الأبيض المتوهج، وقاعدتها تتوهج بحمرة نارية ساطعة وموجات حرارة تموج في الهواء؛ وعلى كتلة حجرية بجوارها تستقر ملاقط ومقراضات حديدية ثقيلة، دون ظهور أشخاص --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "استشهاد الإخوة السبعة وأمهم بثبات في عصر أنطيوخس إبيفانس",
+      "en": "Martyrdom of the seven brothers and their mother in the bronze cauldron"
+    }
   },
   {
     "id": 44,
@@ -329,7 +544,12 @@
     "reference": "2 مكابيين 1: 20-22",
     "verse_text": "فَلَمَّا ذَهَبُوا لَمْ يَجِدُوا نَارًا، بَلْ مَاءً خَثِرًا. فَأَمَرَهُمْ نَحَمْيَا أَنْ يَغْرِفُوا مِنْهُ... وَأَمَرَ أَنْ يُرَشَّ بِذلِكَ الْمَاءِ الْحَطَبُ... فَاضْطَرَمَتْ نَارٌ عَظِيمَةٌ.",
     "prompt": "Cinematic macro on an altar of rough stones: a thick, dark, iridescent viscous oil-liquid (nephi/naphtha) pouring from a clay jar over split dry firewood; at the exact intersection where a focused golden sunbeam pierces the liquid, bright mystical blue and golden flames erupt violently, surrounding priests in white robes raising hands in awe --ar 16:9",
-    "prompt_ar": "لقطة ماكرو سينمائية على مذبح حجري خشن: سائل زيتي داكن وكثيف (خَثِر/نفتار) ينسكب من جرة فخارية فوق حطب وقود جاف؛ وعند النقطة الدقيقة التي يخترق فيها شعاع شمس ذهبي هذا السائل، تندلع ألسنة لهب زرقاء وذهبية مقدسة، وكهنة بثياب بيضاء يرفعون أيديهم إجلالاً --ar 16:9"
+    "prompt_ar": "لقطة ماكرو سينمائية على مذبح حجري خشن: سائل زيتي داكن وكثيف (خَثِر/نفتار) ينسكب من جرة فخارية فوق حطب وقود جاف؛ وعند النقطة الدقيقة التي يخترق فيها شعاع شمس ذهبي هذا السائل، تندلع ألسنة لهب زرقاء وذهبية مقدسة، وكهنة بثياب بيضاء يرفعون أيديهم إجلالاً --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "نار المذبح المخفية في البئر تتحول لماء ثخين ثم تشتعل بشمس الفجر",
+      "en": "Hidden altar fire retrieved as thick liquid igniting under radiant sunlight"
+    }
   },
   {
     "id": 45,
@@ -337,7 +557,12 @@
     "reference": "قضاة 7: 16",
     "verse_text": "وَجَعَلَ أَبْوَاقًا فِي أَيْدِي جَمِيعِهِمْ، وَجِرَارًا خَالِيَةً وَمَصَابِيحَ فِي وَسَطِ الْجِرَارِ.",
     "prompt": "Overhead macro perspective into the dark mouth of an unglazed earthenware water pitcher: a fiercely burning oil rag torch flickers in its belly casting warm orange light trapped inside the clay walls, next to the pitcher an ancient curved ram's horn trumpet resting on mountain rocks, night silhouettes of warriors on a ridge overlooking a vast sleeping enemy camp --ar 16:9",
-    "prompt_ar": "منظور ماكرو علوي ينظر داخل فوهة جرة فخارية غير مزججة: مشعل قماشي مشبع بالزيت يشتعل في قعرها عاكساً ضوءاً برتقالياً دافئاً محبوساً داخل جدران الفخار، وبجانب الجرة بوق شوفار ملتف من قرن كبش يستقر على صخور الجبل ليلاً، وظلال محاربين يطلون على معسكر نائم --ar 16:9"
+    "prompt_ar": "منظور ماكرو علوي ينظر داخل فوهة جرة فخارية غير مزججة: مشعل قماشي مشبع بالزيت يشتعل في قعرها عاكساً ضوءاً برتقالياً دافئاً محبوساً داخل جدران الفخار، وبجانب الجرة بوق شوفار ملتف من قرن كبش يستقر على صخور الجبل ليلاً، وظلال محاربين يطلون على معسكر نائم --ar 16:9",
+    "difficulty": 1,
+    "hint": {
+      "ar": "«سَيْفٌ لِلرَّبِّ وَلِجِدْعُونَ!» وجرار تُكسر لتسطع المشاعل",
+      "en": "'The sword of the LORD and of Gideon!' and pitchers smashed to reveal torches"
+    }
   },
   {
     "id": 46,
@@ -345,7 +570,12 @@
     "reference": "قضاة 1: 7",
     "verse_text": "فَقَالَ أَدُونِي بَازَقَ: «سَبْعُونَ مَلِكًا مَقْطُوعَةٌ أَبَاهِمُ أَيْدِيهِمْ وَأَرْجُلِهِمْ كَانُوا يَلْتَقِطُونَ تَحْتَ مَائِدَتِي. كَمَا فَعَلْتُ كَذلِكَ جَازَانِيَ اللهُ».",
     "prompt": "Stark historical macro beneath a heavy wooden banquet table: scattered crusts of bread and meat bones on cold stone floor tiles; in the dim floor-level shadows, several hands with visibly amputated, scarred thumbs reach out to gather scraps from the dirt, while ornate bronze-greaved royal legs sit at the feast above, dark gritty realism --ar 16:9",
-    "prompt_ar": "لقطة تاريخية قاسية أسفل مائدة طعام خشبية ضخمة: كسرات خبز وعظام لحم متناثرة على بلاط حجري بارد؛ وفي ظلال الأرضية تمتد أيدٍ ذات إبهامات مبتورة وبها ندوب قديمة لتلتقط الفتات من التراب، بينما في الأعلى تجلس سيقان ملكية بدروع برونزية فخمة، واقعية درامية --ar 16:9"
+    "prompt_ar": "لقطة تاريخية قاسية أسفل مائدة طعام خشبية ضخمة: كسرات خبز وعظام لحم متناثرة على بلاط حجري بارد؛ وفي ظلال الأرضية تمتد أيدٍ ذات إبهامات مبتورة وبها ندوب قديمة لتلتقط الفتات من التراب، بينما في الأعلى تجلس سيقان ملكية بدروع برونزية فخمة، واقعية درامية --ar 16:9",
+    "difficulty": 3,
+    "hint": {
+      "ar": "سبعون ملكاً مقطوعو الأباهم يلتقطون الفتات تحت مائدة الطاغية",
+      "en": "Seventy kings with severed thumbs and big toes gathering crumbs under the table"
+    }
   },
   {
     "id": 47,
@@ -353,7 +583,12 @@
     "reference": "2 تيموثاوس 4: 13",
     "verse_text": "اَلرِّدَاءَ الَّذِي تَرَكْتُهُ فِي تَرُوَاسَ عِنْدَ كَارْبُسَ، أَحْضِرْهُ مَتَى جِئْتَ، وَالْكُتُبَ أَيْضًا وَلاَ سِيَّمَا الرُّقُوقَ.",
     "prompt": "Macro still-life in a rustic Mediterranean port room: a heavy, rough-spun brown wool winter traveler's cloak folded neatly atop a dark wooden chest, flanked by rolled calfskin vellum parchments tied with thin leather thongs, a reed ink pen and inkwell, through the open sea-facing stone window a ship sails into the Aegean horizon --ar 16:9",
-    "prompt_ar": "لقطة طبيعة صامتة ماكرو داخل غرفة ميناء متوسطي بسيط: معطف سفر شتوي سميك من الصوف البني الخشن مطوي بعناية فوق صندوق خشبي، وبجانبه لفائف من رقوق جلد العجل الطبيعي مربوطة بسيور جلدية رقيقة، وقلم قصب ومحبرة، وعبر نافذة بحرية تبحر سفينة في الأفق --ar 16:9"
+    "prompt_ar": "لقطة طبيعة صامتة ماكرو داخل غرفة ميناء متوسطي بسيط: معطف سفر شتوي سميك من الصوف البني الخشن مطوي بعناية فوق صندوق خشبي، وبجانبه لفائف من رقوق جلد العجل الطبيعي مربوطة بسيور جلدية رقيقة، وقلم قصب ومحبرة، وعبر نافذة بحرية تبحر سفينة في الأفق --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "رداء تركه الرسول ليقيه برد السجن الروماني مع رقوق الكتب المقدسة",
+      "en": "A winter cloak and precious parchments left in Troas for a cold Roman prison"
+    }
   },
   {
     "id": 48,
@@ -361,7 +596,12 @@
     "reference": "أعمال الرسل 12: 10",
     "verse_text": "فَجَاءَا إِلَى بَابِ الْحَدِيدِ الَّذِي يُؤَدِّي إِلَى الْمَدِينَةِ، فَانْفَتَحَ لَهُمَا مِنْ ذَاتِهِ، فَخَرَجَا وَتَقَدَّمَا زُقَاقًا وَاحِدًا، وَلِلْوَقْتِ فَارَقَهُ الْمَلاَكُ.",
     "prompt": "Macro shot of the colossal iron bolt and latch mechanism on a massive, studded Roman city gate in Jerusalem; the heavy, rusted iron bars are sliding back silently by themselves with no human hands touching them, the heavy gate swinging slightly open into a quiet cobblestone alley under moonlight --ar 16:9",
-    "prompt_ar": "لقطة ماكرو لآلية قفل ومزلاج حديدي ضخم على بوابة مدينة رومانية عملاقة مرصعة بالمسامير في أورشليم؛ تنزلق القضبان الحديدية الثقيلة الصدئة ذاتياً في هدوء تام دون أن تلمسها يد بشرية، والبوابة تنفرج لتكشف زقاقاً حجرياً هادئاً تحت ضوء القمر --ar 16:9"
+    "prompt_ar": "لقطة ماكرو لآلية قفل ومزلاج حديدي ضخم على بوابة مدينة رومانية عملاقة مرصعة بالمسامير في أورشليم؛ تنزلق القضبان الحديدية الثقيلة الصدئة ذاتياً في هدوء تام دون أن تلمسها يد بشرية، والبوابة تنفرج لتكشف زقاقاً حجرياً هادئاً تحت ضوء القمر --ar 16:9",
+    "difficulty": 1,
+    "hint": {
+      "ar": "ملاك يفك السلاسل وباب السجن العظيم ينفتح من تلقاء ذاته",
+      "en": "An angel loosening chains and an iron city gate opening of its own accord"
+    }
   },
   {
     "id": 49,
@@ -369,7 +609,12 @@
     "reference": "أعمال الرسل 21: 11",
     "verse_text": "فَجَاءَ إِلَيْنَا، وَأَخَذَ مِنْطَقَةَ بُولُسَ، وَرَبَطَ يَدَيْ نَفْسِهِ وَرِجْلَيْهِ وَقَالَ: «هذَا يَقُولُهُ الرُّوحُ الْقُدُسُ: الرَّجُلُ الَّذِي لَهُ هذِهِ الْمِنْطَقَةُ، هكَذَا سَيَرْبِطُهُ الْيَهُودُ فِي أُورُشَلِيمَ، وَيُسَلِّمُونَهُ إِلَى أَيْدِي الأُمَمِ».",
     "prompt": "Unusual and striking macro perspective: a heavy, wide, worn brown leather traveler's belt with an oxidized bronze buckle tightly wrapped and knotted around a prophet's folded wrists and ankles, binding him like a captive on stone patio tiles; in the background, Apostle Paul and companions look on with solemn, sorrowful expressions --ar 16:9",
-    "prompt_ar": "منظور ماكرو مميز وغريب: حزام سفر جلدي بني عريض ومتآكل ذو إبزيم برونزي مؤكسد، ملفوف ومعقود بإحكام حول معصمي نبي وكاحليه المضمومين كأنه أسير على أرضية حجرية؛ وفي الخلفية ينظر بولس الرسول ورفاقه بحزن وتأثر --ar 16:9"
+    "prompt_ar": "منظور ماكرو مميز وغريب: حزام سفر جلدي بني عريض ومتآكل ذو إبزيم برونزي مؤكسد، ملفوف ومعقود بإحكام حول معصمي نبي وكاحليه المضمومين كأنه أسير على أرضية حجرية؛ وفي الخلفية ينظر بولس الرسول ورفاقه بحزن وتأثر --ar 16:9",
+    "difficulty": 2,
+    "hint": {
+      "ar": "منطقة تُربط بها الأيدي والأرجل نبوة عن قيود في أورشليم",
+      "en": "A belt bound around hands and feet prophesying bonds in Jerusalem"
+    }
   },
   {
     "id": 50,
@@ -377,6 +622,11 @@
     "reference": "1 صموئيل 17: 40",
     "verse_text": "وَأَخَذَ عَصَاهُ بِيَدِهِ، وَانْتَخَبَ لَهُ خَمْسَةَ حِجَارَةٍ مَلْسٍ مِنَ الْوَادِي وَوَضَعَهَا فِي كِلَفِ الرُّعَاةِ الَّذِي لَهُ، أَيِ الْجِرَابِ، وَمِقْلاَعُهُ بِيَدِهِ وَتَقَدَّمَ نَحْوَ الْفِلِسْطِينِيِّ.",
     "prompt": "Authentic macro still-life on dry riverbed gravel: a simple, weathered leather shepherd's pouch lying open; resting inside its lip are exactly five pristine, smooth white water-worn river stones; wound around the pouch is a braided wool sling with a leather stone pocket, the tip of an olivewood shepherd's staff resting beside it, sunny morning valley light --ar 16:9",
-    "prompt_ar": "لقطة طبيعة صامتة ماكرو أصيلة على حصباء وادٍ جاف: جراب جلدي بسيط لراعٍ مفتوح الفوهة؛ يستقر بداخله بالضبط خمسة أحجار نهرية بيضاء ناصعة ملساء تماماً صقلها الماء؛ وملتف حول الجراب حبل مقلاع صوفي مجدول به جيب جلدي، وبجواره طرف عصا راعٍ خشبية، شمس صباح مشرقة في الوادي --ar 16:9"
+    "prompt_ar": "لقطة طبيعة صامتة ماكرو أصيلة على حصباء وادٍ جاف: جراب جلدي بسيط لراعٍ مفتوح الفوهة؛ يستقر بداخله بالضبط خمسة أحجار نهرية بيضاء ناصعة ملساء تماماً صقلها الماء؛ وملتف حول الجراب حبل مقلاع صوفي مجدول به جيب جلدي، وبجواره طرف عصا راعٍ خشبية، شمس صباح مشرقة في الوادي --ar 16:9",
+    "difficulty": 1,
+    "hint": {
+      "ar": "حصى من الوادي ومقلاع رعاة أطاح بجبروت العملاق جليات",
+      "en": "Smooth brook stones and a shepherd's sling bringing down giant Goliath"
+    }
   }
 ]

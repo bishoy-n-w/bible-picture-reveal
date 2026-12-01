@@ -51,7 +51,7 @@
         <button id="welcome-fullscreen-toggle" class="welcome-fullscreen-toggle" title="ملء الشاشة / Fullscreen" aria-label="ملء الشاشة / Fullscreen">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
         </button>
-        <span class="welcome-version-pill" id="welcome-version-badge">v5.19.5</span>
+        <span class="welcome-version-pill" id="welcome-version-badge">v5.20.0</span>
       </div>
 
       <div class="welcome-crest">
@@ -118,6 +118,7 @@
           <span class="scene-sep">/</span>
           <span id="remaining-counter" class="scene-total">20</span>
         </div>
+        <span id="scene-diff-stars" class="scene-diff-stars" title="صعوبة المشهد">⭐⭐</span>
       </div>
 
       <!-- Header Navigation & Language Switcher Controls -->
@@ -194,12 +195,21 @@
         </button>
 
         <!-- Version Pill on Header Side -->
-        <span class="app-version-pill" id="app-version-badge">v5.19.5</span>
+        <span class="app-version-pill" id="app-version-badge">v5.20.0</span>
       </div>
     </header>
 
     <!-- Central Game Stage -->
     <main class="stage-wrapper">
+      <!-- Interactive On-Demand Scene Clue Banner -->
+      <div id="scene-clue-banner" class="scene-clue-banner" role="region" aria-label="تلميح المشهد الكتابي">
+        <div class="clue-inner">
+          <span class="clue-tag" data-i18n="sceneClueTitle">💡 تلميح المشهد:</span>
+          <span id="scene-clue-text" class="clue-text">--</span>
+        </div>
+        <button id="btn-close-clue-banner" class="clue-close-btn" title="إغلاق التلميح" aria-label="إغلاق التلميح">✕</button>
+      </div>
+
       <div class="cinematic-frame" id="cinematic-frame">
         <!-- Golden Corner Brackets -->
         <div class="frame-corner top-right"></div>
@@ -228,6 +238,20 @@
           <div class="qscreen-meta">
             <span id="modal-tile-indicator" class="altar-tile-tag">المربع (1)</span>
             <span id="modal-diff-stars" class="altar-diff-stars" title="مستوى الصعوبة / Difficulty">✦</span>
+          </div>
+
+          <!-- Question Lifelines Group -->
+          <div class="qscreen-lifelines" id="qscreen-lifelines">
+            <button id="btn-lifeline-eliminate" class="lifeline-btn" title="حذف إجابة خاطئة (مفتاح E)" aria-label="حذف إجابة خاطئة">
+              <span class="lifeline-icon">⚖️</span>
+              <span class="lifeline-text" data-i18n="eliminateOption">حذف إجابة</span>
+              <span id="lifeline-eliminate-count" class="lifeline-badge">2</span>
+            </button>
+            <button id="btn-lifeline-swap" class="lifeline-btn" title="تبديل السؤال من نفس المستوى (مفتاح S)" aria-label="تبديل السؤال">
+              <span class="lifeline-icon">🔄</span>
+              <span class="lifeline-text" data-i18n="swapQuestion">تبديل السؤال</span>
+              <span id="lifeline-swap-count" class="lifeline-badge">2</span>
+            </button>
           </div>
 
           <!-- Countdown Timer Badge (60 Seconds) -->
@@ -313,6 +337,12 @@
         </div>
 
         <div class="mod-right-group">
+          <!-- Button to Toggle Scene Clue for Contestants (Hotkey H) -->
+          <button id="btn-toggle-clue" class="mod-btn btn-clue" title="عرض / إخفاء تلميح المشهد للمتسابقين (مفتاح H)" aria-label="تلميح المشهد">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18h6m-4 4h2M12 2a7 7 0 0 0-7 7c0 2.5 1.5 4.5 3 6h8c1.5-1.5 3-3.5 3-6a7 7 0 0 0-7-7z"/></svg>
+            <span data-i18n="sceneClue">تلميح المشهد 💡</span>
+          </button>
+
           <!-- Secret Peek for Moderator (Hotkey P) -->
           <div id="mod-peek-wrapper" class="mod-peek-wrapper">
             <button id="btn-mod-peek" class="mod-btn-icon" title="معاينة إجابة المشهد سراً للمشرف (مفتاح P)" aria-label="معاينة إجابة المشهد سراً للمشرف (مفتاح P)">
@@ -320,8 +350,10 @@
             </button>
             <div class="mod-peek-popover" id="mod-peek-popover">
               <div class="mod-peek-title" data-i18n="secretPeekTitle">✦ إجابة المشهد (سري للمشرف):</div>
+              <div id="mod-peek-difficulty" class="mod-peek-diff">صعوبة المشهد: ⭐⭐</div>
               <div id="mod-peek-answer" class="mod-peek-answer">--</div>
               <div id="mod-peek-ref" class="mod-peek-ref">--</div>
+              <div id="mod-peek-clue" class="mod-peek-clue">💡 التلميح: --</div>
             </div>
           </div>
 
@@ -361,6 +393,7 @@
           
           <div class="win-answer-box">
             <h2 id="win-title" class="win-event-title">عنوان المشهد</h2>
+            <div id="win-scene-stars" class="win-scene-stars">⭐⭐⭐</div>
           </div>
 
           <div id="win-ref" class="win-reference-badge">الشاهد الكتابي</div>
@@ -387,7 +420,7 @@
   </div>
 
   <!-- Floating Version Tag on Bottom-Left Corner -->
-  <div class="floating-version-badge" id="floating-version-badge">v5.19.5</div>
+  <div class="floating-version-badge" id="floating-version-badge">v5.20.0</div>
 
   <!-- Script Modules in Order -->
   <script src="js/version.js"></script>

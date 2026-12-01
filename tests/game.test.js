@@ -146,6 +146,14 @@ describe('2. Bilingual PICS_DATA Integrity Tests', () => {
       assert.ok(item.verse_text.ar && item.verse_text.en, `Item ${item.id} must have ar (Van Dyck) and en (NKJV) verse text`);
     });
   });
+
+  test('All 50 scenes in PICS_DATA have difficulty (1, 2, or 3) and valid bilingual hints', () => {
+    window.PICS_DATA.forEach(scene => {
+      assert.ok([1, 2, 3].includes(scene.difficulty), `Scene ${scene.id} must have valid difficulty 1, 2, or 3`);
+      assert.ok(scene.hint && scene.hint.ar && scene.hint.ar.trim().length > 0, `Scene ${scene.id} must have Arabic hint`);
+      assert.ok(scene.hint && scene.hint.en && scene.hint.en.trim().length > 0, `Scene ${scene.id} must have English hint`);
+    });
+  });
 });
 
 describe('3. Bilingual QUESTIONS_BANK Integrity Tests (300 Questions: Van Dyck & NKJV)', () => {
@@ -540,9 +548,9 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(btnPeekMatch[1].includes('flex-shrink: 0 !important'), '.mod-btn-icon must have flex-shrink: 0 !important');
   });
 
-  test('Application version is updated to v5.19.5', () => {
+  test('Application version is updated to v5.20.0', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.19.5');
+    assert.strictEqual(window.APP_VERSION, 'v5.20.0');
   });
 });
 
@@ -1129,6 +1137,8 @@ describe('20. Extended 50-Scene Images Bank & Biblical Fidelity Tests', () => {
     rawJson.forEach(item => {
       assert.ok(item.id >= 1 && item.id <= 50);
       assert.ok(item.correct_answer && item.reference && item.verse_text);
+      assert.ok([1, 2, 3].includes(item.difficulty), `pics.json item ${item.id} must have difficulty`);
+      assert.ok(item.hint && item.hint.ar && item.hint.en, `pics.json item ${item.id} must have hint`);
     });
   });
 
@@ -1190,5 +1200,132 @@ describe('21. GIF & Multi-Format Image Resolution Tests', () => {
     const gameJs = fs.readFileSync('js/game.js', 'utf8');
     assert.ok(gameJs.includes('candidateExtensions'), 'Must compute candidate extensions');
     assert.ok(gameJs.includes('urlsToTry.push(candidate)'), 'Must register unique candidate fallback paths');
+  });
+});
+
+describe('22. Question Lifelines & On-Demand Scripture Clues Tests', () => {
+  function makeMockGame() {
+    const game = new global.PictureRevealGame();
+    game.dom = {
+      questionScreen: { classList: { add: () => {}, remove: () => {} } },
+      qscreenContainer: { classList: { add: () => {}, remove: () => {} } },
+      optionsGrid: {
+        children: [],
+        innerHTML: '',
+        querySelectorAll: () => [
+          { classList: { add: () => {} }, style: {} },
+          { classList: { add: () => {} }, style: {} },
+          { classList: { add: () => {} }, style: {} },
+          { classList: { add: () => {} }, style: {} }
+        ],
+        appendChild: () => {}
+      },
+      questionText: { classList: { add: () => {}, remove: () => {} }, innerHTML: '' },
+      altarTimerBadge: { classList: { add: () => {}, remove: () => {}, toggle: () => {} } },
+      timerText: { textContent: '' },
+      modalDiffStars: { textContent: '', className: '' },
+      modalDiffTag: { textContent: '', className: '' },
+      modalTileIndicator: { textContent: '' },
+      answerRevelationCard: { classList: { remove: () => {} } },
+      btnLifelineEliminate: { classList: { toggle: () => {} }, style: {} },
+      btnLifelineSwap: { classList: { toggle: () => {} }, style: {} },
+      lifelineEliminateCount: { textContent: '' },
+      lifelineSwapCount: { textContent: '' },
+      sceneClueBanner: { classList: { add: () => {}, remove: () => {} } },
+      sceneClueText: { innerHTML: '' },
+      btnToggleClue: { classList: { add: () => {}, remove: () => {} } },
+      winSceneStars: { textContent: '' },
+      peekDifficulty: { textContent: '' },
+      peekClue: { textContent: '' }
+    };
+    return game;
+  }
+
+  test('eliminateWrongOption eliminates only incorrect options and preserves correct answer', () => {
+    const game = makeMockGame();
+    game.activeQuestion = {
+      id: 1,
+      correctIndex: 1,
+      options: { ar: ['غلط1', 'صح', 'غلط2', 'غلط3'], en: ['w1', 'c', 'w2', 'w3'] }
+    };
+    game.activeShuffledOptions = [
+      { ar: 'غلط1', en: 'w1', isCorrect: false },
+      { ar: 'صح', en: 'c', isCorrect: true },
+      { ar: 'غلط2', en: 'w2', isCorrect: false },
+      { ar: 'غلط3', en: 'w3', isCorrect: false }
+    ];
+    game.currentQuestionEliminated = new Set();
+    game.lifelines = { eliminateRemaining: 2, swapRemaining: 2 };
+
+    // Eliminate first wrong option
+    game.eliminateWrongOption();
+    assert.strictEqual(game.currentQuestionEliminated.size, 1);
+    assert.ok(!game.currentQuestionEliminated.has(1), 'Must never eliminate the correct option index 1');
+    assert.strictEqual(game.lifelines.eliminateRemaining, 1);
+
+    // Eliminate second wrong option
+    game.eliminateWrongOption();
+    assert.strictEqual(game.currentQuestionEliminated.size, 2);
+    assert.ok(!game.currentQuestionEliminated.has(1), 'Must never eliminate the correct option index 1');
+    assert.strictEqual(game.lifelines.eliminateRemaining, 0);
+
+    // Third call on same question must be ignored (Max 2 per question rule)
+    game.eliminateWrongOption();
+    assert.strictEqual(game.currentQuestionEliminated.size, 2, 'Cannot exceed 2 eliminated options per question');
+  });
+
+  test('eliminateWrongOption allows moderator override even when round quota is 0', () => {
+    const game = makeMockGame();
+    game.activeQuestion = {
+      id: 2,
+      correctIndex: 0,
+      options: { ar: ['صح', 'غلط1', 'غلط2', 'غلط3'], en: ['c', 'w1', 'w2', 'w3'] }
+    };
+    game.activeShuffledOptions = [
+      { ar: 'صح', en: 'c', isCorrect: true },
+      { ar: 'غلط1', en: 'w1', isCorrect: false },
+      { ar: 'غلط2', en: 'w2', isCorrect: false },
+      { ar: 'غلط3', en: 'w3', isCorrect: false }
+    ];
+    game.currentQuestionEliminated = new Set();
+    game.lifelines = { eliminateRemaining: 0, swapRemaining: 0 }; // Quota exhausted for round
+
+    // Moderator clicks to help anyway: should succeed in eliminating an option
+    game.eliminateWrongOption();
+    assert.strictEqual(game.currentQuestionEliminated.size, 1);
+    assert.ok(!game.currentQuestionEliminated.has(0), 'Must not eliminate correct option');
+    assert.strictEqual(game.lifelines.eliminateRemaining, 0, 'Quota remains at 0');
+  });
+
+  test('swapActiveQuestion pulls a fresh question of the same level and resets single-question eliminations', () => {
+    const game = makeMockGame();
+    game.activeTileIndex = 0;
+    game.activeDifficulty = 2;
+    game.activeQuestion = { id: 10, level: 2, correctIndex: 0, options: { ar: ['A', 'B', 'C', 'D'], en: ['A', 'B', 'C', 'D'] } };
+    game.currentQuestionEliminated = new Set([1, 2]);
+    game.lifelines = { eliminateRemaining: 1, swapRemaining: 2 };
+
+    game.swapActiveQuestion();
+    game.stopTimer();
+    assert.strictEqual(game.currentQuestionEliminated.size, 0, 'Must clear eliminated options on swap');
+    assert.strictEqual(game.lifelines.swapRemaining, 1);
+    assert.ok(game.activeQuestion, 'Must have active question after swap');
+  });
+
+  test('toggleSceneClue and hideSceneClue toggle the banner with current scene hint', () => {
+    const game = makeMockGame();
+    game.currentImage = {
+      id: 1,
+      difficulty: 3,
+      hint: { ar: 'تلميح عربي', en: 'English hint' }
+    };
+
+    assert.strictEqual(game.isClueActive, false);
+    game.toggleSceneClue();
+    assert.strictEqual(game.isClueActive, true);
+    assert.ok(game.dom.sceneClueText.innerHTML.includes('تلميح عربي') || game.dom.sceneClueText.innerHTML.includes('English hint'));
+
+    game.hideSceneClue();
+    assert.strictEqual(game.isClueActive, false);
   });
 });

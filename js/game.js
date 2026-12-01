@@ -30,6 +30,11 @@ class PictureRevealGame {
     this.isGameActive = false;
     this.pendingOutcome = null; // { isCorrect: boolean, tileIndex: number }
 
+    // Question Lifelines (50:50 and Swap Question with Moderator Overrides)
+    this.lifelines = { eliminateRemaining: 2, swapRemaining: 2 };
+    this.currentQuestionEliminated = new Set();
+    this.isClueActive = false;
+
     // Integrated Question Timer (Adjustable via slider)
     this.timerDuration = parseInt(localStorage.getItem('picture_reveal_timer_duration'), 10) || 60;
     this.timerRemaining = this.timerDuration;
@@ -97,6 +102,12 @@ class PictureRevealGame {
     this.dom.fallbackCanvas = document.getElementById('fallback-canvas');
     this.dom.roundDisplay = document.getElementById('round-counter');
     this.dom.remainingDisplay = document.getElementById('remaining-counter');
+    this.dom.sceneDiffStars = document.getElementById('scene-diff-stars');
+
+    // On-Demand Scene Clue Banner Elements
+    this.dom.sceneClueBanner = document.getElementById('scene-clue-banner');
+    this.dom.sceneClueText = document.getElementById('scene-clue-text');
+    this.dom.btnCloseClueBanner = document.getElementById('btn-close-clue-banner');
 
     // Fullscreen Question Screen & Timer
     this.dom.questionScreen = document.getElementById('question-screen');
@@ -109,6 +120,12 @@ class PictureRevealGame {
     this.dom.questionText = document.getElementById('question-text');
     this.dom.optionsGrid = document.getElementById('options-grid');
     this.dom.modalCloseBtn = document.getElementById('btn-modal-close');
+
+    // Question Lifelines Elements
+    this.dom.btnLifelineEliminate = document.getElementById('btn-lifeline-eliminate');
+    this.dom.btnLifelineSwap = document.getElementById('btn-lifeline-swap');
+    this.dom.lifelineEliminateCount = document.getElementById('lifeline-eliminate-count');
+    this.dom.lifelineSwapCount = document.getElementById('lifeline-swap-count');
 
     // Answer Revelation Card Elements
     this.dom.answerRevelationCard = document.getElementById('answer-revelation-card');
@@ -129,6 +146,7 @@ class PictureRevealGame {
     this.dom.winCloseBtn = document.getElementById('win-close-btn');
     this.dom.winViewBoardBtn = document.getElementById('win-view-board-btn');
     this.dom.btnRestoreWinCard = document.getElementById('btn-restore-win-card');
+    this.dom.winSceneStars = document.getElementById('win-scene-stars');
     this.dom.appVersionBadge = document.getElementById('app-version-badge');
     this.dom.welcomeAudioToggle = document.getElementById('welcome-audio-toggle');
     this.dom.welcomeFullscreenToggle = document.getElementById('welcome-fullscreen-toggle');
@@ -157,9 +175,12 @@ class PictureRevealGame {
     this.dom.selectScene = document.getElementById('select-scene');
     this.dom.btnAudio = document.getElementById('btn-toggle-audio');
     this.dom.btnFullscreen = document.getElementById('btn-fullscreen');
+    this.dom.btnToggleClue = document.getElementById('btn-toggle-clue');
     this.dom.peekWrapper = document.getElementById('mod-peek-wrapper');
+    this.dom.peekDifficulty = document.getElementById('mod-peek-difficulty');
     this.dom.peekAnswer = document.getElementById('mod-peek-answer');
     this.dom.peekRef = document.getElementById('mod-peek-ref');
+    this.dom.peekClue = document.getElementById('mod-peek-clue');
     this.dom.confettiCanvas = document.getElementById('confetti-canvas');
   }
 
@@ -371,6 +392,22 @@ class PictureRevealGame {
     // Question Screen Cancel/Close
     if (this.dom.modalCloseBtn) {
       this.dom.modalCloseBtn.addEventListener('click', () => this.closeQuestionAltar());
+    }
+
+    // Question Lifelines (Eliminate Wrong Option & Swap Question)
+    if (this.dom.btnLifelineEliminate) {
+      this.dom.btnLifelineEliminate.addEventListener('click', () => this.eliminateWrongOption());
+    }
+    if (this.dom.btnLifelineSwap) {
+      this.dom.btnLifelineSwap.addEventListener('click', () => this.swapActiveQuestion());
+    }
+
+    // Toggle Scene Clue for Contestants
+    if (this.dom.btnToggleClue) {
+      this.dom.btnToggleClue.addEventListener('click', () => this.toggleSceneClue());
+    }
+    if (this.dom.btnCloseClueBanner) {
+      this.dom.btnCloseClueBanner.addEventListener('click', () => this.hideSceneClue());
     }
 
     // Return to board button on Revelation Card (Manual Continue)
@@ -693,6 +730,12 @@ class PictureRevealGame {
     this.dom.questionScreen.classList.remove('active');
     if (this.dom.btnRestoreWinCard) this.dom.btnRestoreWinCard.classList.remove('active');
 
+    // Reset lifelines quota for new round
+    this.lifelines = { eliminateRemaining: 2, swapRemaining: 2 };
+    this.currentQuestionEliminated.clear();
+    this.updateLifelineBadges();
+    this.hideSceneClue();
+
     if (this.dom.roundDisplay) {
       this.dom.roundDisplay.textContent = this.currentImage.id;
     }
@@ -700,11 +743,29 @@ class PictureRevealGame {
       this.dom.remainingDisplay.textContent = this.picsBank.length;
     }
 
+    // Render Scene Difficulty Stars (1 to 3 stars)
+    const starsCount = this.currentImage.difficulty || 2;
+    const starsStr = '⭐'.repeat(starsCount);
+    const diffKey = starsCount === 1 ? 'diffLevel1' : (starsCount === 2 ? 'diffLevel2' : 'diffLevel3');
+    const diffName = window.i18n ? window.i18n.t(diffKey) : '';
+
+    if (this.dom.sceneDiffStars) {
+      this.dom.sceneDiffStars.textContent = starsStr;
+      this.dom.sceneDiffStars.title = `${window.i18n ? window.i18n.t('sceneHardness') : 'صعوبة المشهد:'} ${starsStr} (${diffName})`;
+    }
+
+    if (this.dom.peekDifficulty) {
+      this.dom.peekDifficulty.textContent = `${starsStr} • ${diffName}`;
+    }
     if (this.dom.peekAnswer) {
       this.dom.peekAnswer.innerHTML = window.i18n ? window.i18n.formatField(this.currentImage.correct_answer) : this.currentImage.correct_answer.ar;
     }
     if (this.dom.peekRef) {
       this.dom.peekRef.innerHTML = window.i18n ? window.i18n.formatField(this.currentImage.reference) : this.currentImage.reference.ar;
+    }
+    if (this.dom.peekClue && this.currentImage.hint) {
+      const hintText = window.i18n ? window.i18n.getPlainText(this.currentImage.hint) : (this.currentImage.hint.ar || '');
+      this.dom.peekClue.textContent = `💡 ${hintText}`;
     }
     if (this.dom.selectScene) {
       this.dom.selectScene.value = this.currentImage.id;
@@ -727,6 +788,7 @@ class PictureRevealGame {
     this.dom.winOverlay.classList.remove('active');
     this.dom.questionScreen.classList.remove('active');
     if (this.dom.btnRestoreWinCard) this.dom.btnRestoreWinCard.classList.remove('active');
+    this.hideSceneClue();
 
     // Fresh randomized allocation on reset
     this.difficultyMap = this.generateRandomDifficultyMap();
@@ -934,6 +996,12 @@ class PictureRevealGame {
     this.activeQuestion = question;
     this.pendingOutcome = null;
 
+    // Reset single-question elimination state and refresh badges
+    this.currentQuestionEliminated = new Set();
+    this.updateLifelineBadges();
+    if (this.dom.btnLifelineEliminate) this.dom.btnLifelineEliminate.style.pointerEvents = 'auto';
+    if (this.dom.btnLifelineSwap) this.dom.btnLifelineSwap.style.pointerEvents = 'auto';
+
     // Build shuffled options array preserving bilingual references
     const optionsWithMeta = question.options.ar.map((textAr, idx) => ({
       ar: textAr,
@@ -1004,10 +1072,15 @@ class PictureRevealGame {
           <span class="altar-seal-badge">${optionBadges[idx]}</span>
         `;
 
+        if (this.currentQuestionEliminated && this.currentQuestionEliminated.has(idx)) {
+          btn.classList.add('eliminated');
+          btn.style.pointerEvents = 'none';
+        }
+
         if (this.pendingOutcome) {
           btn.style.pointerEvents = 'none';
           if (opt.isCorrect) btn.classList.add(this.pendingOutcome.isCorrect ? 'selected-correct' : 'show-correct');
-        } else {
+        } else if (!this.currentQuestionEliminated || !this.currentQuestionEliminated.has(idx)) {
           btn.addEventListener('click', () => this.handleOptionSelection(btn, opt.isCorrect));
         }
 
@@ -1023,6 +1096,10 @@ class PictureRevealGame {
 
   handleOptionSelection(selectedBtn, isCorrect) {
     this.stopTimer();
+
+    // Disable lifelines once an answer has been chosen
+    if (this.dom.btnLifelineEliminate) this.dom.btnLifelineEliminate.style.pointerEvents = 'none';
+    if (this.dom.btnLifelineSwap) this.dom.btnLifelineSwap.style.pointerEvents = 'none';
 
     // Clear timeout alert and apply divine correct/incorrect glow
     if (this.dom.qscreenContainer) {
@@ -1144,6 +1221,113 @@ class PictureRevealGame {
   }
 
   /* ==========================================================================
+     QUESTION LIFELINES & SCENE CLUES
+     ========================================================================== */
+  eliminateWrongOption() {
+    if (!this.activeQuestion || !this.activeShuffledOptions || this.pendingOutcome) return;
+    // Invariant: Maximum 2 wrong options eliminated per question!
+    if (this.currentQuestionEliminated.size >= 2) return;
+
+    // Filter available wrong option indices that have not been eliminated yet
+    const wrongIndices = [];
+    this.activeShuffledOptions.forEach((opt, idx) => {
+      if (!opt.isCorrect && !this.currentQuestionEliminated.has(idx)) {
+        wrongIndices.push(idx);
+      }
+    });
+
+    if (wrongIndices.length === 0) return;
+
+    // Pick one wrong option randomly
+    const targetIdx = wrongIndices[Math.floor(Math.random() * wrongIndices.length)];
+    this.currentQuestionEliminated.add(targetIdx);
+
+    const optionBtns = this.dom.optionsGrid ? this.dom.optionsGrid.querySelectorAll('.altar-option-btn') : [];
+    if (optionBtns[targetIdx]) {
+      optionBtns[targetIdx].classList.add('eliminated');
+      optionBtns[targetIdx].style.pointerEvents = 'none';
+    }
+
+    if (window.soundEngine && typeof window.soundEngine.playChime === 'function') {
+      window.soundEngine.playChime();
+    }
+
+    // Decrement round quota if > 0 (Moderator override keeps working even when 0)
+    if (this.lifelines.eliminateRemaining > 0) {
+      this.lifelines.eliminateRemaining--;
+    }
+    this.updateLifelineBadges();
+  }
+
+  swapActiveQuestion() {
+    if (!this.activeQuestion || this.activeTileIndex === null || this.pendingOutcome) return;
+    const diff = this.activeDifficulty || (this.difficultyMap ? this.difficultyMap[this.activeTileIndex] : 1);
+    const newQ = this.getNextQuestionFromPool(diff);
+    if (!newQ) return;
+
+    this.activeQuestion = newQ;
+    this.currentQuestionEliminated.clear();
+
+    const optionsWithMeta = newQ.options.ar.map((textAr, idx) => ({
+      ar: textAr,
+      en: (newQ.options.en && newQ.options.en[idx]) || textAr,
+      isCorrect: idx === newQ.correctIndex
+    }));
+    this.activeShuffledOptions = this.shuffleArray(optionsWithMeta);
+
+    this.reRenderActiveQuestionScreen();
+
+    if (window.soundEngine && typeof window.soundEngine.playChime === 'function') {
+      window.soundEngine.playChime();
+    }
+
+    // Decrement round quota if > 0 (Moderator override keeps working even when 0)
+    if (this.lifelines.swapRemaining > 0) {
+      this.lifelines.swapRemaining--;
+    }
+    this.updateLifelineBadges();
+    this.startQuestionTimer();
+  }
+
+  updateLifelineBadges() {
+    if (this.dom.lifelineEliminateCount) {
+      this.dom.lifelineEliminateCount.textContent = this.lifelines.eliminateRemaining;
+    }
+    if (this.dom.btnLifelineEliminate) {
+      this.dom.btnLifelineEliminate.classList.toggle('dimmed', this.lifelines.eliminateRemaining <= 0);
+    }
+    if (this.dom.lifelineSwapCount) {
+      this.dom.lifelineSwapCount.textContent = this.lifelines.swapRemaining;
+    }
+    if (this.dom.btnLifelineSwap) {
+      this.dom.btnLifelineSwap.classList.toggle('dimmed', this.lifelines.swapRemaining <= 0);
+    }
+  }
+
+  toggleSceneClue() {
+    if (!this.currentImage || !this.currentImage.hint) return;
+    this.isClueActive = !this.isClueActive;
+    if (this.isClueActive) {
+      if (this.dom.sceneClueText) {
+        this.dom.sceneClueText.innerHTML = window.i18n ? window.i18n.formatField(this.currentImage.hint) : (this.currentImage.hint.ar || '');
+      }
+      if (this.dom.sceneClueBanner) this.dom.sceneClueBanner.classList.add('active');
+      if (this.dom.btnToggleClue) this.dom.btnToggleClue.classList.add('active');
+      if (window.soundEngine && typeof window.soundEngine.playChime === 'function') {
+        window.soundEngine.playChime();
+      }
+    } else {
+      this.hideSceneClue();
+    }
+  }
+
+  hideSceneClue() {
+    this.isClueActive = false;
+    if (this.dom.sceneClueBanner) this.dom.sceneClueBanner.classList.remove('active');
+    if (this.dom.btnToggleClue) this.dom.btnToggleClue.classList.remove('active');
+  }
+
+  /* ==========================================================================
      REVEAL FULL IMAGE & WIN STATE
      ========================================================================== */
   revealFullImage() {
@@ -1176,6 +1360,13 @@ class PictureRevealGame {
 
     if (this.dom.winTitle) {
       this.dom.winTitle.innerHTML = window.i18n ? window.i18n.formatField(this.currentImage.correct_answer) : this.currentImage.correct_answer.ar;
+    }
+    if (this.dom.winSceneStars && this.currentImage) {
+      const starsCount = this.currentImage.difficulty || 2;
+      const starsStr = '⭐'.repeat(starsCount);
+      const diffKey = starsCount === 1 ? 'diffLevel1' : (starsCount === 2 ? 'diffLevel2' : 'diffLevel3');
+      const diffName = window.i18n ? window.i18n.t(diffKey) : '';
+      this.dom.winSceneStars.textContent = `${starsStr} • ${diffName}`;
     }
     if (this.dom.winRef) {
       this.dom.winRef.innerHTML = window.i18n ? window.i18n.formatReference(this.currentImage.reference) : this.currentImage.reference.ar;
@@ -1256,6 +1447,18 @@ class PictureRevealGame {
         }
       }
 
+      // Lifeline Shortcuts: E (Eliminate Wrong Option), S (Swap Question)
+      if (e.key === 'e' || e.key === 'E' || e.key === 'ث') {
+        e.preventDefault();
+        this.eliminateWrongOption();
+        return;
+      }
+      if (e.key === 's' || e.key === 'S' || e.key === 'س') {
+        e.preventDefault();
+        this.swapActiveQuestion();
+        return;
+      }
+
       const optionKeys = { '1': 0, '2': 1, '3': 2, '4': 3, 'KeyA': 0, 'KeyB': 1, 'KeyC': 2, 'KeyD': 3 };
       const idx = optionKeys[e.key] !== undefined ? optionKeys[e.key] : optionKeys[e.code];
 
@@ -1302,6 +1505,12 @@ class PictureRevealGame {
     if (this.isFullRevealed && (e.key === 'c' || e.key === 'C' || e.key === 'ؤ')) {
       e.preventDefault();
       this.restoreWinCard();
+      return;
+    }
+
+    // H: Toggle Scene Clue for Contestants
+    if (e.key === 'h' || e.key === 'H' || e.key === 'ا') {
+      this.toggleSceneClue();
       return;
     }
 

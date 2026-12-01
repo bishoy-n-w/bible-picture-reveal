@@ -636,11 +636,81 @@ body.english-only-mode {
   font-size: 1.1rem;
 }
 
+.scene-diff-stars {
+  font-size: 0.95rem;
+  margin-inline-start: 6px;
+  letter-spacing: 2px;
+  color: #ffd700;
+  filter: drop-shadow(0 0 6px var(--gold-glow));
+}
+
 .header-actions {
   display: flex;
   align-items: center;
   gap: 10px;
   flex-shrink: 0;
+}
+
+/* Interactive On-Demand Scene Clue Banner */
+.scene-clue-banner {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto 10px auto;
+  background: linear-gradient(135deg, rgba(20, 26, 40, 0.96), rgba(30, 20, 10, 0.96));
+  border: 1.5px solid var(--gold-bright);
+  border-radius: 50px;
+  padding: 8px 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8), 0 0 16px var(--gold-glow);
+  animation: slideDownClue 0.3s ease-out;
+  position: relative;
+  z-index: 20;
+}
+
+.scene-clue-banner.active {
+  display: flex;
+}
+
+.clue-inner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.clue-tag {
+  font-weight: 900;
+  color: var(--gold-bright);
+  font-size: 0.95rem;
+  text-shadow: 0 0 8px var(--gold-glow);
+}
+
+.clue-text {
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 1.02rem;
+}
+
+.clue-close-btn {
+  background: transparent;
+  border: none;
+  color: var(--gold-bright);
+  cursor: pointer;
+  font-size: 1.1rem;
+  padding: 4px 8px;
+  transition: transform var(--transition-fast);
+}
+
+.clue-close-btn:hover {
+  transform: scale(1.2);
+  color: #ffffff;
+}
+
+@keyframes slideDownClue {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 /* ==========================================================================
@@ -916,12 +986,82 @@ body.english-only-mode {
   align-items: center;
   justify-content: space-between;
   margin-bottom: 16px;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
 .qscreen-meta {
   display: flex;
   align-items: center;
   gap: 10px;
+}
+
+/* Question Lifelines (50:50 Step-by-Step & Question Swap) */
+.qscreen-lifelines {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lifeline-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 50px;
+  background: rgba(20, 26, 40, 0.9);
+  border: 1.5px solid var(--gold-mid);
+  color: #ffffff;
+  font-family: var(--font-arabic-display);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.lifeline-btn:hover {
+  background: #2a3754;
+  border-color: var(--gold-bright);
+  transform: translateY(-2px);
+  box-shadow: 0 0 12px var(--gold-glow);
+}
+
+.lifeline-btn.dimmed {
+  opacity: 0.45;
+  filter: grayscale(0.5);
+  border-color: rgba(212, 175, 55, 0.3);
+}
+
+.lifeline-btn.dimmed:hover {
+  opacity: 0.85;
+  filter: grayscale(0);
+  border-color: var(--gold-bright);
+  box-shadow: 0 0 10px var(--gold-glow);
+}
+
+.lifeline-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--gold-foil);
+  color: #1a1200;
+  font-size: 0.72rem;
+  font-weight: 900;
+  margin-inline-start: 2px;
+}
+
+.altar-option-btn.eliminated {
+  opacity: 0.15 !important;
+  pointer-events: none !important;
+  filter: grayscale(1) !important;
+  transform: scale(0.96) !important;
+  text-decoration: line-through !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  background: rgba(10, 10, 10, 0.4) !important;
 }
 
 .qscreen-question-text {
@@ -2202,6 +2342,48 @@ body.english-only-mode {
   font-size: 0.85rem;
   color: var(--gold-burnished);
   font-weight: 700;
+}
+.mod-peek-diff {
+  font-size: 0.85rem;
+  color: #ffd700;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+.mod-peek-clue {
+  font-size: 0.86rem;
+  color: #cbd5e1;
+  font-style: italic;
+  margin-top: 6px;
+  border-top: 1px dashed rgba(212, 175, 55, 0.3);
+  padding-top: 6px;
+}
+
+.mod-btn.btn-clue {
+  background: #182030;
+  border-color: rgba(212, 175, 55, 0.4);
+  color: var(--gold-bright);
+}
+.mod-btn.btn-clue:hover {
+  background: #232f46;
+  border-color: var(--gold-bright);
+  color: #ffffff;
+  box-shadow: 0 0 14px var(--gold-glow);
+}
+.mod-btn.btn-clue.active {
+  background: var(--gold-foil);
+  color: #1a1200;
+  font-weight: 900;
+  border-color: var(--gold-bright);
+  box-shadow: 0 0 16px var(--gold-glow);
+}
+
+.win-scene-stars {
+  font-size: 1.15rem;
+  color: #ffd700;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-top: 6px;
+  text-shadow: 0 0 10px var(--gold-glow);
 }
 
 /* ==========================================================================

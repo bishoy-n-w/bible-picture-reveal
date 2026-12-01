@@ -1,6 +1,6 @@
 # 🏛️ System Architecture & Engineering Specifications
 ## أسرار ألواح الهيكل | مسابقة كشف الصورة الكتابية (Temple Codex Edition)
-**Version:** 5.19.5  
+**Version:** 5.20.0  
 **Classification:** Offline-First Zero-Dependency Web Application (Single-Page Architecture)
 
 ---
@@ -203,3 +203,4 @@ The sound engine orchestrates procedural audio synthesis through the Web Audio A
 - **Accessibility (WCAG 2.2 AA):** High-contrast golden `:focus-visible` outlines guarantee seamless keyboard navigation across all interactive elements, modal overlays enforce `role="dialog"` with `aria-modal="true"`, and `@media (prefers-reduced-motion: reduce)` automatically suspends intensive particle animations and shakes for motion-sensitive users.
 - **Direction-Aware Popover Anchoring & Flex Scroll Safety:** Popovers employ direction-aware physical anchoring (`[dir="rtl"]` vs `[dir="ltr"]`) and max-width bounds to guarantee zero off-screen bleeding on edge-aligned controls, while modal flex columns enforce `justify-content: flex-start` to eliminate negative-scroll clipping on overflowing viewports.
 - **Anti-Squash Toolbar Architecture:** Edge-anchored moderator controls (`#mod-peek-wrapper`, `#btn-mod-peek`, `.btn-restore-win-card`) strictly enforce `flex-shrink: 0 !important` with explicit minimum bounding boxes (`38×38px`), preventing CSS flexbox squashing during viewport resizing or when wide bilingual action buttons are toggled.
+- **Lifelines & Clue Engine Architecture:** Question lifelines (gradual 50:50 and question swapping) maintain per-round state with visual dimming after standard allocation while preserving moderator override capabilities. Scene hints and difficulty tiers (1 to 3 stars) are ground-truth synchronized across images, header badges, peek popovers, and win overlays.
