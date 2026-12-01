@@ -102,6 +102,34 @@ describe('1. Multilingual i18n Engine Tests', () => {
     window.i18n.supportedLanguages.fr = { id: 'fr', name: 'French', dir: 'ltr' };
     assert.ok(window.i18n.supportedLanguages.fr);
   });
+
+  test('All data-i18n attributes in index.html exist in i18n.strings dictionaries', () => {
+    const html = fs.readFileSync('index.html', 'utf8');
+    const regex = /data-i18n="([^"]+)"/g;
+    let m;
+    const missing = [];
+    while ((m = regex.exec(html)) !== null) {
+      const k = m[1];
+      if (!window.i18n.strings.ar[k] || !window.i18n.strings.en[k]) {
+        missing.push(k);
+      }
+    }
+    assert.strictEqual(missing.length, 0, `Missing i18n keys found: ${missing.join(', ')}`);
+  });
+
+  test('i18n provides structured bilingual overrides for viewBoard, restoreWinCard, winImageBadge, and verse-divider', () => {
+    const savedMode = window.i18n.activeLanguages;
+    window.i18n.activeLanguages = ['ar', 'en'];
+    const viewBoard = window.i18n.t('viewBoard');
+    assert.ok(viewBoard.includes('عرض اللوحة') && viewBoard.includes('View Board'));
+    const restore = window.i18n.t('restoreWinCard');
+    assert.ok(restore.includes('إظهار بطاقة الآية') && restore.includes('Scripture Card'));
+    const badge = window.i18n.t('winImageBadge');
+    assert.ok(badge.includes('المشهد المكتمل') && badge.includes('Completed Scene'));
+    const verse = window.i18n.formatVerse({ ar: 'آية', en: 'verse' });
+    assert.ok(verse.includes('verse-divider'));
+    window.i18n.activeLanguages = savedMode;
+  });
 });
 
 describe('2. Bilingual PICS_DATA Integrity Tests', () => {
@@ -413,6 +441,14 @@ describe('7. Fullscreen Win Theater & Independent Versioning Tests', () => {
     assert.strictEqual(winOverlayActive, true);
     assert.strictEqual(restoreBtnActive, false);
   });
+
+  test('win-info-column layout prevents negative scroll clipping by avoiding center justify', () => {
+    const css = fs.readFileSync('css/style.css', 'utf8');
+    const winInfoMatch = css.match(/\.win-info-column\s*\{([^}]+)\}/);
+    assert.ok(winInfoMatch, '.win-info-column must be defined');
+    assert.ok(!winInfoMatch[1].includes('justify-content: center'), '.win-info-column must not use justify-content: center');
+    assert.ok(winInfoMatch[1].includes('justify-content: flex-start'), '.win-info-column must use justify-content: flex-start');
+  });
 });
 
 describe('8. Carnival Attractor Mode & Ambient Audio Tests', () => {
@@ -476,9 +512,19 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(htmlContent.includes('og:title'), 'index.html must include Open Graph title');
   });
 
-  test('Application version is updated to v5.19.2', () => {
+  test('mod-peek-popover has direction-aware anchoring and btn-restore-win-card floats above toolbar', () => {
+    const css = fs.readFileSync('css/style.css', 'utf8');
+    assert.ok(css.includes('[dir="rtl"] .mod-peek-popover'), 'CSS must define RTL anchoring for mod-peek-popover');
+    assert.ok(css.includes('[dir="ltr"] .mod-peek-popover'), 'CSS must define LTR anchoring for mod-peek-popover');
+    const restoreMatch = css.match(/\.btn-restore-win-card\s*\{([^}]+)\}/);
+    assert.ok(restoreMatch, '.btn-restore-win-card must be defined');
+    assert.ok(restoreMatch[1].includes('bottom: calc'), 'btn-restore-win-card must be placed above toolbar');
+    assert.ok(restoreMatch[1].includes('translateX(-50%)'), 'btn-restore-win-card must be centered');
+  });
+
+  test('Application version is updated to v5.19.3', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.19.2');
+    assert.strictEqual(window.APP_VERSION, 'v5.19.3');
   });
 });
 

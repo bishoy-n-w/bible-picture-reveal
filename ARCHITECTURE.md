@@ -1,6 +1,6 @@
 # 🏛️ System Architecture & Engineering Specifications
 ## أسرار ألواح الهيكل | مسابقة كشف الصورة الكتابية (Temple Codex Edition)
-**Version:** 5.19.2  
+**Version:** 5.19.3  
 **Classification:** Offline-First Zero-Dependency Web Application (Single-Page Architecture)
 
 ---
@@ -200,3 +200,4 @@ The sound engine orchestrates procedural audio synthesis through the Web Audio A
 - **Dynamic Viewport Heights:** Employs `100dvh` with `100vh` fallback, ensuring bottom toolbars never get hidden by mobile browser address bars.
 - **Touch Targets:** Coarse pointer media queries enforce minimum 44×44px interactive areas.
 - **Accessibility (WCAG 2.2 AA):** High-contrast golden `:focus-visible` outlines guarantee seamless keyboard navigation across all interactive elements, modal overlays enforce `role="dialog"` with `aria-modal="true"`, and `@media (prefers-reduced-motion: reduce)` automatically suspends intensive particle animations and shakes for motion-sensitive users.
+- **Direction-Aware Popover Anchoring & Flex Scroll Safety:** Popovers employ direction-aware physical anchoring (`[dir="rtl"]` vs `[dir="ltr"]`) and max-width bounds to guarantee zero off-screen bleeding on edge-aligned controls, while modal flex columns enforce `justify-content: flex-start` to eliminate negative-scroll clipping on overflowing viewports.
