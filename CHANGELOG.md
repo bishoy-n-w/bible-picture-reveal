@@ -2,6 +2,21 @@
 
 جميع التغييرات الموثقة لمشروع لعبة كشف الصورة الكتابية.
 
+## [5.19.2] - 2026-11-30 (Bilingual Curation, WCAG 2.2 Accessibility & SEO Hardening)
+### تم تدقيقه وإصلاحه (Curated & Refined):
+- **تدقيق ومزامنة نصوص الأسئلة واختبارات الجودة (Question Curation & Test Sync):**
+  - مزامنة اختبار السؤال 178 في `tests/game.test.js` ليطابق رسم الفاندايك الدقيق المعتمد في بنك الأسئلة «يشيب بشبث» (2 صموئيل 23: 8).
+  - تصحيح صياغة السؤال 135 الإنجليزية في `js/questions-bank.js` إلى *"To which city did Elkanah and Hannah travel annually to worship and sacrifice to the LORD of hosts?"* لتتطابق تماماً مع السؤال العربي والإجابة المعتمدة (شيلوه / Shiloh)، واستبدال الآية الإنجليزية بالآية الصحيحة لشاهد 1 صموئيل 1: 3 من ترجمة NKJV مع إضافة اختبار جودة مؤتمت في Suite 3.
+- **ترقية معايير سهولة الوصول وإمكانية الوصول (WCAG 2.2 AA Accessibility & SEO):**
+  - إضافة استعلام `@media (prefers-reduced-motion: reduce)` في `css/style.css` لتعطيل الرسوم الحركية الفائقة والاهتزاز والانتقالات استجابةً لتفضيلات النظام للمستخدمين ذوي حساسية الحركة وفق معايير WCAG 2.2.
+  - تعزيز إمكانية الوصول لأجهزة قراءة الشاشة بتعيين `role="dialog"` و `aria-modal="true"` و `aria-labelledby` لشاشات الحوار المنبثقة (`#question-screen` و `#win-overlay`)، وإضافة تسميات `aria-label` صريحة لكافة الأزرار الأيقونية وشرائح التحكم ومحددات المشاهد.
+  - إضافة وسوم Open Graph (`og:type`, `og:title`, `og:description`, `og:image`) ووسم `theme-color` في `index.html` لتحسين العرض بمحركات البحث ومشاركة الروابط.
+- **التوثيق وتحديث الإصدار (Documentation & Versioning):**
+  - تحديث الإصدار إلى **`v5.19.2`** في `js/version.js`، و `package.json`، و `index.html`، و `README.md`، و `REQUIREMENTS.md`، و `ARCHITECTURE.md`.
+  - اجتياز **95 / 95** اختباراً آلياً بنسبة 100% بنجاح تام.
+
+---
+
 ## [5.19.1] - 2026-11-25 (Servant Questions Curation: Questions 104, 106 & 110)
 ### تم تدقيقه وتحديثه (Curated & Refined):
 - **تدقيق وتصعيد مستويات الأسئلة (Question Level Curation):**

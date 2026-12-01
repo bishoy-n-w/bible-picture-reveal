@@ -248,9 +248,19 @@ describe('3. Bilingual QUESTIONS_BANK Integrity Tests (300 Questions: Van Dyck &
   test('Audited Question 178 (David chief mighty man Josheb-Basshebeth) correctly points to Josheb-Basshebeth', () => {
     const q178 = window.QUESTIONS_BANK.find(q => q.id === 178);
     assert.ok(q178, 'Question 178 must exist');
-    assert.strictEqual(q178.options.ar[q178.correctIndex], 'يوشيب بشبث');
+    assert.strictEqual(q178.options.ar[q178.correctIndex], 'يشيب بشبث');
     assert.strictEqual(q178.options.en[q178.correctIndex], 'Josheb-Basshebeth');
-    assert.ok(q178.verse.ar.includes('يُوشَيْبَ بَشَّبَثُ'));
+    assert.ok(q178.verse.ar.includes('يُشَيْبَ بَشَّبَثُ'));
+  });
+
+  test('Audited Question 135 (Elkanah and Hannah annual worship at Shiloh) correctly points to Shiloh', () => {
+    const q135 = window.QUESTIONS_BANK.find(q => q.id === 135);
+    assert.ok(q135, 'Question 135 must exist');
+    assert.strictEqual(q135.options.ar[q135.correctIndex], 'شيلوه');
+    assert.strictEqual(q135.options.en[q135.correctIndex], 'Shiloh');
+    assert.ok(q135.question.en.startsWith('To which city'));
+    assert.strictEqual(q135.reference.en, '1 Samuel 1:3');
+    assert.ok(q135.verse.en.includes('Shiloh'));
   });
 });
 
@@ -454,9 +464,21 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(gameJsContent.includes('scrollIntoView'), 'js/game.js must scroll revelation card into view on reveal');
   });
 
-  test('Application version is updated to v5.19.1', () => {
+  test('css/style.css defines prefers-reduced-motion rules for WCAG 2.2 accessibility', () => {
+    const cssContent = fs.readFileSync('css/style.css', 'utf8');
+    assert.ok(cssContent.includes('prefers-reduced-motion: reduce'), 'CSS must define prefers-reduced-motion query');
+  });
+
+  test('index.html defines accessibility dialog roles and open graph meta tags', () => {
+    const htmlContent = fs.readFileSync('index.html', 'utf8');
+    assert.ok(htmlContent.includes('role="dialog"'), 'index.html must include dialog roles');
+    assert.ok(htmlContent.includes('aria-modal="true"'), 'index.html must include aria-modal');
+    assert.ok(htmlContent.includes('og:title'), 'index.html must include Open Graph title');
+  });
+
+  test('Application version is updated to v5.19.2', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.19.1');
+    assert.strictEqual(window.APP_VERSION, 'v5.19.2');
   });
 });
 

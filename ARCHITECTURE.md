@@ -1,6 +1,6 @@
 # 🏛️ System Architecture & Engineering Specifications
 ## أسرار ألواح الهيكل | مسابقة كشف الصورة الكتابية (Temple Codex Edition)
-**Version:** 5.19.0  
+**Version:** 5.19.2  
 **Classification:** Offline-First Zero-Dependency Web Application (Single-Page Architecture)
 
 ---
@@ -199,4 +199,4 @@ The sound engine orchestrates procedural audio synthesis through the Web Audio A
 - **Safe Area Insets:** Integrated into `:root` (`--sat`, `--sar`, `--sab`, `--sal`) to eliminate notch and Dynamic Island interference on iPhone and modern Android devices.
 - **Dynamic Viewport Heights:** Employs `100dvh` with `100vh` fallback, ensuring bottom toolbars never get hidden by mobile browser address bars.
 - **Touch Targets:** Coarse pointer media queries enforce minimum 44×44px interactive areas.
-- **Accessibility:** High-contrast golden `:focus-visible` outlines guarantee seamless keyboard navigation across all interactive elements.
+- **Accessibility (WCAG 2.2 AA):** High-contrast golden `:focus-visible` outlines guarantee seamless keyboard navigation across all interactive elements, modal overlays enforce `role="dialog"` with `aria-modal="true"`, and `@media (prefers-reduced-motion: reduce)` automatically suspends intensive particle animations and shakes for motion-sensitive users.

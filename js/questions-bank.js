@@ -4168,7 +4168,7 @@ window.QUESTIONS_BANK = [
     "level": 2,
     "question": {
       "ar": "ما اسم المدينة التي صعد إليها إلقانة وحنة سنوياً ليسجدوا ويذبحوا لرب الجنود؟",
-      "en": "From which city did Elkanah and Hannah travel annually to worship and sacrifice to the LORD of hosts?"
+      "en": "To which city did Elkanah and Hannah travel annually to worship and sacrifice to the LORD of hosts?"
     },
     "options": {
       "ar": [
@@ -4187,11 +4187,11 @@ window.QUESTIONS_BANK = [
     "correctIndex": 1,
     "reference": {
       "ar": "1 صموئيل 1: 3",
-      "en": "1 Samuel 1: 3"
+      "en": "1 Samuel 1:3"
     },
     "verse": {
       "ar": "وَكَانَ هذَا الرَّجُلُ يَصْعَدُ مِنْ مَدِينَتِهِ مِنْ سَنَةٍ إِلَى سَنَةٍ لِيَسْجُدَ وَيَذْبَحَ لِرَبِّ الْجُنُودِ فِي شِيلُوهَ.",
-      "en": "Now there was a certain man of Ramathaim Zophim, of the mountains of Ephraim, and his name was Elkanah"
+      "en": "This man went up from his city yearly to worship and sacrifice to the LORD of hosts in Shiloh."
     }
   },
   {
