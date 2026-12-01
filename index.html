@@ -51,7 +51,7 @@
         <button id="welcome-fullscreen-toggle" class="welcome-fullscreen-toggle" title="ملء الشاشة / Fullscreen" aria-label="ملء الشاشة / Fullscreen">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
         </button>
-        <span class="welcome-version-pill" id="welcome-version-badge">v5.19.3</span>
+        <span class="welcome-version-pill" id="welcome-version-badge">v5.19.4</span>
       </div>
 
       <div class="welcome-crest">
@@ -194,7 +194,7 @@
         </button>
 
         <!-- Version Pill on Header Side -->
-        <span class="app-version-pill" id="app-version-badge">v5.19.3</span>
+        <span class="app-version-pill" id="app-version-badge">v5.19.4</span>
       </div>
     </header>
 
@@ -218,12 +218,6 @@
           <!-- 9 Tiles dynamically rendered by game.js -->
         </div>
       </div>
-
-      <!-- Floating Button to Reopen Win Scripture Card if minimized to board -->
-      <button id="btn-restore-win-card" class="btn-restore-win-card" title="إظهار بطاقة الشاهد والآية">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
-        <span data-i18n="restoreWinCard">إظهار بطاقة الآية والشاهد 📜</span>
-      </button>
     </main>
 
     <!-- Fullscreen Servant Question Screen (No Auto-Dismiss, Full Verse Display) -->
@@ -319,6 +313,12 @@
         </div>
 
         <div class="mod-right-group">
+          <!-- Button to Open Win Scripture Card (Shows when image is revealed) -->
+          <button id="btn-restore-win-card" class="btn-restore-win-card" title="بطاقة الآية والشاهد" aria-label="بطاقة الآية والشاهد">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+            <span data-i18n="restoreWinCard">بطاقة الآية 📜</span>
+          </button>
+
           <!-- Secret Peek for Moderator (Hotkey P) -->
           <div id="mod-peek-wrapper" class="mod-peek-wrapper">
             <button id="btn-mod-peek" class="mod-btn-icon" title="معاينة إجابة المشهد سراً للمشرف (مفتاح P)" aria-label="معاينة إجابة المشهد سراً للمشرف (مفتاح P)">
@@ -387,7 +387,7 @@
   </div>
 
   <!-- Floating Version Tag on Bottom-Left Corner -->
-  <div class="floating-version-badge" id="floating-version-badge">v5.19.3</div>
+  <div class="floating-version-badge" id="floating-version-badge">v5.19.4</div>
 
   <!-- Script Modules in Order -->
   <script src="js/version.js"></script>

@@ -1,6 +1,6 @@
 # 🏛️ System Architecture & Engineering Specifications
 ## أسرار ألواح الهيكل | مسابقة كشف الصورة الكتابية (Temple Codex Edition)
-**Version:** 5.19.3  
+**Version:** 5.19.4  
 **Classification:** Offline-First Zero-Dependency Web Application (Single-Page Architecture)
 
 ---
@@ -72,10 +72,11 @@ stateDiagram-v2
     }
 
     state FullRevealStage {
-        [*] --> WinTheaterOverlay: Fanfare & Fullscreen Confetti
-        WinTheaterOverlay --> MinimizedBoard: Click 'معاينة اللوحة'
-        MinimizedBoard --> WinTheaterOverlay: Click 'عرض بطاقة الحدث'
-        WinTheaterOverlay --> GameBoard: Click 'المشهد التالي' (Next Scene)
+        [*] --> RevealedBoardView: Fanfare & Confetti (Full Image on Board)
+        RevealedBoardView --> WinTheaterOverlay: Click 'بطاقة الآية' / Hotkey 'C'
+        WinTheaterOverlay --> RevealedBoardView: Click 'عرض اللوحة' / Esc
+        WinTheaterOverlay --> GameBoard: Click 'صورة جديدة' (Next Scene)
+        RevealedBoardView --> GameBoard: Click 'صورة جديدة' (Next Scene)
     }
 
     GameBoard --> WelcomeScreen: Click Home Icon (Return Home)

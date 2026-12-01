@@ -123,7 +123,7 @@ describe('1. Multilingual i18n Engine Tests', () => {
     const viewBoard = window.i18n.t('viewBoard');
     assert.ok(viewBoard.includes('عرض اللوحة') && viewBoard.includes('View Board'));
     const restore = window.i18n.t('restoreWinCard');
-    assert.ok(restore.includes('إظهار بطاقة الآية') && restore.includes('Scripture Card'));
+    assert.ok(restore.includes('بطاقة الآية') && restore.includes('Scripture Card'));
     const badge = window.i18n.t('winImageBadge');
     assert.ok(badge.includes('المشهد المكتمل') && badge.includes('Completed Scene'));
     const verse = window.i18n.formatVerse({ ar: 'آية', en: 'verse' });
@@ -512,19 +512,27 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(htmlContent.includes('og:title'), 'index.html must include Open Graph title');
   });
 
-  test('mod-peek-popover has direction-aware anchoring and btn-restore-win-card floats above toolbar', () => {
+  test('mod-peek-popover has direction-aware anchoring and btn-restore-win-card is in toolbar next to peek', () => {
     const css = fs.readFileSync('css/style.css', 'utf8');
     assert.ok(css.includes('[dir="rtl"] .mod-peek-popover'), 'CSS must define RTL anchoring for mod-peek-popover');
     assert.ok(css.includes('[dir="ltr"] .mod-peek-popover'), 'CSS must define LTR anchoring for mod-peek-popover');
+    const html = fs.readFileSync('index.html', 'utf8');
+    assert.ok(html.includes('id="btn-restore-win-card"'), 'btn-restore-win-card must be defined in index.html');
+    assert.ok(html.includes('class="mod-right-group">'), 'mod-right-group must exist');
     const restoreMatch = css.match(/\.btn-restore-win-card\s*\{([^}]+)\}/);
     assert.ok(restoreMatch, '.btn-restore-win-card must be defined');
-    assert.ok(restoreMatch[1].includes('bottom: calc'), 'btn-restore-win-card must be placed above toolbar');
-    assert.ok(restoreMatch[1].includes('translateX(-50%)'), 'btn-restore-win-card must be centered');
+    assert.ok(!restoreMatch[1].includes('position: fixed'), '.btn-restore-win-card must not use position: fixed covering image');
   });
 
-  test('Application version is updated to v5.19.3', () => {
+  test('revealFullImage remains on board view without auto-opening winOverlay and activates btnRestoreWinCard', () => {
+    const gameJsContent = fs.readFileSync('js/game.js', 'utf8');
+    assert.ok(!gameJsContent.includes("this.dom.winOverlay.classList.add('active');\n    }, 450);"), 'Must not auto-open winOverlay on revealFullImage');
+    assert.ok(gameJsContent.includes("this.dom.btnRestoreWinCard.classList.add('active');"), 'Must activate btnRestoreWinCard on revealFullImage');
+  });
+
+  test('Application version is updated to v5.19.4', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.19.3');
+    assert.strictEqual(window.APP_VERSION, 'v5.19.4');
   });
 });
 

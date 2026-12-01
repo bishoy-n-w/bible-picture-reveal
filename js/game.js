@@ -1165,9 +1165,10 @@ class PictureRevealGame {
 
     this.renderWinContent();
 
-    setTimeout(() => {
-      this.dom.winOverlay.classList.add('active');
-    }, 450);
+    // Remain on the board view without auto-opening the card overlay
+    if (this.dom.btnRestoreWinCard) {
+      this.dom.btnRestoreWinCard.classList.add('active');
+    }
   }
 
   renderWinContent() {
@@ -1294,6 +1295,13 @@ class PictureRevealGame {
     if (e.key === ' ' || e.code === 'Space') {
       e.preventDefault();
       this.revealFullImage();
+      return;
+    }
+
+    // C: Open Scripture Card if image is revealed
+    if (this.isFullRevealed && (e.key === 'c' || e.key === 'C' || e.key === 'ؤ')) {
+      e.preventDefault();
+      this.restoreWinCard();
       return;
     }
 

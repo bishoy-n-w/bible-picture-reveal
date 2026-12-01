@@ -1908,36 +1908,44 @@ body.english-only-mode {
   padding-bottom: 8px;
 }
 
-/* Floating Restore Button when Win Overlay is minimized */
+/* Toolbar Button: Open / View Win Scripture Card */
 .btn-restore-win-card {
-  position: fixed;
-  bottom: calc(var(--sab, 0px) + 78px);
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 100;
   display: none;
   align-items: center;
-  gap: 10px;
-  padding: 12px 28px;
+  gap: 8px;
+  padding: 7px 16px;
   border-radius: 50px;
   background: var(--gold-foil);
   color: #1a1200;
   font-family: var(--font-arabic-display);
-  font-size: 1rem;
-  font-weight: 900;
-  border: 2px solid var(--gold-bright);
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.8), 0 0 20px var(--gold-glow);
+  font-size: 0.88rem;
+  font-weight: 800;
+  border: 1.5px solid var(--gold-bright);
+  box-shadow: 0 0 14px var(--gold-glow);
   cursor: pointer;
-  animation: pulseGold 2s infinite ease-in-out;
   white-space: nowrap;
+  transition: all var(--transition-fast);
+  animation: pulseGoldSubtle 2.5s infinite ease-in-out;
 }
+
+.btn-restore-win-card:hover {
+  background: #ffe57f;
+  border-color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 0 22px var(--gold-bright);
+}
+
+.btn-restore-win-card:active {
+  transform: translateY(0);
+}
+
 .btn-restore-win-card.active {
   display: inline-flex;
 }
 
-@keyframes pulseGold {
-  0%, 100% { transform: translateX(-50%) scale(1); box-shadow: 0 0 15px var(--gold-glow); }
-  50% { transform: translateX(-50%) scale(1.04); box-shadow: 0 0 30px var(--gold-bright); }
+@keyframes pulseGoldSubtle {
+  0%, 100% { box-shadow: 0 0 12px var(--gold-glow); }
+  50% { box-shadow: 0 0 24px var(--gold-bright); }
 }
 
 /* App Version Badge on Website */
