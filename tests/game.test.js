@@ -333,35 +333,92 @@ describe('4. 3x3 Grid Dynamic Randomized Difficulty Allocation Tests', () => {
     assert.ok(allocations.size > 1, 'Tile difficulty allocation must be randomized across rounds');
   });
 
-  test('generateRandomDifficultyMap respects selectedDifficultyMode: 1, 2, or 3', () => {
+  test('generateRandomDifficultyMap guarantees center tile (index 4) has highest difficulty across all 7 combinations', () => {
     const game = new global.PictureRevealGame();
-    game.selectedDifficultyMode = '1';
+
+    // 1. [1]
+    game.activeDifficultyLevels = new Set([1]);
     const map1 = game.generateRandomDifficultyMap();
-    for (let i = 0; i < 9; i++) assert.strictEqual(map1[i], 1, 'All tiles must be Level 1 in mode 1');
+    assert.strictEqual(map1[4], 1);
+    for (let i = 0; i < 9; i++) assert.strictEqual(map1[i], 1);
 
-    game.selectedDifficultyMode = '2';
+    // 2. [2]
+    game.activeDifficultyLevels = new Set([2]);
     const map2 = game.generateRandomDifficultyMap();
-    for (let i = 0; i < 9; i++) assert.strictEqual(map2[i], 2, 'All tiles must be Level 2 in mode 2');
+    assert.strictEqual(map2[4], 2);
+    for (let i = 0; i < 9; i++) assert.strictEqual(map2[i], 2);
 
-    game.selectedDifficultyMode = '3';
+    // 3. [3]
+    game.activeDifficultyLevels = new Set([3]);
     const map3 = game.generateRandomDifficultyMap();
-    for (let i = 0; i < 9; i++) assert.strictEqual(map3[i], 3, 'All tiles must be Level 3 in mode 3');
+    assert.strictEqual(map3[4], 3);
+    for (let i = 0; i < 9; i++) assert.strictEqual(map3[i], 3);
 
-    game.selectedDifficultyMode = 'all';
-    const mapAll = game.generateRandomDifficultyMap();
-    const counts = { 1: 0, 2: 0, 3: 0 };
-    for (let i = 0; i < 9; i++) counts[mapAll[i]]++;
-    assert.strictEqual(counts[1], 3);
-    assert.strictEqual(counts[2], 3);
-    assert.strictEqual(counts[3], 3);
+    // 4. [1, 2] -> center is 2
+    game.activeDifficultyLevels = new Set([1, 2]);
+    const map12 = game.generateRandomDifficultyMap();
+    assert.strictEqual(map12[4], 2, 'Center must be 2 for [1, 2]');
+    const c12 = { 1: 0, 2: 0 };
+    for (let i = 0; i < 9; i++) c12[map12[i]]++;
+    assert.strictEqual(c12[1], 4, 'Must have 4 Level 1s');
+    assert.strictEqual(c12[2], 5, 'Must have 5 Level 2s (4 outer + 1 center)');
+
+    // 5. [1, 3] -> center is 3
+    game.activeDifficultyLevels = new Set([1, 3]);
+    const map13 = game.generateRandomDifficultyMap();
+    assert.strictEqual(map13[4], 3, 'Center must be 3 for [1, 3]');
+    const c13 = { 1: 0, 3: 0 };
+    for (let i = 0; i < 9; i++) c13[map13[i]]++;
+    assert.strictEqual(c13[1], 4, 'Must have 4 Level 1s');
+    assert.strictEqual(c13[3], 5, 'Must have 5 Level 3s (4 outer + 1 center)');
+
+    // 6. [2, 3] -> center is 3
+    game.activeDifficultyLevels = new Set([2, 3]);
+    const map23 = game.generateRandomDifficultyMap();
+    assert.strictEqual(map23[4], 3, 'Center must be 3 for [2, 3]');
+    const c23 = { 2: 0, 3: 0 };
+    for (let i = 0; i < 9; i++) c23[map23[i]]++;
+    assert.strictEqual(c23[2], 4, 'Must have 4 Level 2s');
+    assert.strictEqual(c23[3], 5, 'Must have 5 Level 3s (4 outer + 1 center)');
+
+    // 7. [1, 2, 3] -> center is 3
+    game.activeDifficultyLevels = new Set([1, 2, 3]);
+    const map123 = game.generateRandomDifficultyMap();
+    assert.strictEqual(map123[4], 3, 'Center must be 3 for [1, 2, 3]');
+    const c123 = { 1: 0, 2: 0, 3: 0 };
+    for (let i = 0; i < 9; i++) c123[map123[i]]++;
+    assert.strictEqual(c123[1], 3);
+    assert.strictEqual(c123[2], 3);
+    assert.strictEqual(c123[3], 3);
   });
 
-  test('setDifficultyMode persists to localStorage and updates difficulty map', () => {
+  test('toggleDifficultyLevel enforces min: 1 constraint and persists to localStorage', () => {
     const game = new global.PictureRevealGame();
-    game.setDifficultyMode('2');
-    assert.strictEqual(game.selectedDifficultyMode, '2');
-    for (let i = 0; i < 9; i++) assert.strictEqual(game.difficultyMap[i], 2);
-    game.setDifficultyMode('all');
+    game.activeDifficultyLevels = new Set([1, 2, 3]);
+
+    // Uncheck 3 -> [1, 2]
+    game.toggleDifficultyLevel(3);
+    assert.strictEqual(game.activeDifficultyLevels.has(3), false);
+    assert.strictEqual(game.activeDifficultyLevels.size, 2);
+
+    // Uncheck 2 -> [1]
+    game.toggleDifficultyLevel(2);
+    assert.strictEqual(game.activeDifficultyLevels.has(2), false);
+    assert.strictEqual(game.activeDifficultyLevels.size, 1);
+    assert.strictEqual(game.activeDifficultyLevels.has(1), true);
+
+    // Try unchecking 1 -> blocked by Min: 1 constraint!
+    game.toggleDifficultyLevel(1);
+    assert.strictEqual(game.activeDifficultyLevels.size, 1, 'Must enforce minimum 1 level active');
+    assert.strictEqual(game.activeDifficultyLevels.has(1), true);
+
+    // Verify localStorage persistence
+    const saved = JSON.parse(localStorage.getItem('picture_reveal_active_diff_levels'));
+    assert.deepStrictEqual(saved, [1]);
+
+    // Reset to all [1, 2, 3]
+    game.selectAllDifficultyLevels();
+    assert.strictEqual(game.activeDifficultyLevels.size, 3);
   });
 });
 
@@ -579,18 +636,30 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(btnPeekMatch[1].includes('flex-shrink: 0 !important'), '.mod-btn-icon must have flex-shrink: 0 !important');
   });
 
-  test('index.html and css/style.css define question difficulty selector popover', () => {
-    const html = fs.readFileSync('index.html', 'utf8');
-    assert.ok(html.includes('id="diff-settings-wrapper"'), 'index.html must include diff-settings-wrapper');
-    assert.ok(html.includes('data-diff-mode="all"'), 'index.html must include all mode');
+  test('header-mini-popover enforces direction-aware physical anchoring to prevent screen overflow', () => {
     const css = fs.readFileSync('css/style.css', 'utf8');
-    assert.ok(css.includes('.diff-segmented-switch'), 'css must define diff-segmented-switch');
-    assert.ok(css.includes('.diff-seg-btn'), 'css must define diff-seg-btn');
+    assert.ok(css.includes('[dir="rtl"] .header-mini-popover'), 'Must define RTL anchoring rule');
+    assert.ok(css.includes('left: 0;') && css.includes('right: auto;'), 'Must anchor left in RTL');
+    assert.ok(css.includes('[dir="ltr"] .header-mini-popover'), 'Must define LTR anchoring rule');
+    assert.ok(css.includes('max-width: min(340px, calc(100vw - 24px))'), 'Must enforce responsive max-width clamp');
   });
 
-  test('Application version is updated to v5.21.0', () => {
+  test('index.html and css/style.css define standalone multi-select question difficulty popover', () => {
+    const html = fs.readFileSync('index.html', 'utf8');
+    assert.ok(html.includes('id="diff-settings-wrapper"'), 'index.html must include diff-settings-wrapper');
+    assert.ok(html.includes('id="diff-levels-grid"'), 'index.html must include diff-levels-grid');
+    assert.ok(html.includes('data-diff-level="1"'), 'index.html must include level 1 toggle');
+    assert.ok(html.includes('data-diff-level="2"'), 'index.html must include level 2 toggle');
+    assert.ok(html.includes('data-diff-level="3"'), 'index.html must include level 3 toggle');
+    assert.ok(html.includes('id="diff-keystone-badge"'), 'index.html must include diff-keystone-badge');
+    const css = fs.readFileSync('css/style.css', 'utf8');
+    assert.ok(css.includes('.diff-levels-grid'), 'css must define diff-levels-grid');
+    assert.ok(css.includes('.diff-level-toggle-btn'), 'css must define diff-level-toggle-btn');
+  });
+
+  test('Application version is updated to v5.22.0', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.21.0');
+    assert.strictEqual(window.APP_VERSION, 'v5.22.0');
   });
 });
 

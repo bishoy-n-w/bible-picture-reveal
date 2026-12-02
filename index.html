@@ -51,7 +51,7 @@
         <button id="welcome-fullscreen-toggle" class="welcome-fullscreen-toggle" title="ملء الشاشة / Fullscreen" aria-label="ملء الشاشة / Fullscreen">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
         </button>
-        <span class="welcome-version-pill" id="welcome-version-badge">v5.21.0</span>
+        <span class="welcome-version-pill" id="welcome-version-badge">v5.22.0</span>
       </div>
 
       <div class="welcome-crest">
@@ -197,14 +197,37 @@
           <div class="header-mini-popover diff-mini-popover" id="diff-popover">
             <div class="popover-header-row">
               <span class="popover-label-text" data-i18n="diffSelectorLabel">صعوبة الأسئلة:</span>
-              <strong id="diff-mode-badge" class="popover-val-badge">الكل</strong>
+              <strong id="diff-mode-badge" class="popover-val-badge">✦1+✦2+✦3</strong>
               <button id="btn-close-diff-popover" class="popover-close-btn" title="إغلاق" aria-label="إغلاق إعدادات الصعوبة">✕</button>
             </div>
-            <div class="diff-segmented-switch">
-              <button class="diff-seg-btn active" data-diff-mode="all" data-i18n="diffModeAll">الكل (3-3-3)</button>
-              <button class="diff-seg-btn" data-diff-mode="1" data-i18n="diffMode1">مستوى 1</button>
-              <button class="diff-seg-btn" data-diff-mode="2" data-i18n="diffMode2">مستوى 2</button>
-              <button class="diff-seg-btn" data-diff-mode="3" data-i18n="diffMode3">مستوى 3</button>
+            
+            <!-- Standalone Multi-Select Level Toggles -->
+            <div class="diff-levels-grid" id="diff-levels-grid">
+              <button class="diff-level-toggle-btn active" data-diff-level="1" title="تفعيل / تعطيل مستوى 1" aria-label="مستوى 1">
+                <span class="diff-toggle-check">✔</span>
+                <span class="diff-toggle-stars">✦</span>
+                <span class="diff-toggle-name" data-i18n="diffLevel1Short">مستوى 1</span>
+              </button>
+              <button class="diff-level-toggle-btn active" data-diff-level="2" title="تفعيل / تعطيل مستوى 2" aria-label="مستوى 2">
+                <span class="diff-toggle-check">✔</span>
+                <span class="diff-toggle-stars">✦✦</span>
+                <span class="diff-toggle-name" data-i18n="diffLevel2Short">مستوى 2</span>
+              </button>
+              <button class="diff-level-toggle-btn active" data-diff-level="3" title="تفعيل / تعطيل مستوى 3" aria-label="مستوى 3">
+                <span class="diff-toggle-check">✔</span>
+                <span class="diff-toggle-stars">✦✦✦</span>
+                <span class="diff-toggle-name" data-i18n="diffLevel3Short">مستوى 3</span>
+              </button>
+            </div>
+
+            <!-- Keystone Center Tile Indicator -->
+            <div class="diff-center-keystone-info">
+              <span class="keystone-label" data-i18n="keystoneCenterNotice">🏛️ المركز:</span>
+              <strong id="diff-keystone-badge" class="keystone-level-badge">✦✦✦ فائق</strong>
+            </div>
+
+            <div class="popover-actions-row">
+              <button id="btn-diff-select-all" class="popover-pill-btn" data-i18n="diffSelectAll">تفعيل الكل (3-3-3)</button>
             </div>
           </div>
         </div>
@@ -214,7 +237,7 @@
         </button>
 
         <!-- Version Pill on Header Side -->
-        <span class="app-version-pill" id="app-version-badge">v5.21.0</span>
+        <span class="app-version-pill" id="app-version-badge">v5.22.0</span>
       </div>
     </header>
 
@@ -441,7 +464,7 @@
   </div>
 
   <!-- Floating Version Tag on Bottom-Left Corner -->
-  <div class="floating-version-badge" id="floating-version-badge">v5.21.0</div>
+  <div class="floating-version-badge" id="floating-version-badge">v5.22.0</div>
 
   <!-- Script Modules in Order -->
   <script src="js/version.js"></script>

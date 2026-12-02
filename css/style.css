@@ -1117,8 +1117,6 @@ body.english-only-mode {
 .header-mini-popover {
   position: absolute;
   top: calc(100% + 6px);
-  left: 50%;
-  transform: translateX(-50%) translateY(-4px);
   background: rgba(14, 20, 32, 0.98);
   border: 1.5px solid var(--gold-bright);
   border-radius: var(--radius-md);
@@ -1127,13 +1125,34 @@ body.english-only-mode {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  min-width: 210px;
-  max-width: min(280px, 92vw);
+  min-width: 250px;
+  max-width: min(340px, calc(100vw - 24px));
   z-index: 350;
   backdrop-filter: blur(14px);
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+/* Direction-aware physical anchoring to guarantee popovers never overflow the viewport */
+[dir="rtl"] .header-mini-popover {
+  left: 0;
+  right: auto;
+  transform: translateY(-4px);
+}
+[dir="rtl"] .header-popover-wrapper:hover .header-mini-popover,
+[dir="rtl"] .header-popover-wrapper.active .header-mini-popover {
+  transform: translateY(0);
+}
+
+[dir="ltr"] .header-mini-popover {
+  right: 0;
+  left: auto;
+  transform: translateY(-4px);
+}
+[dir="ltr"] .header-popover-wrapper:hover .header-mini-popover,
+[dir="ltr"] .header-popover-wrapper.active .header-mini-popover {
+  transform: translateY(0);
 }
 
 /* Invisible hit bridge so mouse can travel smoothly across the gap without losing hover */
@@ -1144,20 +1163,6 @@ body.english-only-mode {
   left: 0;
   right: 0;
   height: 12px;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .header-popover-wrapper:hover .header-mini-popover {
-    opacity: 1;
-    pointer-events: auto;
-    transform: translateX(-50%) translateY(0);
-  }
-}
-
-.header-popover-wrapper.active .header-mini-popover {
-  opacity: 1;
-  pointer-events: auto;
-  transform: translateX(-50%) translateY(0);
 }
 
 .popover-header-row {
@@ -1233,46 +1238,90 @@ body.english-only-mode {
   border-color: var(--gold-bright);
 }
 
-/* Question Difficulty Level Popover & Segmented Switch */
+/* Question Difficulty Level Popover & Standalone Multi-Select Controls */
 .diff-mini-popover {
-  min-width: 250px;
+  min-width: 270px;
 }
 
-.diff-segmented-switch {
+.diff-levels-grid {
   display: flex;
-  background: rgba(10, 14, 22, 0.85);
-  border: 1px solid rgba(212, 175, 55, 0.4);
-  border-radius: 50px;
-  padding: 3px;
-  gap: 3px;
+  gap: 6px;
+  margin: 4px 0;
 }
 
-.diff-seg-btn {
+.diff-level-toggle-btn {
   flex: 1;
-  padding: 5px 8px;
-  border-radius: 50px;
-  border: none;
-  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 8px 6px;
+  border-radius: var(--radius-sm);
+  background: rgba(16, 22, 34, 0.9);
+  border: 1.5px solid rgba(212, 175, 55, 0.3);
   color: #94a3b8;
+  cursor: pointer;
+  transition: all var(--transition-fast);
   font-family: var(--font-arabic-display);
   font-size: 0.78rem;
   font-weight: 700;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: all var(--transition-fast);
-  text-align: center;
+  user-select: none;
 }
 
-.diff-seg-btn:hover {
+.diff-level-toggle-btn:hover {
+  background: rgba(30, 42, 65, 0.9);
+  border-color: var(--gold-bright);
   color: #ffffff;
-  background: rgba(212, 175, 55, 0.15);
 }
 
-.diff-seg-btn.active {
-  background: var(--gold-foil);
-  color: #1a1200;
+.diff-level-toggle-btn.active {
+  background: rgba(212, 175, 55, 0.18);
+  border-color: var(--gold-bright);
+  color: #ffd700;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+}
+
+.diff-toggle-check {
+  font-size: 0.75rem;
   font-weight: 900;
-  box-shadow: 0 0 10px var(--gold-glow);
+  color: #64748b;
+  line-height: 1;
+}
+
+.diff-level-toggle-btn.active .diff-toggle-check {
+  color: var(--gold-bright);
+}
+
+.diff-toggle-stars {
+  font-size: 0.82rem;
+  letter-spacing: 1px;
+  color: #ffd700;
+  text-shadow: 0 0 6px var(--gold-glow);
+}
+
+.diff-toggle-name {
+  font-size: 0.72rem;
+  white-space: nowrap;
+}
+
+.diff-center-keystone-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  background: rgba(10, 14, 22, 0.85);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  font-size: 0.75rem;
+  color: #cbd5e1;
+}
+
+.keystone-level-badge {
+  color: var(--gold-bright);
+  font-weight: 800;
+  text-shadow: 0 0 6px var(--gold-glow);
 }
 
 .altar-timer-badge.infinity {

@@ -1,6 +1,6 @@
 # 🏛️ System Architecture & Engineering Specifications
 ## أسرار ألواح الهيكل | مسابقة كشف الصورة الكتابية (Temple Codex Edition)
-**Version:** 5.21.0  
+**Version:** 5.22.0  
 **Classification:** Offline-First Zero-Dependency Web Application (Single-Page Architecture)
 
 ---
@@ -205,4 +205,4 @@ The sound engine orchestrates procedural audio synthesis through the Web Audio A
 - **Anti-Squash Toolbar Architecture:** Edge-anchored moderator controls (`#mod-peek-wrapper`, `#btn-mod-peek`, `.btn-restore-win-card`) strictly enforce `flex-shrink: 0 !important` with explicit minimum bounding boxes (`38×38px`), preventing CSS flexbox squashing during viewport resizing or when wide bilingual action buttons are toggled.
 - **Lifelines & Clue Engine Architecture:** Question lifelines (gradual 50:50 and question swapping) maintain per-round state with visual dimming after standard allocation while preserving moderator override capabilities. Scene hints and difficulty tiers (1 to 3 stars) are ground-truth synchronized across images, header badges, peek popovers, and win overlays.
 - **1-Word Strict Localization & Viewport Space Conservation:** Toolbar and lifeline action triggers mandate strict 1-word localized labels in both Arabic and English, coupled with compact segmented navigation controls, recovering over 300px of viewport horizontal real estate and preventing overflow across all standard resolutions.
-- **Dynamic Question Difficulty Mode Integration:** The slab matrix generation pipeline supports user-selected level filters (Level 1, Level 2, Level 3, or default balanced 3-3-3), regenerating active covered tiles deterministically with live badge feedback and local storage state persistence.
+- **Standalone Multi-Select Difficulty & Keystone Invariance Architecture:** The slab matrix generation pipeline supports standalone multi-selection of levels (1, 2, 3 with min 1 active, 7 mathematical combinations). In all combinations, the center tile (Keystone #5 / index 4) is guaranteed to receive the highest active level (Math.max(...activeLevels)), while perimeter tiles distribute evenly among active levels, persisted reliably in localStorage ('picture_reveal_active_diff_levels'). Header popovers utilize direction-aware physical anchoring to eliminate off-screen overflow on all platforms.
