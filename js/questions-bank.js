@@ -1036,31 +1036,31 @@ window.QUESTIONS_BANK = [
     "id": 34,
     "level": 1,
     "question": {
-      "ar": "من هو الشخص القائم الذي ظهر لمريم المجدلية في البستان عند القبر فظنته البستاني؟",
-      "en": "Who was the risen Person who appeared to Mary Magdalene in the garden outside the tomb, whom she supposed to be the gardener?"
+      "ar": "ما هو الرداء الفاخر الذي رآه عخان بن كرمي بين غنائم أريحا المنهي عنها واشتهاه وطمره في الأرض داخل خيمته؟",
+      "en": "What luxurious garment did Achan the son of Carmi covet among the forbidden spoils of Jericho and hide in the ground inside his tent?"
     },
     "options": {
       "ar": [
-        "ملاك الرب",
-        "حارس البستان",
-        "يوحنا التلميذ",
-        "الرب يسوع نفسه"
+        "ثوب أرجواني من صور",
+        "قميص كتان مصري مطرّز",
+        "رداء ملكي من دمشق",
+        "رداء شنعاري نفيس"
       ],
       "en": [
-        "An angel of the LORD",
-        "The garden keeper",
-        "John the disciple",
-        "The Lord Jesus Himself"
+        "A royal purple robe of Tyre",
+        "An embroidered Egyptian linen tunic",
+        "A Damascus royal mantle",
+        "A beautiful Babylonian garment"
       ]
     },
     "correctIndex": 3,
     "reference": {
-      "ar": "يوحنا 20: 15",
-      "en": "John 20: 15"
+      "ar": "يشوع 7: 21",
+      "en": "Joshua 7:21"
     },
     "verse": {
-      "ar": "قَالَ لَهَا يَسُوعُ: «يَا امْرَأَةُ، لِمَاذَا تَبْكِينَ؟ مَنْ تَطْلُبِينَ؟» فَظَنَّتْ تِلْكَ أَنَّهُ الْبُسْتَانِيُّ...",
-      "en": "Jesus said to her, 'Woman, why are you weeping? Whom are you seeking?' She, supposing Him to be the gardener, said to Him, 'Sir, if You have carried Him away, tell me where You have laid Him, and I will take Him away.'"
+      "ar": "«رَأَيْتُ فِي الْغَنِيمَةِ رِدَاءً شِنْعَارِيًّا نَفِيسًا، وَمِئَتَيْ شَاقِلِ فِضَّةٍ، وَلِسَانَ ذَهَبٍ وَزْنُهُ خَمْسُونَ شَاقِلاً، فَاشْتَهَيْتُهَا وَأَخَذْتُهَا.»",
+      "en": "When I saw among the spoils a beautiful Babylonian garment, two hundred shekels of silver, and a wedge of gold weighing fifty shekels, I coveted them and took them."
     }
   },
   {

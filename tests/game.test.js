@@ -251,6 +251,16 @@ describe('3. Bilingual QUESTIONS_BANK Integrity Tests (300 Questions: Van Dyck &
     assert.strictEqual(q108.options.en[q108.correctIndex], 'Huldah');
   });
 
+  test('Audited Question 34 (Achan and the Babylonian garment) correctly points to Babylonian garment', () => {
+    const q34 = window.QUESTIONS_BANK.find(q => q.id === 34);
+    assert.ok(q34, 'Question 34 must exist');
+    assert.strictEqual(q34.correctIndex, 3);
+    assert.strictEqual(q34.options.ar[q34.correctIndex], 'رداء شنعاري نفيس');
+    assert.strictEqual(q34.options.en[q34.correctIndex], 'A beautiful Babylonian garment');
+    assert.strictEqual(q34.reference.ar, 'يشوع 7: 21');
+    assert.strictEqual(q34.reference.en, 'Joshua 7:21');
+  });
+
   test('Audited Question 46 (King Agrippa) correctly points to Agrippa not Herod Antipas', () => {
     const q46 = window.QUESTIONS_BANK.find(q => q.id === 46);
     assert.ok(q46, 'Question 46 must exist');
@@ -674,9 +684,9 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(css.includes('pointer-events: auto !important;'), 'Must enforce pointer-events: auto !important');
   });
 
-  test('Application version is updated to v5.23.1', () => {
+  test('Application version is updated to v5.23.2', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.23.1');
+    assert.strictEqual(window.APP_VERSION, 'v5.23.2');
   });
 });
 
@@ -1547,8 +1557,8 @@ describe('23. Sticky Tile Questions & Single Canonical Version Architecture Test
     const versionModule = require('../js/version.js');
     assert.ok(versionModule.APP_VERSION, 'Must export APP_VERSION');
     assert.ok(versionModule.VERSION, 'Must export VERSION');
-    assert.strictEqual(versionModule.APP_VERSION, 'v5.23.1');
-    assert.strictEqual(versionModule.VERSION, '5.23.1');
+    assert.strictEqual(versionModule.APP_VERSION, 'v5.23.2');
+    assert.strictEqual(versionModule.VERSION, '5.23.2');
   });
 
   test('package.json is declared private and decoupled from version tracking', () => {
