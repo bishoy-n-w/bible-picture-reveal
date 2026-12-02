@@ -154,6 +154,16 @@ describe('2. Bilingual PICS_DATA Integrity Tests', () => {
       assert.ok(scene.hint && scene.hint.en && scene.hint.en.trim().length > 0, `Scene ${scene.id} must have English hint`);
     });
   });
+
+  test('All 50 scenes have subtle hints with strictly 1 or 2 words in both Arabic and English', () => {
+    window.PICS_DATA.forEach(scene => {
+      assert.ok(scene.hint && scene.hint.ar && scene.hint.en, `Scene ${scene.id} must have bilingual hint`);
+      const arWords = scene.hint.ar.trim().split(/\s+/).length;
+      const enWords = scene.hint.en.trim().split(/\s+/).length;
+      assert.ok(arWords >= 1 && arWords <= 2, `Scene ${scene.id} Arabic hint must be 1 or 2 words, got ${arWords}: "${scene.hint.ar}"`);
+      assert.ok(enWords >= 1 && enWords <= 2, `Scene ${scene.id} English hint must be 1 or 2 words, got ${enWords}: "${scene.hint.en}"`);
+    });
+  });
 });
 
 describe('3. Bilingual QUESTIONS_BANK Integrity Tests (300 Questions: Van Dyck & NKJV)', () => {
@@ -664,9 +674,9 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(css.includes('pointer-events: auto !important;'), 'Must enforce pointer-events: auto !important');
   });
 
-  test('Application version is updated to v5.23.0', () => {
+  test('Application version is updated to v5.23.1', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.23.0');
+    assert.strictEqual(window.APP_VERSION, 'v5.23.1');
   });
 });
 
@@ -1537,8 +1547,8 @@ describe('23. Sticky Tile Questions & Single Canonical Version Architecture Test
     const versionModule = require('../js/version.js');
     assert.ok(versionModule.APP_VERSION, 'Must export APP_VERSION');
     assert.ok(versionModule.VERSION, 'Must export VERSION');
-    assert.strictEqual(versionModule.APP_VERSION, 'v5.23.0');
-    assert.strictEqual(versionModule.VERSION, '5.23.0');
+    assert.strictEqual(versionModule.APP_VERSION, 'v5.23.1');
+    assert.strictEqual(versionModule.VERSION, '5.23.1');
   });
 
   test('package.json is declared private and decoupled from version tracking', () => {
