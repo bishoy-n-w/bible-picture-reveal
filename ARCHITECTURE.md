@@ -1,6 +1,6 @@
 # 🏛️ System Architecture & Engineering Specifications
 ## أسرار ألواح الهيكل | مسابقة كشف الصورة الكتابية (Temple Codex Edition)
-**Version:** 5.22.1  
+**Version:** 5.22.2  
 **Classification:** Offline-First Zero-Dependency Web Application (Single-Page Architecture)
 
 ---

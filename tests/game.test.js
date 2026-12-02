@@ -641,7 +641,7 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(css.includes('[dir="rtl"] .header-mini-popover'), 'Must define RTL anchoring rule');
     assert.ok(css.includes('left: 0;') && css.includes('right: auto;'), 'Must anchor left in RTL');
     assert.ok(css.includes('[dir="ltr"] .header-mini-popover'), 'Must define LTR anchoring rule');
-    assert.ok(css.includes('max-width: min(340px, calc(100vw - 24px))'), 'Must enforce responsive max-width clamp');
+    assert.ok(css.includes('max-width: min(420px, calc(100vw - 32px))'), 'Must enforce responsive max-width clamp');
   });
 
   test('index.html and css/style.css define standalone multi-select question difficulty popover', () => {
@@ -664,9 +664,9 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(css.includes('pointer-events: auto !important;'), 'Must enforce pointer-events: auto !important');
   });
 
-  test('Application version is updated to v5.22.1', () => {
+  test('Application version is updated to v5.22.2', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.22.1');
+    assert.strictEqual(window.APP_VERSION, 'v5.22.2');
   });
 });
 

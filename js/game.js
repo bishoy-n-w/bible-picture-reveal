@@ -380,8 +380,12 @@ class PictureRevealGame {
         this.timerDuration = val;
         if (this.dom.inputTimerSlider) this.dom.inputTimerSlider.value = val;
         if (this.dom.timerSliderVal) {
-          const sfx = window.i18n ? window.i18n.t('secondsSuffix') : 'ثانية';
-          this.dom.timerSliderVal.textContent = `${val} ${sfx}`;
+          if (window.i18n && window.i18n.isBilingual()) {
+            this.dom.timerSliderVal.textContent = `${val}s • ${val}ث`;
+          } else {
+            const sfx = window.i18n ? window.i18n.t('secondsSuffix') : 'ثانية';
+            this.dom.timerSliderVal.textContent = `${val} ${sfx}`;
+          }
         }
       }
       localStorage.setItem('picture_reveal_timer_duration', this.timerDuration);
@@ -833,7 +837,7 @@ class PictureRevealGame {
     if (this.dom.diffKeystoneBadge) {
       const maxLevel = active.length > 0 ? Math.max(...active) : 3;
       const stars = '✦'.repeat(maxLevel);
-      const nameKey = maxLevel === 1 ? 'diffEasy' : (maxLevel === 2 ? 'diffMedium' : 'diffHard');
+      const nameKey = maxLevel === 1 ? 'diffLevel1' : (maxLevel === 2 ? 'diffLevel2' : 'diffLevel3');
       const name = window.i18n ? window.i18n.t(nameKey) : '';
       this.dom.diffKeystoneBadge.textContent = `${stars} ${name}`;
     }

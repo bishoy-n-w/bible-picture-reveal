@@ -80,7 +80,7 @@ class I18nEngine {
         diffLevel1: "سهل",
         diffLevel2: "متوسط",
         diffLevel3: "صعب",
-        diffSelectorLabel: "صعوبة الأسئلة:",
+        diffSelectorLabel: "الصعوبة:",
         diffModeAll: "الكل (3-3-3)",
         diffMode1: "مستوى 1",
         diffMode2: "مستوى 2",
@@ -91,8 +91,8 @@ class I18nEngine {
         keystoneCenterNotice: "🏛️ المركز:",
         diffSelectAll: "تفعيل الكل (3-3-3)",
         langSelectorTitle: "اللغة:",
-        volumeLabel: "مستوى الصوت:",
-        timerSettingLabel: "وقت السؤال:",
+        volumeLabel: "الصوت:",
+        timerSettingLabel: "الوقت:",
         timerInfinite: "بدون وقت (∞)",
         arabicLang: "العربية",
         englishLang: "English",
@@ -152,7 +152,7 @@ class I18nEngine {
         diffLevel1: "Easy",
         diffLevel2: "Medium",
         diffLevel3: "Hard",
-        diffSelectorLabel: "Question Level:",
+        diffSelectorLabel: "Level:",
         diffModeAll: "All (3-3-3)",
         diffMode1: "Level 1",
         diffMode2: "Level 2",
@@ -163,6 +163,9 @@ class I18nEngine {
         keystoneCenterNotice: "🏛️ Center:",
         diffSelectAll: "Enable All (3-3-3)",
         langSelectorTitle: "Language:",
+        volumeLabel: "Volume:",
+        timerSettingLabel: "Timer:",
+        timerInfinite: "Unlimited (∞)",
         arabicLang: "Arabic (العربية)",
         englishLang: "English",
         bothLang: "Bilingual (كلاهما)"
@@ -279,16 +282,19 @@ class I18nEngine {
       if (key === 'diffLevel1') return 'سهل • Easy';
       if (key === 'diffLevel2') return 'متوسط • Medium';
       if (key === 'diffLevel3') return 'صعب • Hard';
-      if (key === 'diffSelectorLabel') return 'صعوبة الأسئلة • Question Level:';
+      if (key === 'diffSelectorLabel') return 'الصعوبة • Level:';
+      if (key === 'timerSettingLabel') return 'الوقت • Timer:';
+      if (key === 'volumeLabel') return 'الصوت • Volume:';
       if (key === 'diffModeAll') return 'الكل • All (3-3-3)';
       if (key === 'diffMode1') return 'مستوى 1 • Level 1';
       if (key === 'diffMode2') return 'مستوى 2 • Level 2';
       if (key === 'diffMode3') return 'مستوى 3 • Level 3';
-      if (key === 'diffLevel1Short') return 'مستوى 1 • Level 1';
-      if (key === 'diffLevel2Short') return 'مستوى 2 • Level 2';
-      if (key === 'diffLevel3Short') return 'مستوى 3 • Level 3';
+      if (key === 'diffLevel1Short') return '1 ✦';
+      if (key === 'diffLevel2Short') return '2 ✦✦';
+      if (key === 'diffLevel3Short') return '3 ✦✦✦';
       if (key === 'keystoneCenterNotice') return '🏛️ المركز • Center:';
       if (key === 'diffSelectAll') return 'تفعيل الكل • Enable All';
+      if (key === 'secondsSuffix') return 'ث • s';
       if (key === 'sceneHardness') return 'الصعوبة • Difficulty:';
       if (key === 'returnHome') return 'الرئيسية • Home 🏠';
       if (key === 'winImageBadge') return '<span class="badge-ar" dir="rtl">المشهد المكتمل</span> • <span class="badge-en" dir="ltr">Completed Scene</span>';
