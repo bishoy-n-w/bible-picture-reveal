@@ -35,6 +35,11 @@ class PictureRevealGame {
     this.currentQuestionEliminated = new Set();
     this.isClueActive = false;
 
+    // Sticky Question per Tile (Preserves question & lifelines across modal dismissals until round is over)
+    this.tileQuestions = {};
+    this.tileShuffledOptions = {};
+    this.tileEliminatedOptions = {};
+
     // Integrated Question Timer (Adjustable via slider)
     this.timerDuration = parseInt(localStorage.getItem('picture_reveal_timer_duration'), 10) || 60;
     this.timerRemaining = this.timerDuration;
@@ -917,9 +922,12 @@ class PictureRevealGame {
     this.dom.questionScreen.classList.remove('active');
     if (this.dom.btnRestoreWinCard) this.dom.btnRestoreWinCard.classList.remove('active');
 
-    // Reset lifelines quota for new round
+    // Reset lifelines quota and sticky tile questions for new round
     this.lifelines = { eliminateRemaining: 2, swapRemaining: 2 };
     this.currentQuestionEliminated.clear();
+    this.tileQuestions = {};
+    this.tileShuffledOptions = {};
+    this.tileEliminatedOptions = {};
     this.updateLifelineBadges();
     this.hideSceneClue();
 
@@ -978,6 +986,9 @@ class PictureRevealGame {
     this.hideSceneClue();
 
     // Fresh randomized allocation on reset
+    this.tileQuestions = {};
+    this.tileShuffledOptions = {};
+    this.tileEliminatedOptions = {};
     this.difficultyMap = this.generateRandomDifficultyMap();
     this.renderGrid();
   }
@@ -1168,7 +1179,31 @@ class PictureRevealGame {
 
     this.activeTileIndex = index;
     const diff = this.difficultyMap[index];
-    this.activeQuestion = this.getNextQuestionFromPool(diff);
+
+    // Sticky Tile Question Binding:
+    // If this tile was opened previously in this round, reuse its exact question & shuffled options.
+    // Otherwise, draw fresh from pool and record for the remainder of this round.
+    let question;
+    let shuffledOptions;
+    if (this.tileQuestions[index]) {
+      question = this.tileQuestions[index];
+      shuffledOptions = this.tileShuffledOptions[index];
+    } else {
+      question = this.getNextQuestionFromPool(diff);
+      const optionsWithMeta = question.options.ar.map((textAr, idx) => ({
+        ar: textAr,
+        en: (question.options.en && question.options.en[idx]) || textAr,
+        isCorrect: idx === question.correctIndex
+      }));
+      shuffledOptions = this.shuffleArray(optionsWithMeta);
+
+      this.tileQuestions[index] = question;
+      this.tileShuffledOptions[index] = shuffledOptions;
+      this.tileEliminatedOptions[index] = new Set();
+    }
+
+    this.activeQuestion = question;
+    this.activeShuffledOptions = shuffledOptions;
 
     if (window.soundEngine) window.soundEngine.playStoneSlam();
     this.showQuestionAltar(this.activeQuestion, index, diff);
@@ -1183,21 +1218,37 @@ class PictureRevealGame {
     this.activeQuestion = question;
     this.pendingOutcome = null;
 
-    // Reset single-question elimination state and refresh badges
-    this.currentQuestionEliminated = new Set();
+    // Restore single-question elimination state from sticky cache
+    this.currentQuestionEliminated = new Set(this.tileEliminatedOptions[tileIndex] || []);
     this.updateLifelineBadges();
     if (this.dom.btnLifelineEliminate) this.dom.btnLifelineEliminate.style.pointerEvents = 'auto';
     if (this.dom.btnLifelineSwap) this.dom.btnLifelineSwap.style.pointerEvents = 'auto';
 
-    // Build shuffled options array preserving bilingual references
-    const optionsWithMeta = question.options.ar.map((textAr, idx) => ({
-      ar: textAr,
-      en: (question.options.en && question.options.en[idx]) || textAr,
-      isCorrect: idx === question.correctIndex
-    }));
-    this.activeShuffledOptions = this.shuffleArray(optionsWithMeta);
+    // If options were already saved for this tile, reuse them; otherwise build
+    if (this.tileShuffledOptions[tileIndex]) {
+      this.activeShuffledOptions = this.tileShuffledOptions[tileIndex];
+    } else {
+      const optionsWithMeta = question.options.ar.map((textAr, idx) => ({
+        ar: textAr,
+        en: (question.options.en && question.options.en[idx]) || textAr,
+        isCorrect: idx === question.correctIndex
+      }));
+      this.activeShuffledOptions = this.shuffleArray(optionsWithMeta);
+      this.tileShuffledOptions[tileIndex] = this.activeShuffledOptions;
+    }
 
     this.reRenderActiveQuestionScreen();
+
+    // Re-apply visual elimination on any previously eliminated options for this tile
+    if (this.currentQuestionEliminated && this.currentQuestionEliminated.size > 0 && this.dom.altarOptionButtons) {
+      this.currentQuestionEliminated.forEach(shuffledIdx => {
+        const btn = this.dom.altarOptionButtons[shuffledIdx];
+        if (btn) {
+          btn.classList.add('eliminated');
+          btn.style.pointerEvents = 'none';
+        }
+      });
+    }
 
     if (this.dom.questionScreen) {
       this.dom.questionScreen.classList.add('active');
@@ -1428,6 +1479,9 @@ class PictureRevealGame {
     // Pick one wrong option randomly
     const targetIdx = wrongIndices[Math.floor(Math.random() * wrongIndices.length)];
     this.currentQuestionEliminated.add(targetIdx);
+    if (this.activeTileIndex !== null) {
+      this.tileEliminatedOptions[this.activeTileIndex] = new Set(this.currentQuestionEliminated);
+    }
 
     const optionBtns = this.dom.optionsGrid ? this.dom.optionsGrid.querySelectorAll('.altar-option-btn') : [];
     if (optionBtns[targetIdx]) {
@@ -1461,6 +1515,11 @@ class PictureRevealGame {
       isCorrect: idx === newQ.correctIndex
     }));
     this.activeShuffledOptions = this.shuffleArray(optionsWithMeta);
+
+    // Update sticky tile cache with newly swapped question and clear its eliminations
+    this.tileQuestions[this.activeTileIndex] = newQ;
+    this.tileShuffledOptions[this.activeTileIndex] = this.activeShuffledOptions;
+    this.tileEliminatedOptions[this.activeTileIndex] = new Set();
 
     this.reRenderActiveQuestionScreen();
 

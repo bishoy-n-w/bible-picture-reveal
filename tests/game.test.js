@@ -664,9 +664,9 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(css.includes('pointer-events: auto !important;'), 'Must enforce pointer-events: auto !important');
   });
 
-  test('Application version is updated to v5.22.2', () => {
+  test('Application version is updated to v5.23.0', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.22.2');
+    assert.strictEqual(window.APP_VERSION, 'v5.23.0');
   });
 });
 
@@ -1478,5 +1478,148 @@ describe('22. Question Lifelines & On-Demand Scripture Clues Tests', () => {
     assert.strictEqual(window.i18n.strings.en.diffLevel1, 'Easy');
     assert.strictEqual(window.i18n.strings.en.diffLevel2, 'Medium');
     assert.strictEqual(window.i18n.strings.en.diffLevel3, 'Hard');
+  });
+});
+
+describe('23. Sticky Tile Questions & Single Canonical Version Architecture Tests', () => {
+  function makeMockGameForSticky() {
+    const game = new global.PictureRevealGame();
+    game.picsBank = window.PICS_DATA;
+    game.questionsBank = window.QUESTIONS_BANK;
+    game.currentImage = window.PICS_DATA[0];
+    game.dom = {
+      questionScreen: { classList: { add: () => {}, remove: () => {} } },
+      qscreenContainer: { classList: { add: () => {}, remove: () => {} } },
+      optionsGrid: {
+        children: [],
+        innerHTML: '',
+        querySelectorAll: () => [
+          { classList: { add: () => {} }, style: {} },
+          { classList: { add: () => {} }, style: {} },
+          { classList: { add: () => {} }, style: {} },
+          { classList: { add: () => {} }, style: {} }
+        ],
+        appendChild: () => {}
+      },
+      questionText: { classList: { add: () => {}, remove: () => {} }, innerHTML: '' },
+      altarTimerBadge: { classList: { add: () => {}, remove: () => {}, toggle: () => {} } },
+      timerText: { textContent: '' },
+      modalDiffStars: { textContent: '', className: '' },
+      modalDiffTag: { textContent: '', className: '' },
+      modalTileIndicator: { textContent: '' },
+      answerRevelationCard: { classList: { remove: () => {} } },
+      btnLifelineEliminate: { classList: { toggle: () => {} }, style: {} },
+      btnLifelineSwap: { classList: { toggle: () => {} }, style: {} },
+      lifelineEliminateCount: { textContent: '' },
+      lifelineSwapCount: { textContent: '' },
+      sceneClueBanner: { classList: { add: () => {}, remove: () => {} } },
+      sceneClueText: { innerHTML: '' },
+      btnToggleClue: { classList: { add: () => {}, remove: () => {} } },
+      winSceneStars: { textContent: '' },
+      peekDifficulty: { textContent: '' },
+      peekClue: { textContent: '' },
+      winOverlay: { classList: { remove: () => {} } },
+      btnRestoreWinCard: { classList: { remove: () => {} } },
+      roundDisplay: { textContent: '' },
+      remainingDisplay: { textContent: '' },
+      sceneDiffStars: { textContent: '', title: '' },
+      peekAnswer: { innerHTML: '' },
+      peekRef: { innerHTML: '' },
+      selectScene: { value: '' },
+      gridLayer: { innerHTML: '', appendChild: () => {} },
+      bgImage: null,
+      fallbackCanvas: null
+    };
+    return game;
+  }
+
+  test('js/version.js is the single canonical version source and exports both browser and Node formats', () => {
+    const versionModule = require('../js/version.js');
+    assert.ok(versionModule.APP_VERSION, 'Must export APP_VERSION');
+    assert.ok(versionModule.VERSION, 'Must export VERSION');
+    assert.strictEqual(versionModule.APP_VERSION, 'v5.23.0');
+    assert.strictEqual(versionModule.VERSION, '5.23.0');
+  });
+
+  test('package.json is declared private and decoupled from version tracking', () => {
+    const pkg = JSON.parse(fs.readFileSync('package.json', 'utf8'));
+    assert.strictEqual(pkg.private, true, 'package.json must be private: true');
+  });
+
+  test('Sticky Tile Question: Opening a tile, closing without answering, and reopening returns identical question and options', () => {
+    const game = makeMockGameForSticky();
+
+    // Click Tile 3
+    game.handleTileClick(3);
+    const initialQuestionId = game.activeQuestion.id;
+    const initialOptionsOrder = game.activeShuffledOptions.map(o => o.ar);
+
+    assert.ok(initialQuestionId, 'Tile 3 must have drawn a question');
+    assert.strictEqual(game.tileQuestions[3].id, initialQuestionId);
+
+    // Contestant presses Escape / closes without answering
+    game.closeQuestionAltar();
+
+    // Contestant clicks Tile 3 again later in the round
+    game.handleTileClick(3);
+
+    assert.strictEqual(game.activeQuestion.id, initialQuestionId, 'Must return the identical sticky question');
+    const reopenedOptionsOrder = game.activeShuffledOptions.map(o => o.ar);
+    assert.deepStrictEqual(reopenedOptionsOrder, initialOptionsOrder, 'Must preserve identical option shuffling order');
+  });
+
+  test('Sticky Tile Question: Preserves eliminated options when reopening tile', () => {
+    const game = makeMockGameForSticky();
+
+    // Click Tile 1
+    game.handleTileClick(1);
+    assert.strictEqual(game.currentQuestionEliminated.size, 0);
+
+    // Contestant uses 50:50 Lifeline
+    game.eliminateWrongOption();
+    assert.strictEqual(game.currentQuestionEliminated.size, 1);
+    const eliminatedIndices = Array.from(game.currentQuestionEliminated);
+
+    // Close modal
+    game.closeQuestionAltar();
+
+    // Reopen Tile 1
+    game.handleTileClick(1);
+    assert.strictEqual(game.currentQuestionEliminated.size, 1, 'Must restore eliminated option state');
+    assert.deepStrictEqual(Array.from(game.currentQuestionEliminated), eliminatedIndices, 'Must restore exact eliminated index');
+  });
+
+  test('Sticky Tile Question: Swapping a question updates the sticky cache for that tile', () => {
+    const game = makeMockGameForSticky();
+
+    // Click Tile 2
+    game.handleTileClick(2);
+    const firstQId = game.activeQuestion.id;
+
+    // Contestant swaps question
+    game.swapActiveQuestion();
+    const swappedQId = game.activeQuestion.id;
+
+    // Verify sticky cache updated
+    assert.strictEqual(game.tileQuestions[2].id, swappedQId);
+
+    // Close and reopen Tile 2
+    game.closeQuestionAltar();
+    game.handleTileClick(2);
+
+    assert.strictEqual(game.activeQuestion.id, swappedQId, 'Reopening must show the swapped question, not original');
+  });
+
+  test('Sticky Tile Question: Starting a new round or resetting grid clears the sticky cache', () => {
+    const game = makeMockGameForSticky();
+
+    game.handleTileClick(0);
+    assert.ok(game.tileQuestions[0], 'Sticky question for tile 0 must exist');
+
+    // Reset grid
+    game.resetCurrentGrid();
+    assert.deepStrictEqual(game.tileQuestions, {}, 'resetCurrentGrid must clear all sticky tile questions');
+    assert.deepStrictEqual(game.tileShuffledOptions, {}, 'resetCurrentGrid must clear sticky shuffled options');
+    assert.deepStrictEqual(game.tileEliminatedOptions, {}, 'resetCurrentGrid must clear sticky eliminated options');
   });
 });
