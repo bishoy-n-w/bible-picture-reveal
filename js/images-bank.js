@@ -22,7 +22,7 @@ window.PICS_DATA = [
       "en": "And he said to his lad, 'Run, find now the arrows which I shoot.' As the lad ran, he shot an arrow beyond him."
     },
     "prompt": "Epic cinematic wide shot, a young boy running in a dry ancient field to pick up scattered wooden arrows, in the distant blurred background a blond nice looking man is hiding behind a massive far rock, moody overcast sky, biblical historical setting, highly detailed, 8k --ar 16:9",
-    "difficulty": 3,
+    "difficulty": 2,
     "hint": {
       "ar": "عهد ومحبة",
       "en": "Secret Covenant"
@@ -132,7 +132,7 @@ window.PICS_DATA = [
       "en": "When he came to the citadel, he took them from their hand, and stored them away in the house; then he let the men go, and they departed."
     },
     "prompt": "Suspenseful cinematic shot, an ancient servant secretly hiding two heavy silver bags and luxurious garments inside a dark mudbrick house, through a small window a majestic horse chariot is seen departing in the distance, moody lighting --ar 16:9",
-    "difficulty": 2,
+    "difficulty": 3,
     "hint": {
       "ar": "طمع خفي",
       "en": "Hidden Greed"
@@ -264,7 +264,7 @@ window.PICS_DATA = [
       "en": "In the same hour the fingers of a man's hand appeared and wrote opposite the lampstand on the plaster of the wall of the king's palace; and the king saw the part of the hand that wrote."
     },
     "prompt": "Opulent Babylonian banquet table filled with sacred golden vessels being poured with red wine, deep shadows, in the background a glowing disembodied hand casts a sharp shadow while writing strange letters on a plaster wall, epic historical --ar 16:9",
-    "difficulty": 1,
+    "difficulty": 2,
     "hint": {
       "ar": "سطور جدارية",
       "en": "Mysterious Script"
@@ -286,7 +286,7 @@ window.PICS_DATA = [
       "en": "Then he left the linen cloth and fled from them naked."
     },
     "prompt": "Nighttime action shot in an ancient olive grove, a Roman soldier gripping an empty white linen cloth with a confused expression, in the deep dark background a young man is fleeing into the shadows, torchlight illumination, dramatic --ar 16:9",
-    "difficulty": 2,
+    "difficulty": 1,
     "hint": {
       "ar": "هروب مفاجئ",
       "en": "Hasty Escape"
@@ -330,7 +330,7 @@ window.PICS_DATA = [
       "en": "Now Rachel had taken the household idols, put them in the camel's saddle, and sat on them. And Laban searched all the tent but did not find them."
     },
     "prompt": "Tense historical interior of a nomadic tent, a serene woman sitting firmly on a large camel saddle placed on the rug, in the background an angry old man is frantically searching through wooden chests and pottery, dim lighting --ar 16:9",
-    "difficulty": 2,
+    "difficulty": 3,
     "hint": {
       "ar": "خيمة وهودج",
       "en": "Camel Saddle"
@@ -396,7 +396,7 @@ window.PICS_DATA = [
       "en": "So the man of God said, 'Where did it fall?' And he showed him the place. So he cut off a stick, and threw it in there; and he made the iron float."
     },
     "prompt": "Surreal cinematic close up on the murky surface of an ancient river, a heavy iron axe head is miraculously floating on top of the water right next to a small wooden stick, realistic water reflections, mystical mood --ar 16:9",
-    "difficulty": 1,
+    "difficulty": 2,
     "hint": {
       "ar": "فوق النهر",
       "en": "River Wonder"
@@ -463,7 +463,7 @@ window.PICS_DATA = [
     },
     "prompt": "Macro cinematic shot, a freshly baked flatbread cake smoking lightly on dark charcoal-heated river stones (radaph), an ancient terracotta water jug with cool condensation drops beside it on desert sand, blurred background showing a tired prophet sleeping beneath a solitary thin broom bush under a harsh desert sky, ultra-detailed textures, 8k --ar 16:9",
     "prompt_ar": "لقطة سينمائية مقربة، قرص خبز مسطح ساخن ينبعث منه بخار خفيف فوق حجارة سوداء محماة بالجمر (رضف)، وبجواره إبريق ماء فخاري قديم عليه قطرات ندى على رمال الصحراء، وفي الخلفية الضبابية يظهر نبي متعب نائم تحت شجيرة رتيمة وحيدة تحت سماء صحراوية قاحلة، تفاصيل فائقة الواقعية --ar 16:9",
-    "difficulty": 2,
+    "difficulty": 3,
     "hint": {
       "ar": "ظل الشجرة",
       "en": "Desert Shade"
@@ -578,7 +578,7 @@ window.PICS_DATA = [
     },
     "prompt": "Close-up shot of two sturdy milk cows pulling an unpainted fresh wooden cart with a new yoke across a dusty ancient highway, swollen udders showing they are nursing mothers, eyes looking forward resolutely while lowing, distant golden wheat harvest fields of Beth Shemesh in sunny morning lighting, photorealistic --ar 16:9",
     "prompt_ar": "لقطة مقربة لبقرتين حلوبتين تجران عربة خشبية جديدة بنير خشبي خام عبر طريق قديم غبراء، أثداؤهما ممتلئة بالحليب كأمهات مرضعات، وعيونهما تنظران للأمام بثبات وهما تخوران، وفي الأفق البعيد حقول حصاد حنطة ذهبية في بيت شمس تحت شمس الصباح --ar 16:9",
-    "difficulty": 2,
+    "difficulty": 3,
     "hint": {
       "ar": "طريق مستقيم",
       "en": "Straight Path"
@@ -601,7 +601,7 @@ window.PICS_DATA = [
     },
     "prompt": "A cinematic, dramatic historical shot capturing the treatment of a sick Judean king (Hezekiah) lying on a luxurious couch in a dimly lit, ancient palace chamber. The king, pale and visibly weak with a dark beard, lies on his side, his royal robes partly pulled down to reveal his shoulder, which is afflicted with multiple swollen, inflamed boils. A servant in simple, rustic attire is carefully and gently pressing a dark, dense, compressed poultice of dried figs (lumpy and textured with seeds) onto one of the angry boils on the king's shoulder. In the foreground, a rough wooden table holds natural linen bandage rolls, frayed at the edges, alongside a small earthenware bowl with more fig paste and a wooden spatula. The background shows the ornate interior of a palace in Jerusalem—stone walls, decorative tapestries, pottery, and flickering oil lamps casting warm, dramatic shadows. Soft, natural daylight filters through a distant window, catching dust motes in the air. The composition focuses on the servant's hand administering the treatment to the suffering king, emphasizing the texture of the medicinal fig lump, the skin, and the opulent yet somber atmosphere of the royal sickroom. Shot with natural film grain, 16:9 aspect ratio.",
     "prompt_ar": "لقطة سينمائية وتاريخية درامية توثق علاج ملك يهوذا المريض (حزقيا) وهو مستلقٍ على أريكة فاخرة داخل حجرة قصر قديم خافتة الإضاءة. الملك، الذي يبدو شاحباً وواهناً بلحية داكنة، يستلقي على جنبه، مع إزاحة جزء من رداءه الملكي الفاخر لإظهار كتفه المصاب بدمامل (بثور) متعددة، ملتهبة ومنتفخة. يظهر خادم يرتدي ثياباً بسيطة وتقليدية وهو يضغط بعناية ولطف بضمادة (لبخة) داكنة، متكتلة ومكبوسة من التين المجفف (الظاهر بوضوح بأليافه وبذوره) على أحد هذه الدمامل الملتهبة على كتف الملك. في مقدمة الصورة، تظهر طاولة خشبية خشنة عليها لفائف من ضمادات الكتان الطبيعي (ذات الأطراف المنسلة)، وبجوارها وعاء فخاري صغير يحتوي على بقية معجون التين مع ملعقة خشبية. في الخلفية، تظهر تفاصيل داخلية مزخرفة لقصر في القدس—جدران حجرية، سجاد وبسط جدارية مزينة، أوانٍ فخارية، ومصابيح زيتية متوهجة تضفي ظلالاً دافئة ومؤثرة. يتسلل ضوء النهار الطبيعي الخافت من نافذة بعيدة، ليبرز ذرات الغبار المتطايرة في الهواء. التركيز البصري يقع على يد الخادم وهو يضع العلاج على الملك المتألم، مع إبراز تفاصيل لبخة التين الطبية، والبشرة، والأجواء الملكية الكئيبة والمهيبة في آن واحد. لقطة ذات مظهر سينمائي طبيعي (طبيعية وواقعية جداً)، بأبعاد 16:9.",
-    "difficulty": 2,
+    "difficulty": 3,
     "hint": {
       "ar": "دواء طبيعي",
       "en": "Sweet Poultice"
@@ -693,7 +693,7 @@ window.PICS_DATA = [
     },
     "prompt": "Macro still-life on an ancient limestone wayside rock: an engraved cylinder stone signet seal threaded through a twisted blue-dyed linen neck cord, resting alongside a distinctively carved olivewood shepherd's walking staff, blurred background of a veiled woman standing at a desert crossroad at sunset, 8k --ar 16:9",
     "prompt_ar": "لقطة طبيعة صامتة مقربة على صخرة جيرية بجانب الطريق: خاتم ختم أسطواني منقوش يمر به خيط كتان أزرق مجدول، يستقر بجانب عصا رعي خشبية منقوشة بعناية من خشب الزيتون، وفي الخلفية الضبابية امرأة محجبة تقف عند مفترق طرق صحراوي وقت الغروب --ar 16:9",
-    "difficulty": 3,
+    "difficulty": 2,
     "hint": {
       "ar": "رهن الأمانة",
       "en": "Roadside Pledge"
@@ -762,7 +762,7 @@ window.PICS_DATA = [
     },
     "prompt": "Macro low-angle view of an ancient dark stone temple floor dusted with a smooth, undisturbed layer of pale wood ash; two distinct sets of bare footprints (one adult man, one small child) are pressed deeply into the ash, leading mysteriously toward the dark shadow behind a massive stone column base, no idols visible, dramatic low raking light --ar 16:9",
     "prompt_ar": "لقطة ماكرو من زاوية منخفضة لأرضية معبد حجري داكن مكسوة بطبقة ناعمة من رماد الخشب الأبيض؛ تظهر فيها بوضوح طبعتان لقدمين حافيتين (رجل بالغ وطفل صغير) غائرتان في الرماد وتتجهان بغموض نحو الظل خلف قاعدة عمود حجري ضخم، دون ظهور أصنام، إضاءة جانبية درامية --ar 16:9",
-    "difficulty": 3,
+    "difficulty": 2,
     "hint": {
       "ar": "رماد مكشوف",
       "en": "Telltale Dust"
@@ -1015,7 +1015,7 @@ window.PICS_DATA = [
     },
     "prompt": "Overhead macro perspective into the dark mouth of an unglazed earthenware water pitcher: a fiercely burning oil rag torch flickers in its belly casting warm orange light trapped inside the clay walls, next to the pitcher an ancient curved ram's horn trumpet resting on mountain rocks, night silhouettes of warriors on a ridge overlooking a vast sleeping enemy camp --ar 16:9",
     "prompt_ar": "منظور ماكرو علوي ينظر داخل فوهة جرة فخارية غير مزججة: مشعل قماشي مشبع بالزيت يشتعل في قعرها عاكساً ضوءاً برتقالياً دافئاً محبوساً داخل جدران الفخار، وبجانب الجرة بوق شوفار ملتف من قرن كبش يستقر على صخور الجبل ليلاً، وظلال محاربين يطلون على معسكر نائم --ar 16:9",
-    "difficulty": 1,
+    "difficulty": 2,
     "hint": {
       "ar": "نور خفي",
       "en": "Hidden Light"
