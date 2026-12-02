@@ -657,9 +657,16 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(css.includes('.diff-level-toggle-btn'), 'css must define diff-level-toggle-btn');
   });
 
-  test('Application version is updated to v5.22.0', () => {
+  test('header-mini-popover active and hover states enforce opacity: 1 and pointer-events: auto', () => {
+    const css = fs.readFileSync('css/style.css', 'utf8');
+    assert.ok(css.includes('.header-popover-wrapper.active .header-mini-popover'), 'Must define active popover rule');
+    assert.ok(css.includes('opacity: 1 !important;'), 'Must enforce opacity: 1 !important');
+    assert.ok(css.includes('pointer-events: auto !important;'), 'Must enforce pointer-events: auto !important');
+  });
+
+  test('Application version is updated to v5.22.1', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.22.0');
+    assert.strictEqual(window.APP_VERSION, 'v5.22.1');
   });
 });
 

@@ -1117,6 +1117,9 @@ body.english-only-mode {
 .header-mini-popover {
   position: absolute;
   top: calc(100% + 6px);
+  left: 0;
+  right: auto;
+  transform: translateY(-4px);
   background: rgba(14, 20, 32, 0.98);
   border: 1.5px solid var(--gold-bright);
   border-radius: var(--radius-md);
@@ -1140,19 +1143,26 @@ body.english-only-mode {
   right: auto;
   transform: translateY(-4px);
 }
-[dir="rtl"] .header-popover-wrapper:hover .header-mini-popover,
-[dir="rtl"] .header-popover-wrapper.active .header-mini-popover {
-  transform: translateY(0);
-}
 
 [dir="ltr"] .header-mini-popover {
   right: 0;
   left: auto;
   transform: translateY(-4px);
 }
-[dir="ltr"] .header-popover-wrapper:hover .header-mini-popover,
-[dir="ltr"] .header-popover-wrapper.active .header-mini-popover {
-  transform: translateY(0);
+
+/* Hover and active states: make popovers completely visible and interactive */
+@media (hover: hover) and (pointer: fine) {
+  .header-popover-wrapper:hover .header-mini-popover {
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    transform: translateY(0) !important;
+  }
+}
+
+.header-popover-wrapper.active .header-mini-popover {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  transform: translateY(0) !important;
 }
 
 /* Invisible hit bridge so mouse can travel smoothly across the gap without losing hover */

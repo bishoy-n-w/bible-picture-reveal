@@ -2,6 +2,19 @@
 
 جميع التغييرات الموثقة لمشروع لعبة كشف الصورة الكتابية.
 
+## [5.22.1] - 2026-11-30 (Fix Header Popovers Visibility & Restore Interactive State)
+### تم إصلاحه (Fixed):
+- **معالجة عدم ظهور نوافذ الترويسة المنبثقة (Header Popovers Visibility Fix):**
+  - حل مشكلة عدم ظهور النوافذ المنبثقة من أزرار الترويسة (`#timer-popover`, `#diff-popover`, `#volume-popover`) عند النقر أو التحويم.
+  - السبب الجذري: غياب قاعدتي `opacity: 1 !important` و `pointer-events: auto !important` في قواعد التحويم والتفعيل النشط لـ `.header-mini-popover`.
+  - تم إلزام النوافذ بقواعد الظهور والتفاعل الكامل مع استمرار الارتكاز الاتجاهي الذكي ومحاذاة الشاشة.
+- **التوثيق واختبارات الجودة:**
+  - إضافة اختبار مؤتمت في Suite 9 للتحقق برمجياً من فرض `opacity: 1` و `pointer-events: auto` على النوافذ المنبثقة النشطة.
+  - اجتياز **114 / 114** اختباراً بنسبة 100%.
+  - ترقية الإصدار إلى **`v5.22.1`** في كافة ملفات المشروع.
+
+---
+
 ## [5.22.0] - 2026-11-30 (Direction-Aware Popover Anchoring & Standalone Multi-Select Difficulty Engine)
 ### ميزات وتطويرات كبرى (Major Features & Enhancements):
 - **معالجة خروج النوافذ المنبثقة عن حدود الشاشة (Direction-Aware Popover Boundary Anchoring):**
