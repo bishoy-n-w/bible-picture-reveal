@@ -121,9 +121,9 @@ describe('1. Multilingual i18n Engine Tests', () => {
     const savedMode = window.i18n.activeLanguages;
     window.i18n.activeLanguages = ['ar', 'en'];
     const viewBoard = window.i18n.t('viewBoard');
-    assert.ok(viewBoard.includes('عرض اللوحة') && viewBoard.includes('View Board'));
+    assert.ok(viewBoard.includes('اللوحة') && viewBoard.includes('Board'));
     const restore = window.i18n.t('restoreWinCard');
-    assert.ok(restore.includes('بطاقة الآية') && restore.includes('Scripture'));
+    assert.ok(restore.includes('الآية') && restore.includes('Scripture'));
     const badge = window.i18n.t('winImageBadge');
     assert.ok(badge.includes('المشهد المكتمل') && badge.includes('Completed Scene'));
     const verse = window.i18n.formatVerse({ ar: 'آية', en: 'verse' });
@@ -548,9 +548,9 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(btnPeekMatch[1].includes('flex-shrink: 0 !important'), '.mod-btn-icon must have flex-shrink: 0 !important');
   });
 
-  test('Application version is updated to v5.20.0', () => {
+  test('Application version is updated to v5.20.1', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.20.0');
+    assert.strictEqual(window.APP_VERSION, 'v5.20.1');
   });
 });
 
@@ -1327,5 +1327,39 @@ describe('22. Question Lifelines & On-Demand Scripture Clues Tests', () => {
 
     game.hideSceneClue();
     assert.strictEqual(game.isClueActive, false);
+  });
+
+  test('populateSceneSelector includes difficulty stars for all options', () => {
+    const game = makeMockGame();
+    game.picsBank = window.PICS_DATA;
+    const mockSelect = {
+      innerHTML: '',
+      value: '',
+      options: [],
+      appendChild: function(opt) { this.options.push(opt); }
+    };
+    game.dom.selectScene = mockSelect;
+    game.populateSceneSelector();
+
+    assert.strictEqual(mockSelect.options.length, 50);
+    mockSelect.options.forEach(opt => {
+      assert.ok(opt.textContent.includes('⭐'), `Option ${opt.value} must include difficulty stars`);
+    });
+  });
+
+  test('lifeline-btn.dimmed enforces persistent dimming on hover and active in css/style.css', () => {
+    const css = fs.readFileSync('css/style.css', 'utf8');
+    assert.ok(css.includes('.lifeline-btn.dimmed:hover'), 'CSS must define .lifeline-btn.dimmed:hover rule');
+    assert.ok(css.includes('opacity: 0.35 !important;'), 'CSS must enforce opacity: 0.35 !important on dimmed lifelines');
+    assert.ok(css.includes('filter: grayscale(0.8) !important;'), 'CSS must enforce grayscale on dimmed lifelines');
+  });
+
+  test('hardness levels use strictly 1 word in Arabic and English', () => {
+    assert.strictEqual(window.i18n.strings.ar.diffLevel1, 'سهل');
+    assert.strictEqual(window.i18n.strings.ar.diffLevel2, 'متوسط');
+    assert.strictEqual(window.i18n.strings.ar.diffLevel3, 'صعب');
+    assert.strictEqual(window.i18n.strings.en.diffLevel1, 'Easy');
+    assert.strictEqual(window.i18n.strings.en.diffLevel2, 'Medium');
+    assert.strictEqual(window.i18n.strings.en.diffLevel3, 'Hard');
   });
 });

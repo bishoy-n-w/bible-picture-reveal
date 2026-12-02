@@ -184,18 +184,20 @@ class PictureRevealGame {
     this.dom.confettiCanvas = document.getElementById('confetti-canvas');
   }
 
-  // Populate Dropdown with Numbers Only (Anti-Spoiler)
+  // Populate Dropdown with Numbers & Difficulty Stars
   populateSceneSelector() {
     if (!this.dom.selectScene) return;
-    const prefix = window.i18n ? window.i18n.t('sceneItemPrefix') : 'صورة رقم';
-    const chooseTxt = window.i18n ? window.i18n.t('chooseScene') : '-- اختر صورة (1-20) --';
+    const prefix = window.i18n ? window.i18n.t('sceneItemPrefix') : 'صورة';
+    const chooseTxt = window.i18n ? window.i18n.t('chooseScene') : '-- صورة --';
     const currentVal = this.dom.selectScene.value;
 
     this.dom.selectScene.innerHTML = `<option value="">${chooseTxt}</option>`;
     for (let i = 1; i <= this.picsBank.length; i++) {
+      const scene = this.picsBank.find(p => p.id === i);
+      const stars = scene && scene.difficulty ? '⭐'.repeat(scene.difficulty) : '';
       const opt = document.createElement('option');
       opt.value = i;
-      opt.textContent = `${prefix} ${i}`;
+      opt.textContent = `${prefix} ${i}  ${stars}`;
       this.dom.selectScene.appendChild(opt);
     }
     if (currentVal) this.dom.selectScene.value = currentVal;
@@ -755,7 +757,7 @@ class PictureRevealGame {
     }
 
     if (this.dom.peekDifficulty) {
-      this.dom.peekDifficulty.textContent = `${starsStr} • ${diffName}`;
+      this.dom.peekDifficulty.textContent = `${starsStr} ${diffName}`;
     }
     if (this.dom.peekAnswer) {
       this.dom.peekAnswer.innerHTML = window.i18n ? window.i18n.formatField(this.currentImage.correct_answer) : this.currentImage.correct_answer.ar;
@@ -1366,7 +1368,7 @@ class PictureRevealGame {
       const starsStr = '⭐'.repeat(starsCount);
       const diffKey = starsCount === 1 ? 'diffLevel1' : (starsCount === 2 ? 'diffLevel2' : 'diffLevel3');
       const diffName = window.i18n ? window.i18n.t(diffKey) : '';
-      this.dom.winSceneStars.textContent = `${starsStr} • ${diffName}`;
+      this.dom.winSceneStars.textContent = `${starsStr} ${diffName}`;
     }
     if (this.dom.winRef) {
       this.dom.winRef.innerHTML = window.i18n ? window.i18n.formatReference(this.currentImage.reference) : this.currentImage.reference.ar;

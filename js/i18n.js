@@ -46,11 +46,11 @@ class I18nEngine {
         mute: "كتم الصوت",
         unmute: "تشغيل الصوت",
         fullscreen: "ملء الشاشة",
-        revealFull: "كشف الصورة",
-        nextScene: "صورة جديدة",
-        resetGrid: "إعادة المربعات",
-        chooseScene: "-- اختر صورة (1-20) --",
-        sceneItemPrefix: "صورة رقم",
+        revealFull: "كشف",
+        nextScene: "التالي",
+        resetGrid: "إعادة",
+        chooseScene: "-- صورة --",
+        sceneItemPrefix: "صورة",
         secretPeekTitle: "✦ إجابة المشهد (سري للمشرف):",
         secondsSuffix: "ثانية",
         timeUp: "انتهى الوقت! ⏰",
@@ -63,23 +63,23 @@ class I18nEngine {
         correctAnswerCaption: "الإجابة الصحيحة:",
         referenceLabel: "الشاهد:",
         continueToBoard: "متابعة إلى لوحة الصورة ➔",
-        viewBoard: "عرض اللوحة 👁️",
-        restoreWinCard: "بطاقة الآية 📜",
+        viewBoard: "اللوحة 👁️",
+        restoreWinCard: "الآية 📜",
         winEmblem: "✦ تم كشف المشهد بنجاح ✦",
         winImageBadge: "✦ المشهد المكتمل ✦",
-        returnHome: "العودة للرئيسية 🏠",
+        returnHome: "الرئيسية 🏠",
         lockedLabel: "مغلق",
         diffEasy: "متقدم",
         diffMedium: "عميق",
         diffHard: "فائق",
-        eliminateOption: "حذف إجابة",
-        swapQuestion: "تبديل السؤال",
-        sceneClue: "تلميح المشهد 💡",
-        sceneClueTitle: "💡 تلميح المشهد:",
-        sceneHardness: "صعوبة المشهد:",
-        diffLevel1: "سهل / شهير",
-        diffLevel2: "متوسط / رمزي",
-        diffLevel3: "دقيق / تحدي",
+        eliminateOption: "حذف",
+        swapQuestion: "تبديل",
+        sceneClue: "تلميح 💡",
+        sceneClueTitle: "💡 التلميح:",
+        sceneHardness: "الصعوبة:",
+        diffLevel1: "سهل",
+        diffLevel2: "متوسط",
+        diffLevel3: "صعب",
         langSelectorTitle: "اللغة:",
         volumeLabel: "مستوى الصوت:",
         timerSettingLabel: "وقت السؤال:",
@@ -108,11 +108,11 @@ class I18nEngine {
         timerSettingLabel: "Question Timer:",
         timerInfinite: "Unlimited (∞)",
         fullscreen: "Fullscreen",
-        revealFull: "Reveal Picture",
-        nextScene: "Next Scene",
-        resetGrid: "Reset Tiles",
-        chooseScene: "-- Select Scene (1-20) --",
-        sceneItemPrefix: "Scene #",
+        revealFull: "Reveal",
+        nextScene: "Next",
+        resetGrid: "Reset",
+        chooseScene: "-- Scene --",
+        sceneItemPrefix: "Scene",
         secretPeekTitle: "✦ Secret Answer (Moderator Only):",
         secondsSuffix: "seconds",
         timeUp: "Time is Up! ⏰",
@@ -125,23 +125,23 @@ class I18nEngine {
         correctAnswerCaption: "Correct Answer:",
         referenceLabel: "Reference:",
         continueToBoard: "Continue to Picture Board ➔",
-        viewBoard: "View Board 👁️",
-        restoreWinCard: "Show Scripture Card 📜",
+        viewBoard: "Board 👁️",
+        restoreWinCard: "Scripture 📜",
         winEmblem: "✦ Biblical Scene Successfully Revealed ✦",
         winImageBadge: "✦ Completed Biblical Scene ✦",
-        returnHome: "Return Home 🏠",
+        returnHome: "Home 🏠",
         lockedLabel: "Locked",
         diffEasy: "Advanced",
         diffMedium: "Deep",
         diffHard: "Mastery",
-        eliminateOption: "Remove Answer",
-        swapQuestion: "Swap Question",
-        sceneClue: "Scene Clue 💡",
-        sceneClueTitle: "💡 Scene Clue:",
-        sceneHardness: "Scene Difficulty:",
-        diffLevel1: "Easy / Iconic",
-        diffLevel2: "Medium / Symbolic",
-        diffLevel3: "Hard / Mastery",
+        eliminateOption: "Remove",
+        swapQuestion: "Swap",
+        sceneClue: "Clue 💡",
+        sceneClueTitle: "💡 Clue:",
+        sceneHardness: "Difficulty:",
+        diffLevel1: "Easy",
+        diffLevel2: "Medium",
+        diffLevel3: "Hard",
         langSelectorTitle: "Language:",
         arabicLang: "Arabic (العربية)",
         englishLang: "English",
@@ -243,16 +243,24 @@ class I18nEngine {
       if (key === 'brandTitle') return 'كشف الصورة الكتابية';
       if (key === 'brandSubtitle') return 'Bible Picture Reveal • مسابقة الخدام';
       if (key === 'home') return 'الرئيسية • Home';
-      if (key === 'revealFull') return 'كشف الصورة • Reveal';
-      if (key === 'nextScene') return 'صورة جديدة • Next';
-      if (key === 'resetGrid') return 'إعادة المربعات • Reset';
+      if (key === 'revealFull') return 'كشف • Reveal';
+      if (key === 'nextScene') return 'التالي • Next';
+      if (key === 'resetGrid') return 'إعادة • Reset';
+      if (key === 'chooseScene') return '-- صورة • Scene --';
+      if (key === 'sceneItemPrefix') return 'صورة • Scene';
       if (key === 'tileLabel') return 'المربع • Tile';
-      if (key === 'continueToBoard') return 'متابعة إلى لوحة الصورة • Continue';
-      if (key === 'viewBoard') return '<span class="btn-lbl-ar" dir="rtl">عرض اللوحة</span> • <span class="btn-lbl-en" dir="ltr">View Board 👁️</span>';
-      if (key === 'restoreWinCard') return '<span class="btn-lbl-ar" dir="rtl">بطاقة الآية</span> • <span class="btn-lbl-en" dir="ltr">Scripture 📜</span>';
-      if (key === 'eliminateOption') return '<span class="lbl-ar" dir="rtl">حذف إجابة</span> • <span class="lbl-en" dir="ltr">Remove</span>';
-      if (key === 'swapQuestion') return '<span class="lbl-ar" dir="rtl">تبديل السؤال</span> • <span class="lbl-en" dir="ltr">Swap</span>';
-      if (key === 'sceneClue') return '<span class="lbl-ar" dir="rtl">تلميح المشهد</span> • <span class="lbl-en" dir="ltr">Clue 💡</span>';
+      if (key === 'continueToBoard') return 'متابعة • Continue';
+      if (key === 'viewBoard') return '<span class="btn-lbl-ar" dir="rtl">اللوحة</span> • <span class="btn-lbl-en" dir="ltr">Board 👁️</span>';
+      if (key === 'restoreWinCard') return '<span class="btn-lbl-ar" dir="rtl">الآية</span> • <span class="btn-lbl-en" dir="ltr">Scripture 📜</span>';
+      if (key === 'eliminateOption') return '<span class="lbl-ar" dir="rtl">حذف</span> • <span class="lbl-en" dir="ltr">Remove</span>';
+      if (key === 'swapQuestion') return '<span class="lbl-ar" dir="rtl">تبديل</span> • <span class="lbl-en" dir="ltr">Swap</span>';
+      if (key === 'sceneClue') return '<span class="lbl-ar" dir="rtl">تلميح</span> • <span class="lbl-en" dir="ltr">Clue 💡</span>';
+      if (key === 'sceneClueTitle') return '💡 تلميح • Clue:';
+      if (key === 'diffLevel1') return 'سهل • Easy';
+      if (key === 'diffLevel2') return 'متوسط • Medium';
+      if (key === 'diffLevel3') return 'صعب • Hard';
+      if (key === 'sceneHardness') return 'الصعوبة • Difficulty:';
+      if (key === 'returnHome') return 'الرئيسية • Home 🏠';
       if (key === 'winImageBadge') return '<span class="badge-ar" dir="rtl">المشهد المكتمل</span> • <span class="badge-en" dir="ltr">Completed Scene</span>';
       if (key === 'winEmblem') return '<span class="emblem-ar" dir="rtl">✦ تم كشف المشهد بنجاح ✦</span>';
 
