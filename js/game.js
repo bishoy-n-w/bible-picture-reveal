@@ -44,8 +44,14 @@ class PictureRevealGame {
     // Asynchronous image loading guard
     this.imageLoadSequence = 0;
 
-    // Dynamic 3x3 Difficulty Map (Randomized Fair 3-3-3 Allocation):
-    // Shuffles exactly 3 Level 1 (Advanced), 3 Level 2 (Deep), and 3 Level 3 (Mastery) tiles across the 9 positions
+    // Question Difficulty Selection Mode: 'all' (3-3-3 balanced), '1', '2', or '3'
+    try {
+      this.selectedDifficultyMode = (typeof localStorage !== 'undefined' && localStorage.getItem('picture_reveal_diff_mode')) || 'all';
+    } catch (e) {
+      this.selectedDifficultyMode = 'all';
+    }
+
+    // Dynamic 3x3 Difficulty Map (Randomized Fair 3-3-3 Allocation or Selected Level):
     this.difficultyMap = this.generateRandomDifficultyMap();
 
     this.dom = {};
@@ -53,6 +59,7 @@ class PictureRevealGame {
 
   init() {
     this.cacheDom();
+    this.updateDifficultyModeBadge();
     if (window.i18n) {
       window.i18n.applyDocumentDirection();
     }
@@ -168,6 +175,14 @@ class PictureRevealGame {
     this.dom.btnVolPreset50 = document.getElementById('btn-vol-preset-50');
     this.dom.btnVolPreset80 = document.getElementById('btn-vol-preset-80');
 
+    // Question Difficulty Popover Elements
+    this.dom.diffSettingsWrapper = document.getElementById('diff-settings-wrapper');
+    this.dom.btnDiffSettings = document.getElementById('btn-diff-settings');
+    this.dom.diffPopover = document.getElementById('diff-popover');
+    this.dom.diffModeBadge = document.getElementById('diff-mode-badge');
+    this.dom.btnCloseDiffPopover = document.getElementById('btn-close-diff-popover');
+    this.dom.diffSegButtons = document.querySelectorAll('.diff-seg-btn');
+
     // Moderator Controls
     this.dom.btnReveal = document.getElementById('btn-reveal-full');
     this.dom.btnNext = document.getElementById('btn-next-image');
@@ -263,6 +278,7 @@ class PictureRevealGame {
       this.dom.btnVolumeSettings.addEventListener('click', (e) => {
         e.stopPropagation();
         if (this.dom.timerSettingsWrapper) this.dom.timerSettingsWrapper.classList.remove('active');
+        if (this.dom.diffSettingsWrapper) this.dom.diffSettingsWrapper.classList.remove('active');
         this.dom.volumeSettingsWrapper.classList.toggle('active');
       });
     }
@@ -272,7 +288,18 @@ class PictureRevealGame {
       this.dom.btnTimerSettings.addEventListener('click', (e) => {
         e.stopPropagation();
         if (this.dom.volumeSettingsWrapper) this.dom.volumeSettingsWrapper.classList.remove('active');
+        if (this.dom.diffSettingsWrapper) this.dom.diffSettingsWrapper.classList.remove('active');
         this.dom.timerSettingsWrapper.classList.toggle('active');
+      });
+    }
+
+    // Toggle Difficulty Settings Popover (Click / Touch)
+    if (this.dom.btnDiffSettings && this.dom.diffSettingsWrapper) {
+      this.dom.btnDiffSettings.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (this.dom.volumeSettingsWrapper) this.dom.volumeSettingsWrapper.classList.remove('active');
+        if (this.dom.timerSettingsWrapper) this.dom.timerSettingsWrapper.classList.remove('active');
+        this.dom.diffSettingsWrapper.classList.toggle('active');
       });
     }
 
@@ -289,6 +316,21 @@ class PictureRevealGame {
         this.dom.timerSettingsWrapper.classList.remove('active');
       });
     }
+    if (this.dom.btnCloseDiffPopover && this.dom.diffSettingsWrapper) {
+      this.dom.btnCloseDiffPopover.addEventListener('click', (e) => {
+        e.stopPropagation();
+        this.dom.diffSettingsWrapper.classList.remove('active');
+      });
+    }
+
+    // Difficulty Segmented Switch Buttons
+    if (this.dom.diffSegButtons) {
+      this.dom.diffSegButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          this.setDifficultyMode(btn.dataset.diffMode);
+        });
+      });
+    }
 
     // Prevent clicks inside popovers from bubbling to document and closing
     document.querySelectorAll('.header-mini-popover').forEach(el => {
@@ -299,6 +341,7 @@ class PictureRevealGame {
       if (!e.target.closest('.header-popover-wrapper')) {
         if (this.dom.volumeSettingsWrapper) this.dom.volumeSettingsWrapper.classList.remove('active');
         if (this.dom.timerSettingsWrapper) this.dom.timerSettingsWrapper.classList.remove('active');
+        if (this.dom.diffSettingsWrapper) this.dom.diffSettingsWrapper.classList.remove('active');
       }
     });
 
@@ -478,7 +521,10 @@ class PictureRevealGame {
     // 3. Update scene dropdown
     this.populateSceneSelector();
 
-    // 4. Update grid tiles difficulty labels
+    // 4. Update difficulty mode badge
+    this.updateDifficultyModeBadge();
+
+    // 5. Update grid tiles difficulty labels
     if (this.currentImage) {
       this.renderGrid();
     }
@@ -641,7 +687,23 @@ class PictureRevealGame {
      POOL MANAGEMENT & RANDOM SHUFFLING
      ========================================================================== */
   generateRandomDifficultyMap() {
-    // Fair 3-3-3 distribution with Fixed Center Keystone:
+    if (this.selectedDifficultyMode === '1') {
+      const map = {};
+      for (let i = 0; i < 9; i++) map[i] = 1;
+      return map;
+    }
+    if (this.selectedDifficultyMode === '2') {
+      const map = {};
+      for (let i = 0; i < 9; i++) map[i] = 2;
+      return map;
+    }
+    if (this.selectedDifficultyMode === '3') {
+      const map = {};
+      for (let i = 0; i < 9; i++) map[i] = 3;
+      return map;
+    }
+
+    // Default 'all' mode: Fair 3-3-3 distribution with Fixed Center Keystone:
     // Center tile (index 4 / tile 5) is permanently fixed to Level 3 (Mastery ✦✦✦ Keystone).
     // The remaining 8 perimeter positions shuffle exactly 3 Level 1 (Advanced ✦), 3 Level 2 (Deep ✦✦), and 2 Level 3 (Mastery ✦✦✦).
     const outerLevels = [1, 1, 1, 2, 2, 2, 3, 3];
@@ -656,6 +718,44 @@ class PictureRevealGame {
       }
     }
     return map;
+  }
+
+  setDifficultyMode(mode) {
+    if (!['all', '1', '2', '3'].includes(mode)) mode = 'all';
+    this.selectedDifficultyMode = mode;
+    try {
+      localStorage.setItem('picture_reveal_diff_mode', mode);
+    } catch (e) {}
+
+    if (this.dom.diffSegButtons) {
+      this.dom.diffSegButtons.forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.diffMode === mode);
+      });
+    }
+
+    this.updateDifficultyModeBadge();
+
+    // Regenerate difficulty map for covered tiles and re-render grid
+    this.difficultyMap = this.generateRandomDifficultyMap();
+    if (this.dom.gridLayer) {
+      this.renderGrid();
+    }
+
+    if (window.soundEngine && typeof window.soundEngine.playClick === 'function') {
+      window.soundEngine.playClick();
+    }
+  }
+
+  updateDifficultyModeBadge() {
+    if (!this.dom.diffModeBadge) return;
+    const mode = this.selectedDifficultyMode || 'all';
+    const modeLabels = {
+      all: window.i18n ? window.i18n.t('diffModeAll') : 'الكل (3-3-3)',
+      '1': window.i18n ? window.i18n.t('diffMode1') : 'مستوى 1',
+      '2': window.i18n ? window.i18n.t('diffMode2') : 'مستوى 2',
+      '3': window.i18n ? window.i18n.t('diffMode3') : 'مستوى 3'
+    };
+    this.dom.diffModeBadge.textContent = modeLabels[mode] || mode;
   }
 
   shuffleArray(arr) {

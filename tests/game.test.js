@@ -332,6 +332,37 @@ describe('4. 3x3 Grid Dynamic Randomized Difficulty Allocation Tests', () => {
     }
     assert.ok(allocations.size > 1, 'Tile difficulty allocation must be randomized across rounds');
   });
+
+  test('generateRandomDifficultyMap respects selectedDifficultyMode: 1, 2, or 3', () => {
+    const game = new global.PictureRevealGame();
+    game.selectedDifficultyMode = '1';
+    const map1 = game.generateRandomDifficultyMap();
+    for (let i = 0; i < 9; i++) assert.strictEqual(map1[i], 1, 'All tiles must be Level 1 in mode 1');
+
+    game.selectedDifficultyMode = '2';
+    const map2 = game.generateRandomDifficultyMap();
+    for (let i = 0; i < 9; i++) assert.strictEqual(map2[i], 2, 'All tiles must be Level 2 in mode 2');
+
+    game.selectedDifficultyMode = '3';
+    const map3 = game.generateRandomDifficultyMap();
+    for (let i = 0; i < 9; i++) assert.strictEqual(map3[i], 3, 'All tiles must be Level 3 in mode 3');
+
+    game.selectedDifficultyMode = 'all';
+    const mapAll = game.generateRandomDifficultyMap();
+    const counts = { 1: 0, 2: 0, 3: 0 };
+    for (let i = 0; i < 9; i++) counts[mapAll[i]]++;
+    assert.strictEqual(counts[1], 3);
+    assert.strictEqual(counts[2], 3);
+    assert.strictEqual(counts[3], 3);
+  });
+
+  test('setDifficultyMode persists to localStorage and updates difficulty map', () => {
+    const game = new global.PictureRevealGame();
+    game.setDifficultyMode('2');
+    assert.strictEqual(game.selectedDifficultyMode, '2');
+    for (let i = 0; i < 9; i++) assert.strictEqual(game.difficultyMap[i], 2);
+    game.setDifficultyMode('all');
+  });
 });
 
 describe('5. Fullscreen Question Screen & Manual Return Flow (No Auto-Dismiss)', () => {
@@ -548,9 +579,18 @@ describe('9. Phase 1 UI/UX & Cross-Platform Accessibility Tests', () => {
     assert.ok(btnPeekMatch[1].includes('flex-shrink: 0 !important'), '.mod-btn-icon must have flex-shrink: 0 !important');
   });
 
-  test('Application version is updated to v5.20.1', () => {
+  test('index.html and css/style.css define question difficulty selector popover', () => {
+    const html = fs.readFileSync('index.html', 'utf8');
+    assert.ok(html.includes('id="diff-settings-wrapper"'), 'index.html must include diff-settings-wrapper');
+    assert.ok(html.includes('data-diff-mode="all"'), 'index.html must include all mode');
+    const css = fs.readFileSync('css/style.css', 'utf8');
+    assert.ok(css.includes('.diff-segmented-switch'), 'css must define diff-segmented-switch');
+    assert.ok(css.includes('.diff-seg-btn'), 'css must define diff-seg-btn');
+  });
+
+  test('Application version is updated to v5.21.0', () => {
     eval(fs.readFileSync('js/version.js', 'utf8'));
-    assert.strictEqual(window.APP_VERSION, 'v5.20.1');
+    assert.strictEqual(window.APP_VERSION, 'v5.21.0');
   });
 });
 
@@ -657,6 +697,7 @@ describe('11. Phase 3 Unit Suite: Mathematical Invariance, Volume Clamping & i18
 
   test('Monte Carlo simulation verifies fair 3-3-3 distribution over 100 consecutive generations', () => {
     const game = new global.PictureRevealGame();
+    game.selectedDifficultyMode = 'all';
     for (let i = 0; i < 100; i++) {
       const map = game.generateRandomDifficultyMap();
       const counts = { 1: 0, 2: 0, 3: 0 };

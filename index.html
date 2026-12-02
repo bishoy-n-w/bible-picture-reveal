@@ -51,7 +51,7 @@
         <button id="welcome-fullscreen-toggle" class="welcome-fullscreen-toggle" title="ملء الشاشة / Fullscreen" aria-label="ملء الشاشة / Fullscreen">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
         </button>
-        <span class="welcome-version-pill" id="welcome-version-badge">v5.20.1</span>
+        <span class="welcome-version-pill" id="welcome-version-badge">v5.21.0</span>
       </div>
 
       <div class="welcome-crest">
@@ -189,12 +189,32 @@
           </div>
         </div>
 
+        <!-- Question Difficulty Level Selector Popover -->
+        <div class="header-popover-wrapper" id="diff-settings-wrapper">
+          <button id="btn-diff-settings" class="mod-btn-icon" title="صعوبة الأسئلة / Question Level" aria-label="صعوبة الأسئلة / Question Level">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 2 22 22 22"/><polyline points="12 6 6 18 18 18"/></svg>
+          </button>
+          <div class="header-mini-popover diff-mini-popover" id="diff-popover">
+            <div class="popover-header-row">
+              <span class="popover-label-text" data-i18n="diffSelectorLabel">صعوبة الأسئلة:</span>
+              <strong id="diff-mode-badge" class="popover-val-badge">الكل</strong>
+              <button id="btn-close-diff-popover" class="popover-close-btn" title="إغلاق" aria-label="إغلاق إعدادات الصعوبة">✕</button>
+            </div>
+            <div class="diff-segmented-switch">
+              <button class="diff-seg-btn active" data-diff-mode="all" data-i18n="diffModeAll">الكل (3-3-3)</button>
+              <button class="diff-seg-btn" data-diff-mode="1" data-i18n="diffMode1">مستوى 1</button>
+              <button class="diff-seg-btn" data-diff-mode="2" data-i18n="diffMode2">مستوى 2</button>
+              <button class="diff-seg-btn" data-diff-mode="3" data-i18n="diffMode3">مستوى 3</button>
+            </div>
+          </div>
+        </div>
+
         <button id="btn-fullscreen" class="mod-btn-icon" title="ملء الشاشة" aria-label="ملء الشاشة">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
         </button>
 
         <!-- Version Pill on Header Side -->
-        <span class="app-version-pill" id="app-version-badge">v5.20.1</span>
+        <span class="app-version-pill" id="app-version-badge">v5.21.0</span>
       </div>
     </header>
 
@@ -421,7 +441,7 @@
   </div>
 
   <!-- Floating Version Tag on Bottom-Left Corner -->
-  <div class="floating-version-badge" id="floating-version-badge">v5.20.1</div>
+  <div class="floating-version-badge" id="floating-version-badge">v5.21.0</div>
 
   <!-- Script Modules in Order -->
   <script src="js/version.js"></script>

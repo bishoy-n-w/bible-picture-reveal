@@ -80,6 +80,11 @@ class I18nEngine {
         diffLevel1: "سهل",
         diffLevel2: "متوسط",
         diffLevel3: "صعب",
+        diffSelectorLabel: "صعوبة الأسئلة:",
+        diffModeAll: "الكل (3-3-3)",
+        diffMode1: "مستوى 1",
+        diffMode2: "مستوى 2",
+        diffMode3: "مستوى 3",
         langSelectorTitle: "اللغة:",
         volumeLabel: "مستوى الصوت:",
         timerSettingLabel: "وقت السؤال:",
@@ -142,6 +147,11 @@ class I18nEngine {
         diffLevel1: "Easy",
         diffLevel2: "Medium",
         diffLevel3: "Hard",
+        diffSelectorLabel: "Question Level:",
+        diffModeAll: "All (3-3-3)",
+        diffMode1: "Level 1",
+        diffMode2: "Level 2",
+        diffMode3: "Level 3",
         langSelectorTitle: "Language:",
         arabicLang: "Arabic (العربية)",
         englishLang: "English",
@@ -259,6 +269,11 @@ class I18nEngine {
       if (key === 'diffLevel1') return 'سهل • Easy';
       if (key === 'diffLevel2') return 'متوسط • Medium';
       if (key === 'diffLevel3') return 'صعب • Hard';
+      if (key === 'diffSelectorLabel') return 'صعوبة الأسئلة • Question Level:';
+      if (key === 'diffModeAll') return 'الكل • All (3-3-3)';
+      if (key === 'diffMode1') return 'مستوى 1 • Level 1';
+      if (key === 'diffMode2') return 'مستوى 2 • Level 2';
+      if (key === 'diffMode3') return 'مستوى 3 • Level 3';
       if (key === 'sceneHardness') return 'الصعوبة • Difficulty:';
       if (key === 'returnHome') return 'الرئيسية • Home 🏠';
       if (key === 'winImageBadge') return '<span class="badge-ar" dir="rtl">المشهد المكتمل</span> • <span class="badge-en" dir="ltr">Completed Scene</span>';

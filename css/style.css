@@ -1233,6 +1233,48 @@ body.english-only-mode {
   border-color: var(--gold-bright);
 }
 
+/* Question Difficulty Level Popover & Segmented Switch */
+.diff-mini-popover {
+  min-width: 250px;
+}
+
+.diff-segmented-switch {
+  display: flex;
+  background: rgba(10, 14, 22, 0.85);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 50px;
+  padding: 3px;
+  gap: 3px;
+}
+
+.diff-seg-btn {
+  flex: 1;
+  padding: 5px 8px;
+  border-radius: 50px;
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  font-family: var(--font-arabic-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+  text-align: center;
+}
+
+.diff-seg-btn:hover {
+  color: #ffffff;
+  background: rgba(212, 175, 55, 0.15);
+}
+
+.diff-seg-btn.active {
+  background: var(--gold-foil);
+  color: #1a1200;
+  font-weight: 900;
+  box-shadow: 0 0 10px var(--gold-glow);
+}
+
 .altar-timer-badge.infinity {
   border-color: var(--gold-bright);
   color: var(--gold-bright);

@@ -2,4 +2,4 @@
  * Application Version Configuration
  * Maintained independently outside of package.json.
  */
-window.APP_VERSION = 'v5.20.1';
+window.APP_VERSION = 'v5.21.0';
